@@ -1,602 +1,4 @@
 {
-"a8d8e2abf7aeb6e91f3d404631324716aa6bfffb719ee23daa10aa62f58e23c9": {
-"url": "https://www.uhartearakil.eus/index.asp?idi=EU&p1=kultur-agenda",
-"orri_url": "https://www.uhartearakil.eus/index.asp?idi=EU&p1=kultur-agenda",
-"data": "2026-12-10",
-"ekitaldiak": [
-{
-"izenburua": "2026KO SAN JUAN FESTAK",
-"data_hasiera": "2026-06-12",
-"data_amaiera": "2026-12-31",
-"ordua": "",
-"herria": "",
-"lekua": "",
-"mota": "jaiak",
-"url": "https://www.uhartearakil.eus/index.asp?idi=EU&p1=&p2=1&p3=2026-12-06&p4=2026ko-san-juan-festak"
-}
-]
-},
-"5b8caa81182aa09169808a91e1b5c881a36bc062c4a1bdaaac72361edceb4ed9": {
-"url": "https://ultzama.eus/agenda",
-"orri_url": "https://ultzama.eus/agenda",
-"data": "2026-12-10",
-"ekitaldiak": [
-{
-"izenburua": "Erakusketa: IMPULSA ECA: laneratzearen aldeko apustu bat",
-"data_hasiera": "2027-01-01",
-"data_amaiera": "2027-01-31",
-"ordua": "",
-"herria": "Ultzama",
-"lekua": "Larraintzarko Gizarte Etxea",
-"mota": "erakusketa",
-"url": "https://ultzama.eus/agenda/erakusketa-impulsa-eca-laneratzearen-aldeko-apustu-bat",
-"hizkuntza": ""
-},
-{
-"izenburua": "Bertso saio literarioa: KOLORETAKO BIHOTZA (IÑIGO IBARRA)",
-"data_hasiera": "2027-01-11",
-"data_amaiera": null,
-"ordua": "18:30",
-"herria": "Ultzama",
-"lekua": "Larraintzarko Gizarte Etxea",
-"mota": "bertsoak",
-"url": "https://ultzama.eus/agenda/bertso-saio-literarioa-koloretako-bihotza-inigo-ibarra",
-"hizkuntza": ""
-},
-{
-"izenburua": "Dokumentala: “ZAINKETAK ULTZAMALDEAN”",
-"data_hasiera": "2027-01-18",
-"data_amaiera": null,
-"ordua": "19:00",
-"herria": "Lantz",
-"lekua": "",
-"mota": "zinema",
-"url": "https://ultzama.eus/agenda/dokumentala-zainketak-ultzamaldean",
-"hizkuntza": ""
-}
-]
-},
-"73d79c87eb6623eb590f6c99e3ba94650832197b61bed675b758ec4c98fb87da": {
-"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/",
-"orri_url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/",
-"data": "2026-12-10",
-"ekitaldiak": [
-{
-"izenburua": "SANTA LUTZI FERIA: 33 FERIA DE VINO DE RIOJA ALAVESA",
-"data_hasiera": "2026-12-12",
-"data_amaiera": null,
-"ordua": "18:00",
-"herria": "Urretxu",
-"lekua": "Iparragirre plaza",
-"mota": "azoka",
-"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20101-santa-lutzi-feria-33-feria-de-vino-de-rioja-alavesa/",
-"hizkuntza": ""
-},
-{
-"izenburua": "SANTA LUTZI FERIA",
-"data_hasiera": "2026-12-13",
-"data_amaiera": null,
-"ordua": "",
-"herria": "",
-"lekua": "",
-"mota": "azoka",
-"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20103-santa-lutzi-feria/",
-"hizkuntza": ""
-},
-{
-"izenburua": "IRAKURLE TALDEA, \"ZURE ARNASA ZAINTZEKO\"",
-"data_hasiera": "2026-12-15",
-"data_amaiera": null,
-"ordua": "19:00",
-"herria": "Urretxu",
-"lekua": "Aizpurunea Kultur Etxea",
-"mota": "hitzaldia",
-"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20208-irakurle-taldea-zure-arnasa-zaintzeko/",
-"hizkuntza": ""
-},
-{
-"izenburua": "HAURRENTZAKO GABONETAKO KRISMA ETA IPUIN LEHIAKETAKO SARI BANAKETA",
-"data_hasiera": "2026-12-17",
-"data_amaiera": null,
-"ordua": "18:00",
-"herria": "Zumarraga",
-"lekua": "Zelai Arizti kultur etxea",
-"mota": "haurrak",
-"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20106-haurrentzako-gabonetako-krisma-eta-ipuin-lehiaketako-sari-banaketa/",
-"hizkuntza": ""
-},
-{
-"izenburua": "GABONETAKO KONTZERTUA",
-"data_hasiera": "2026-12-18",
-"data_amaiera": null,
-"ordua": "19:30",
-"herria": "Urretxu",
-"lekua": "San Martin de Tours eliza",
-"mota": "kontzertua",
-"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/19729-gabonetako-kontzertua/",
-"hizkuntza": ""
-},
-{
-"izenburua": "BUTAK 21: ROSE",
-"data_hasiera": "2026-12-18",
-"data_amaiera": null,
-"ordua": "20:30",
-"herria": "Zumarraga",
-"lekua": "Zelai Arizti aretoa",
-"mota": "zinema",
-"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20378-butak-21-rose/",
-"hizkuntza": ""
-},
-{
-"izenburua": "GOIARGI ABESBATZAREN GABONETAKO KONTZERTUA",
-"data_hasiera": "2026-12-20",
-"data_amaiera": null,
-"ordua": "13:00",
-"herria": "Urretxu",
-"lekua": "San Martin de Tours eliza",
-"mota": "kontzertua",
-"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20108-goiargi-abesbatzaren-gabonetako-kontzertua/",
-"hizkuntza": ""
-},
-{
-"izenburua": "SEMAFOROA Logela Multimedia",
-"data_hasiera": "2026-12-20",
-"data_amaiera": null,
-"ordua": "17:00",
-"herria": "Urretxu",
-"lekua": "Labeaga Aretoa",
-"mota": "antzerkia",
-"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20360-semaforoa-logela-multimedia/",
-"hizkuntza": ""
-},
-{
-"izenburua": "GABONETAKO KONTZERTUA",
-"data_hasiera": "2026-12-21",
-"data_amaiera": null,
-"ordua": "19:00",
-"herria": "Urretxu",
-"lekua": "Labeaga Aretoa",
-"mota": "kontzertua",
-"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20374-gabonetako-kontzertua/",
-"hizkuntza": ""
-},
-{
-"izenburua": "GABON EGUNA",
-"data_hasiera": "2026-12-24",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Urretxu",
-"lekua": "Urretxu eta Zumarragako kaleak",
-"mota": "jaiak",
-"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20109-gabon-eguna/",
-"hizkuntza": ""
-},
-{
-"izenburua": "KONTZERTUA: RUPER ORDORIKA",
-"data_hasiera": "2026-12-26",
-"data_amaiera": null,
-"ordua": "19:00",
-"herria": "Urretxu",
-"lekua": "Labeaga Aretoa",
-"mota": "kontzertua",
-"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20375-kontzertua-ruper-ordorika/",
-"hizkuntza": ""
-},
-{
-"izenburua": "GABONETAKO HAURRENTZAKO PARKEA",
-"data_hasiera": "2026-12-28",
-"data_amaiera": "2026-12-30",
-"ordua": "",
-"herria": "Urretxu",
-"lekua": "Ederrena Pilotalekua",
-"mota": "haurrak",
-"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20110-gabonetako-haurrentzako-parkea/",
-"hizkuntza": ""
-}
-]
-},
-"50d22887ec71a0c876c6f79688bb009c649e1b5ea3e7c631d21f612eac15de7a": {
-"url": "https://www.urrugne.fr/agenda",
-"orri_url": "https://www.urrugne.fr/agenda",
-"data": "2026-12-10",
-"ekitaldiak": [
-{
-"izenburua": "Braderie de vêtements",
-"data_hasiera": "2026-12-12",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Urruña",
-"lekua": "",
-"mota": "azoka",
-"url": "https://www.urrugne.fr/braderie-de-vetements",
-"hizkuntza": ""
-},
-{
-"izenburua": "Vente de légumes de saison, de la ferme au panier.",
-"data_hasiera": "2026-12-12",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Urruña",
-"lekua": "",
-"mota": "azoka",
-"url": "https://www.urrugne.fr/vente-de-legumes-de-saison-de-la-ferme-au-panier",
-"hizkuntza": ""
-},
-{
-"izenburua": "Marché de Noël de Béhobie",
-"data_hasiera": "2026-12-13",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Béhobie",
-"lekua": "",
-"mota": "azoka",
-"url": "https://www.urrugne.fr/marche-de-noel-de-behobie",
-"hizkuntza": ""
-},
-{
-"izenburua": "Vide grenier",
-"data_hasiera": "2026-12-13",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Urruña",
-"lekua": "",
-"mota": "azoka",
-"url": "https://www.urrugne.fr/vide-grenier",
-"hizkuntza": ""
-},
-{
-"izenburua": "Marché de Noël d'Urrugne",
-"data_hasiera": "2026-12-18",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Urruña",
-"lekua": "",
-"mota": "azoka",
-"url": "https://www.urrugne.fr/marche-de-noel-d-urrugne",
-"hizkuntza": ""
-},
-{
-"izenburua": "Marché de Noël d'Urrugne",
-"data_hasiera": "2026-12-19",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Urruña",
-"lekua": "",
-"mota": "azoka",
-"url": "https://www.urrugne.fr/marche-de-noel-d-urrugne-6",
-"hizkuntza": ""
-}
-]
-},
-"7589dbe78ebffd0d9d9f3bfa81387d6f373fb3d21a2bdf7e6e1e771cf8457f05": {
-"url": "https://www.ustaritz.fr/fr/agenda.html",
-"orri_url": "https://www.ustaritz.fr/fr/agenda.html",
-"data": "2026-12-10",
-"ekitaldiak": [
-{
-"izenburua": "APE HERAURITZ - FETE DE NOEL",
-"data_hasiera": "2026-12-11",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Uztaritze",
-"lekua": "",
-"mota": "jaiak",
-"url": "https://www.ustaritz.fr/fr/fr/evenement/ape-herauritz-fete-de-noel.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=11&cHash=adca6aae95df5bce0eb2616456319195",
-"hizkuntza": ""
-},
-{
-"izenburua": "KAPITO HARRI - GOUTER DE NOEL",
-"data_hasiera": "2026-12-16",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Uztaritze",
-"lekua": "",
-"mota": "jaiak",
-"url": "https://www.ustaritz.fr/fr/fr/evenement/kapito-harri-gouter-de-noel.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=16&cHash=1d280c0c81c82ed6b6550581ee03d26f",
-"hizkuntza": ""
-},
-{
-"izenburua": "ECOLE ARRAUNTZ - BOOM DE NOEL",
-"data_hasiera": "2026-12-18",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Uztaritze",
-"lekua": "",
-"mota": "jaiak",
-"url": "https://www.ustaritz.fr/fr/fr/evenement/ecole-arrauntz-boom-de-noel.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=18&cHash=a1a80e14b1892f4e036decb15e6df48e",
-"hizkuntza": ""
-},
-{
-"izenburua": "KUTUN - OLENTZERO",
-"data_hasiera": "2026-12-18",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Uztaritze",
-"lekua": "",
-"mota": "jaiak",
-"url": "https://www.ustaritz.fr/fr/fr/evenement/kutun-olentzero-1.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=18&cHash=dd53c51ba8779d9edb7074614df4969f",
-"hizkuntza": ""
-},
-{
-"izenburua": "STAGE DE SELF DEFENSE - 100% FEMININ",
-"data_hasiera": "2026-12-20",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Uztaritze",
-"lekua": "",
-"mota": "tailerra",
-"url": "https://www.ustaritz.fr/fr/fr/evenement/stage-de-self-defense-100-feminin.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=20&cHash=96d691cdb562487056f65fc7eb690c68",
-"hizkuntza": ""
-},
-{
-"izenburua": "FEERIES DE NOËL – CONCERT ET ILLUMINATIONS",
-"data_hasiera": "2026-12-26",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Uztaritze",
-"lekua": "",
-"mota": "kontzertua",
-"url": "https://www.ustaritz.fr/fr/fr/evenement/feeries-de-noel-concert-et-illuminations.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=26&cHash=db2850bd6352df14520763426eeb2840",
-"hizkuntza": ""
-},
-{
-"izenburua": "COMITE DES FETES D'ARRAUNTZ - MECHOUIS",
-"data_hasiera": "2027-01-23",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Uztaritze",
-"lekua": "",
-"mota": "jaiak",
-"url": "https://www.ustaritz.fr/fr/fr/evenement/comite-des-fetes-darrauntz-mechouis.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2027&tx_cal_controller%5Bmonth%5D=01&tx_cal_controller%5Bday%5D=23&cHash=7e81b591db2fdfedb39ab096558c693d",
-"hizkuntza": ""
-},
-{
-"izenburua": "ERROBIKO KASKAROTAK",
-"data_hasiera": "2027-01-24",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Uztaritze",
-"lekua": "",
-"mota": "dantza",
-"url": "https://www.ustaritz.fr/fr/fr/evenement/errobiko-kaskarotak-1.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2027&tx_cal_controller%5Bmonth%5D=01&tx_cal_controller%5Bday%5D=24&cHash=5f5e9012c439aba6011daffda9e60b39",
-"hizkuntza": ""
-}
-]
-},
-"70b8995d51bbf5fb6ba18224264b93cfea6785d7154241e3c0d030d955397fe5": {
-"url": "https://mairie-ciboure.fr/agenda",
-"orri_url": "https://mairie-ciboure.fr/agenda",
-"data": "2026-12-10",
-"ekitaldiak": [
-{
-"izenburua": "C'est Noël à Ciboure ! Ciné-concert de l'Estudiantina",
-"data_hasiera": "2026-12-12",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Ziburu",
-"lekua": "",
-"mota": "kontzertua",
-"url": "https://mairie-ciboure.fr/c-est-noel-a-ciboure-cine-concert-de-l-estudiantina",
-"hizkuntza": ""
-},
-{
-"izenburua": "C'est Noël à Ciboure ! Atelier Création d'un carnet de voyage",
-"data_hasiera": "2026-12-12",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Ziburu",
-"lekua": "",
-"mota": "tailerra",
-"url": "https://mairie-ciboure.fr/c-est-noel-a-ciboure-atelier-creation-d-un-carnet-de-voyage",
-"hizkuntza": ""
-},
-{
-"izenburua": "C'est Noël à Ciboure ! Voyage musical et sensoriel So",
-"data_hasiera": "2026-12-12",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Ziburu",
-"lekua": "",
-"mota": "kontzertua",
-"url": "https://mairie-ciboure.fr/c-est-noel-a-ciboure-voyage-musical-et-sensoriel-so",
-"hizkuntza": ""
-},
-{
-"izenburua": "C'est Noël à Ciboure ! Les petites oreilles",
-"data_hasiera": "2026-12-12",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Ziburu",
-"lekua": "",
-"mota": "haurrak",
-"url": "https://mairie-ciboure.fr/c-est-noel-a-ciboure-les-petites-oreilles",
-"hizkuntza": ""
-},
-{
-"izenburua": "Marché de produits régionaux",
-"data_hasiera": "2026-12-13",
-"data_amaiera": null,
-"ordua": "08:00",
-"herria": "Ziburu",
-"lekua": "",
-"mota": "azoka",
-"url": "https://mairie-ciboure.fr/marche-de-produits-regionaux",
-"hizkuntza": ""
-},
-{
-"izenburua": "Pause patrimoine : De fronton en trinquet/Pilota plazatik trinketera",
-"data_hasiera": "2026-12-15",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Ziburu",
-"lekua": "",
-"mota": "hitzaldia",
-"url": "https://mairie-ciboure.fr/pause-patrimoine-de-fronton-en-trinquet-pilota-plazatik-trinketera",
-"hizkuntza": ""
-}
-]
-},
-"257c96b1219f4313792614540d0ae3b76d287fc73ebcf58d6c632f4f70714577": {
-"url": "https://zumaia.eus/eu/agenda",
-"orri_url": "https://zumaia.eus/eu/agenda",
-"data": "2026-12-10",
-"ekitaldiak": [
-{
-"izenburua": "Erakusketa: ERRETRATUAK - Idoia Rodrigo",
-"data_hasiera": "2026-11-26",
-"data_amaiera": "2026-12-13",
-"ordua": "",
-"herria": "Zumaia",
-"lekua": "OXFORD ARETOA",
-"mota": "erakusketa",
-"url": "https://zumaia.eus/eu/turismoa/agenda/erakusketa-erretratuak-idoia-rodrigo",
-"hizkuntza": ""
-},
-{
-"izenburua": "Zinema: CLUB KID",
-"data_hasiera": "2026-12-11",
-"data_amaiera": "2026-12-14",
-"ordua": "19:00",
-"herria": "Zumaia",
-"lekua": "Aita Mari zinema",
-"mota": "zinema",
-"url": "https://zumaia.eus/eu/turismoa/agenda/zinema-club-kid",
-"hizkuntza": ""
-},
-{
-"izenburua": "2 AHOTS ELKARRIZKETAN - Sapere Aude Sinfonietta",
-"data_hasiera": "2026-12-12",
-"data_amaiera": null,
-"ordua": "19:00",
-"herria": "Zumaia",
-"lekua": "Torreateko aretoa (Komentua)",
-"mota": "kontzertua",
-"url": "https://zumaia.eus/eu/turismoa/agenda/2-ahots-elkarrizketan-sapere-aude-sinfonietta",
-"hizkuntza": ""
-},
-{
-"izenburua": "Haur zinema: KATU KAPELADUNA",
-"data_hasiera": "2026-12-13",
-"data_amaiera": null,
-"ordua": "16:30",
-"herria": "Zumaia",
-"lekua": "Aita Mari zinema",
-"mota": "zinema",
-"url": "https://zumaia.eus/eu/turismoa/agenda/haur-zinema-katu-kapeladuna",
-"hizkuntza": ""
-},
-{
-"izenburua": "Dantza, musika eta ipuin kontaketa: NUNAVUT",
-"data_hasiera": "2026-12-13",
-"data_amaiera": null,
-"ordua": "18:00",
-"herria": "Zumaia",
-"lekua": "Torreateko aretoa (Komentua)",
-"mota": "dantza",
-"url": "https://zumaia.eus/eu/turismoa/agenda/dantza-musika-eta-ipuin-kontaketa-nunavut-1",
-"hizkuntza": ""
-},
-{
-"izenburua": "Zine forum: \"Moscas\"",
-"data_hasiera": "2026-12-17",
-"data_amaiera": null,
-"ordua": "19:00",
-"herria": "Zumaia",
-"lekua": "Aita Mari zinema",
-"mota": "zinema",
-"url": "https://zumaia.eus/eu/turismoa/agenda/zine-forum-moscas",
-"hizkuntza": ""
-},
-{
-"izenburua": "Zinea helduak: \"Scrooge y los fantasmas de la Navidad\"",
-"data_hasiera": "2026-12-18",
-"data_amaiera": "2026-12-21",
-"ordua": "19:00",
-"herria": "Zumaia",
-"lekua": "Aita Mari aretoa",
-"mota": "zinema",
-"url": "https://zumaia.eus/eu/turismoa/agenda/zinea-helduak-scrooge-y-los-fantasmas-de-la-navidad-1",
-"hizkuntza": ""
-},
-{
-"izenburua": "\"Iktus baten ondoren etxera itzultzea\" Kontzertu solidarioa - ZUMBig Band",
-"data_hasiera": "2026-12-18",
-"data_amaiera": null,
-"ordua": "19:30",
-"herria": "Zumaia",
-"lekua": "Torreateko aretoa, Komentua",
-"mota": "kontzertua",
-"url": "https://zumaia.eus/eu/turismoa/agenda/iktus-baten-ondoren-etxera-itzultzea-kontzertu-solidarioa-zumbig-band",
-"hizkuntza": ""
-},
-{
-"izenburua": "GABON ARRATS, LAISTER URTATS - San Pedro abesbatza",
-"data_hasiera": "2026-12-19",
-"data_amaiera": null,
-"ordua": "20:00",
-"herria": "Zumaia",
-"lekua": "Parrokia",
-"mota": "kontzertua",
-"url": "https://zumaia.eus/eu/turismoa/agenda/gabon-arrats-laister-urtats-san-pedro-abesbatza",
-"hizkuntza": ""
-},
-{
-"izenburua": "Haur antzerkia: AMA, AMAMA, MAMUAK! - Naita produkzioak",
-"data_hasiera": "2026-12-20",
-"data_amaiera": null,
-"ordua": "12:00",
-"herria": "Zumaia",
-"lekua": "Aita Mari antzokia",
-"mota": "antzerkia",
-"url": "https://zumaia.eus/eu/turismoa/agenda/haur-antzerkia-ama-amama-mamuak-naita-produkzioak",
-"hizkuntza": ""
-},
-{
-"izenburua": "Zinea helduak: \"El mal padre\"",
-"data_hasiera": "2026-12-26",
-"data_amaiera": "2026-12-28",
-"ordua": "19:00",
-"herria": "Zumaia",
-"lekua": "Aita Mari aretoa",
-"mota": "zinema",
-"url": "https://zumaia.eus/eu/turismoa/agenda/zinea-helduak-el-mal-padre",
-"hizkuntza": ""
-},
-{
-"izenburua": "Haurren zinema: \"Rebelde, nacida para ser libre\"",
-"data_hasiera": "2026-12-27",
-"data_amaiera": null,
-"ordua": "16:30",
-"herria": "Zumaia",
-"lekua": "Aita Mari aretoa",
-"mota": "zinema",
-"url": "https://zumaia.eus/eu/turismoa/agenda/haurren-zinema-rebelde-nacida-para-ser-libre",
-"hizkuntza": ""
-},
-{
-"izenburua": "Gabonetako haur parkea",
-"data_hasiera": "2026-12-28",
-"data_amaiera": null,
-"ordua": "",
-"herria": "Zumaia",
-"lekua": "Aitzuri pilotalekua",
-"mota": "haurrak",
-"url": "https://zumaia.eus/eu/turismoa/agenda/gabonetako-haur-parkea-5",
-"hizkuntza": ""
-},
-{
-"izenburua": "Bertsolari gazteen saioa Zumaian",
-"data_hasiera": "2026-12-30",
-"data_amaiera": null,
-"ordua": "19:00",
-"herria": "Zumaia",
-"lekua": "Alondegiko Oxford aretoan",
-"mota": "bertsoak",
-"url": "https://zumaia.eus/eu/turismoa/agenda/bertsolari-gazteen-saioa-zumaian",
-"hizkuntza": ""
-}
-]
-},
 "342fab83bba983e32646785be1fde45286a9547406bf1fdea8cd47b115a965f0": {
 "url": "https://geuria.eus/agenda/",
 "orri_url": "https://geuria.eus/agenda/",
@@ -1090,7 +492,7 @@
 }
 ]
 },
-"8d555d7a1ac949f900aaac3fe9cc4011a98b6208cb2e28d1502c74d3ae81df6e": {
+"0242cdc6b26a743ba2c3260e637d1291e54a29edcfc1390088dc8671499d75ee": {
 "url": "https://www.kafeantzokia.eus/agenda/",
 "orri_url": "https://www.kafeantzokia.eus/agenda/",
 "data": "2026-12-17",
@@ -1135,7 +537,7 @@
 "ordua": "17:30",
 "herria": "Bilbo",
 "lekua": "",
-"mota": "jaiak",
+"mota": "haurrak",
 "url": "https://www.kafeantzokia.eus/agenda/negukohaurjaia-abendua2026-kafeantzokia-bilbo/",
 "hizkuntza": ""
 },
@@ -1486,7 +888,7 @@
 "data": "2026-12-17",
 "ekitaldiak": []
 },
-"3082de3e9d11b8012d7b4190189520ffabb50051a1c4507c9f941c2752dc4663": {
+"799a6d74405b39a073126812d295f7b5c262f4396799a09a10e6d31704f67fc2": {
 "url": "https://t.me/s/EHEbizi",
 "orri_url": "https://t.me/s/EHEbizi",
 "data": "2026-12-17",
@@ -1763,51 +1165,18 @@
 }
 ]
 },
-"0246b9f1f4616a2dbbff62cf4cba32e4f5a61b7f96219a81c2550dc007d1ccf6": {
+"ec00082225d571512ef539b490af6431190195aa4d64530cf47f33e322b4124f": {
 "url": "https://www.bermeo.eus/115.html?&L=0",
 "orri_url": "https://www.bermeo.eus/herria/jaiak",
 "data": "2026-12-17",
 "ekitaldiak": [
 {
-"izenburua": "Herriko jai nagusiak",
-"data_hasiera": "2027-12-08",
-"data_amaiera": "2027-12-16",
+"izenburua": "Frantzisko Deuna",
+"data_hasiera": "2027-01-04",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "",
-"mota": "jaiak",
-"url": "",
-"hizkuntza": ""
-},
-{
-"izenburua": "Doniene eguna",
-"data_hasiera": "2027-06-24",
-"data_amaiera": "2027-06-24",
-"ordua": "",
-"herria": "Bermeo",
-"lekua": "Goiko Plaza",
-"mota": "jaiak",
-"url": "",
-"hizkuntza": ""
-},
-{
-"izenburua": "Madalen eguna",
-"data_hasiera": "2027-07-22",
-"data_amaiera": "2027-07-22",
-"ordua": "",
-"herria": "Bermeo",
-"lekua": "Baztarre",
-"mota": "jaiak",
-"url": "",
-"hizkuntza": ""
-},
-{
-"izenburua": "Roke Deuna",
-"data_hasiera": "2027-08-16",
-"data_amaiera": "2027-08-16",
-"ordua": "",
-"herria": "Bermeo",
-"lekua": "Talan",
+"lekua": "Agarre",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
@@ -1815,7 +1184,7 @@
 {
 "izenburua": "Kandelaria eguna",
 "data_hasiera": "2027-02-02",
-"data_amaiera": "2027-02-02",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
 "lekua": "Demiku",
@@ -1826,7 +1195,7 @@
 {
 "izenburua": "Guardako Aingerua",
 "data_hasiera": "2027-03-01",
-"data_amaiera": "2027-03-01",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
 "lekua": "Almike",
@@ -1835,9 +1204,31 @@
 "hizkuntza": ""
 },
 {
+"izenburua": "Antonio Deuna",
+"data_hasiera": "2027-06-13",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Bermeo",
+"lekua": "Aldatseta kalea",
+"mota": "jaiak",
+"url": "",
+"hizkuntza": ""
+},
+{
 "izenburua": "Doniene eguna",
 "data_hasiera": "2027-06-24",
-"data_amaiera": "2027-06-24",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Bermeo",
+"lekua": "Goiko Plaza",
+"mota": "jaiak",
+"url": "",
+"hizkuntza": ""
+},
+{
+"izenburua": "Doniene eguna",
+"data_hasiera": "2027-06-24",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
 "lekua": "Arene",
@@ -1848,7 +1239,7 @@
 {
 "izenburua": "Karmengo Ama Birjina",
 "data_hasiera": "2027-07-16",
-"data_amaiera": "2027-07-16",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
 "lekua": "Mañu",
@@ -1857,9 +1248,9 @@
 "hizkuntza": ""
 },
 {
-"izenburua": "Mikel Deuna",
-"data_hasiera": "2027-09-29",
-"data_amaiera": "2027-09-29",
+"izenburua": "Madalen eguna",
+"data_hasiera": "2027-07-22",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
 "lekua": "",
@@ -1868,12 +1259,34 @@
 "hizkuntza": ""
 },
 {
-"izenburua": "Frantzisko Deuna",
-"data_hasiera": "2027-11-04",
-"data_amaiera": "2027-11-04",
+"izenburua": "Herriko jai nagusiak",
+"data_hasiera": "2027-09-08",
+"data_amaiera": "2027-09-16",
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "Agirre",
+"lekua": "",
+"mota": "jaiak",
+"url": "",
+"hizkuntza": ""
+},
+{
+"izenburua": "Mikel Deuna",
+"data_hasiera": "2027-09-29",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Bermeo",
+"lekua": "",
+"mota": "jaiak",
+"url": "",
+"hizkuntza": ""
+},
+{
+"izenburua": "Zezile Deuna",
+"data_hasiera": "2027-11-22",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Bermeo",
+"lekua": "Aurrekoetxea kalea",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
@@ -1881,7 +1294,7 @@
 {
 "izenburua": "Ander Deuna",
 "data_hasiera": "2027-11-30",
-"data_amaiera": "2027-11-30",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
 "lekua": "Ander Deuna",
@@ -1890,23 +1303,12 @@
 "hizkuntza": ""
 },
 {
-"izenburua": "Antonio Deuna",
-"data_hasiera": "2027-06-13",
-"data_amaiera": "2027-06-13",
+"izenburua": "Roke Deuna",
+"data_hasiera": "2027-12-16",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "Aldatseta kalea",
-"mota": "jaiak",
-"url": "",
-"hizkuntza": ""
-},
-{
-"izenburua": "Zezile Deuna",
-"data_hasiera": "2027-11-22",
-"data_amaiera": "2027-11-22",
-"ordua": "",
-"herria": "Bermeo",
-"lekua": "Aurrekoetxea kalea",
+"lekua": "Talan",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
@@ -2422,243 +1824,11 @@
 }
 ]
 },
-"5169af74c4b4bd49de8a23d25384451e7f2c7c9b4140f710ee4a3d2140924e03": {
+"8ba0af5879c56905439f4616e55687d12aa8700b6987129891c82126f1d6e4cb": {
 "url": "https://seminarixoa.eus/programazio-guztia/",
-"orri_url": "https://seminarixoa.eus/programazio-guztia/",
+"orri_url": "https://wait.crowdhandler.com/9BXN9cIs8lEP?url=https%3A%2F%2Fseminarixoa.eus%2Fprogramazio-guztia%2F&ch-public-key=12f6f587891af198005791a2536064dfc6d11c01aa366ac16482d884215953a5&ch-id=tok0RCHCpjkRvHfV",
 "data": "2026-12-17",
-"ekitaldiak": [
-{
-"izenburua": "BERGARAKO MUSIKA ETA DANTZA ESKOLAREN GABONETAKO KONTZERTUA",
-"data_hasiera": "2026-12-18",
-"data_amaiera": null,
-"ordua": "18:45",
-"herria": "Bergara",
-"lekua": "",
-"mota": "kontzertua",
-"url": "https://seminarixoa.eus/gertaera/bergarako-musika-eta-dantza-eskolaren-gabonetako-kontzertua/",
-"hizkuntza": ""
-},
-{
-"izenburua": "ALGARAKA BAKARRIZKETA GAUA",
-"data_hasiera": "2026-12-18",
-"data_amaiera": null,
-"ordua": "20:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "kontzertua",
-"url": "https://seminarixoa.eus/gertaera/algaraka-bakarrizketa-gaua/",
-"hizkuntza": ""
-},
-{
-"izenburua": "GABONETAKO KONTZERTUA",
-"data_hasiera": "2026-12-19",
-"data_amaiera": null,
-"ordua": "20:30",
-"herria": "Bergara",
-"lekua": "",
-"mota": "kontzertua",
-"url": "https://seminarixoa.eus/gertaera/gabonetako-kontzertua/",
-"hizkuntza": ""
-},
-{
-"izenburua": "SUPERTHINGS FILMA",
-"data_hasiera": "2026-12-20",
-"data_amaiera": null,
-"ordua": "17:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "zinema",
-"url": "https://seminarixoa.eus/gertaera/superthings-filma/",
-"hizkuntza": ""
-},
-{
-"izenburua": "RUEGA POR NOSOTRAS",
-"data_hasiera": "2026-12-20",
-"data_amaiera": "2026-12-21",
-"ordua": "19:30",
-"herria": "Bergara",
-"lekua": "",
-"mota": "antzerkia",
-"url": "https://seminarixoa.eus/gertaera/ruega-por-nosotras/",
-"hizkuntza": ""
-},
-{
-"izenburua": "MUGURUZA FM 40 TOUR",
-"data_hasiera": "2026-12-23",
-"data_amaiera": null,
-"ordua": "20:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "kontzertua",
-"url": "https://seminarixoa.eus/gertaera/muguruza-fm-40-tour/",
-"hizkuntza": ""
-},
-{
-"izenburua": "MIKEL MARKEZ",
-"data_hasiera": "2026-12-26",
-"data_amaiera": null,
-"ordua": "20:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "kontzertua",
-"url": "https://seminarixoa.eus/gertaera/mikel-markez/",
-"hizkuntza": ""
-},
-{
-"izenburua": "KATUA KAPELADUNA",
-"data_hasiera": "2026-12-27",
-"data_amaiera": null,
-"ordua": "17:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "antzerkia",
-"url": "https://seminarixoa.eus/gertaera/katua-kapelduna/",
-"hizkuntza": ""
-},
-{
-"izenburua": "KARATEKA",
-"data_hasiera": "2026-12-27",
-"data_amaiera": "2026-12-28",
-"ordua": "19:30",
-"herria": "Bergara",
-"lekua": "",
-"mota": "zinema",
-"url": "https://seminarixoa.eus/gertaera/karateka-2/",
-"hizkuntza": ""
-},
-{
-"izenburua": "LOA ETA LAIA",
-"data_hasiera": "2026-12-29",
-"data_amaiera": null,
-"ordua": "17:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "antzerkia",
-"url": "https://seminarixoa.eus/gertaera/loa-eta-laia/",
-"hizkuntza": ""
-},
-{
-"izenburua": "EL TREN FLUVIAL",
-"data_hasiera": "2026-12-30",
-"data_amaiera": null,
-"ordua": "20:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "antzerkia",
-"url": "https://seminarixoa.eus/gertaera/el-tren-fluvial/",
-"hizkuntza": ""
-},
-{
-"izenburua": "EMAKUME OKERRAK",
-"data_hasiera": "2027-01-02",
-"data_amaiera": null,
-"ordua": "20:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "antzerkia",
-"url": "https://seminarixoa.eus/gertaera/emakume-okerrak/",
-"hizkuntza": ""
-},
-{
-"izenburua": "HANSEL Y GRETEL: MISION BELLA DURMIENTE",
-"data_hasiera": "2027-01-03",
-"data_amaiera": null,
-"ordua": "17:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "antzerkia",
-"url": "https://seminarixoa.eus/gertaera/hansel-y-gretel-mision-bella-durmiente/",
-"hizkuntza": ""
-},
-{
-"izenburua": "SCROOGE Y LOS FANTASMAS DE LA NAVIDAD",
-"data_hasiera": "2027-01-03",
-"data_amaiera": "2027-01-04",
-"ordua": "19:30",
-"herria": "Bergara",
-"lekua": "",
-"mota": "antzerkia",
-"url": "https://seminarixoa.eus/gertaera/scrooge-y-los-fantasma-de-la-navidad/",
-"hizkuntza": ""
-},
-{
-"izenburua": "FATHERLAND",
-"data_hasiera": "2027-01-06",
-"data_amaiera": null,
-"ordua": "20:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "antzerkia",
-"url": "https://seminarixoa.eus/gertaera/fatherland/",
-"hizkuntza": ""
-},
-{
-"izenburua": "TRETATXU",
-"data_hasiera": "2027-01-09",
-"data_amaiera": null,
-"ordua": "18:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "antzerkia",
-"url": "https://seminarixoa.eus/gertaera/tretatxu/",
-"hizkuntza": ""
-},
-{
-"izenburua": "CHARLIE, SUPERTXAKURRA",
-"data_hasiera": "2027-01-10",
-"data_amaiera": null,
-"ordua": "17:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "zinema",
-"url": "https://seminarixoa.eus/gertaera/charlie-supertxakurra/",
-"hizkuntza": ""
-},
-{
-"izenburua": "PUEDES VERLO TODO",
-"data_hasiera": "2027-01-13",
-"data_amaiera": null,
-"ordua": "20:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "antzerkia",
-"url": "https://seminarixoa.eus/gertaera/puedes-verlo-todo/",
-"hizkuntza": ""
-},
-{
-"izenburua": "MINOTAURO",
-"data_hasiera": "2027-01-20",
-"data_amaiera": null,
-"ordua": "20:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "antzerkia",
-"url": "https://seminarixoa.eus/gertaera/minotauro/",
-"hizkuntza": ""
-},
-{
-"izenburua": "EKARREKIN BERRIZ",
-"data_hasiera": "2027-01-23",
-"data_amaiera": null,
-"ordua": "20:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "antzerkia",
-"url": "https://seminarixoa.eus/gertaera/ekarrekin-berriz/",
-"hizkuntza": ""
-},
-{
-"izenburua": "SUCCEDERÀ QUESTA NOTTE",
-"data_hasiera": "2027-01-27",
-"data_amaiera": null,
-"ordua": "20:00",
-"herria": "Bergara",
-"lekua": "",
-"mota": "antzerkia",
-"url": "https://seminarixoa.eus/gertaera/succedera-ques/",
-"hizkuntza": ""
-}
-]
+"ekitaldiak": []
 },
 "38b33280f5ed4cd5f23f8c81fd960f1131dcdf4826b64d75399b84d36356f5b3": {
 "url": "https://www.serantes.com/",
@@ -6360,116 +5530,17 @@
 }
 ]
 },
-"d4afe6ec82fb3ae1d88a4c41da7244b136a4286a5e48eb586b15c71406ec9c31": {
+"8e8fecdd704640e9ba4f4f901da50b22dcb8757c7da1eb376aff88f4e672f96a": {
 "url": "https://www.donostia.eus/eu/agenda",
 "orri_url": "https://www.donostia.eus/eu/agenda",
 "data": "2026-12-17",
 "ekitaldiak": [
 {
-"izenburua": "Gabonetako Azoka",
-"data_hasiera": "2026-12-04",
-"data_amaiera": "2027-01-06",
-"ordua": "11:00",
-"herria": "Donostia",
-"lekua": "Pº Urumea + Ramon Labayen",
-"mota": "azoka",
-"url": "https://www.donostia.eus/eu/agenda/gabonetako-azoka",
-"hizkuntza": ""
-},
-{
-"izenburua": "Chicas de calendario",
-"data_hasiera": "2026-12-17",
-"data_amaiera": null,
-"ordua": "18:00",
-"herria": "Donostia",
-"lekua": "Lugaritz K.E",
-"mota": "antzerkia",
-"url": "https://www.donostia.eus/eu/agenda/chicas-de-calendario",
-"hizkuntza": ""
-},
-{
-"izenburua": "Lan hitzarmenak eta lan kontratuak",
-"data_hasiera": "2026-12-17",
-"data_amaiera": null,
-"ordua": "18:00",
-"herria": "Donostia",
-"lekua": "Kontadores",
-"mota": "hitzaldia",
-"url": "https://www.donostia.eus/eu/agenda/lan-hitzarmenak-eta-lan-kontratuak",
-"hizkuntza": ""
-},
-{
-"izenburua": "Ehun trinkoan ebaki txikiak",
-"data_hasiera": "2026-12-17",
-"data_amaiera": null,
-"ordua": "18:00",
-"herria": "Donostia",
-"lekua": "Tabakalera",
-"mota": "erakusketa",
-"url": "https://www.donostia.eus/eu/agenda/ehun-trinkoan-ebaki-txikiak-1",
-"hizkuntza": "eu"
-},
-{
-"izenburua": "Herrerako Comboak",
-"data_hasiera": "2026-12-17",
-"data_amaiera": null,
-"ordua": "18:30",
-"herria": "Donostia",
-"lekua": "Intxaurrondo K.E",
-"mota": "kontzertua",
-"url": "https://www.donostia.eus/eu/agenda/herrerako-comboak",
-"hizkuntza": ""
-},
-{
-"izenburua": "Liburu aurkezpena: 'Altza-Historia'",
-"data_hasiera": "2026-12-17",
-"data_amaiera": null,
-"ordua": "18:30",
-"herria": "Donostia",
-"lekua": "Tomasene K.E",
-"mota": "hitzaldia",
-"url": "https://www.donostia.eus/eu/agenda/altza-historia",
-"hizkuntza": ""
-},
-{
-"izenburua": "Aurkezpena: \"Iruñeko Topaketak...\" eta proiekzioa",
-"data_hasiera": "2026-12-17",
-"data_amaiera": null,
-"ordua": "18:30",
-"herria": "Donostia",
-"lekua": "Kutxa Fundazioa Kubo",
-"mota": "hitzaldia",
-"url": "https://www.donostia.eus/eu/agenda/iruneko-topaketak-eta-proiekzioa",
-"hizkuntza": ""
-},
-{
-"izenburua": "Sinkronia",
-"data_hasiera": "2026-12-17",
-"data_amaiera": null,
-"ordua": "19:00",
-"herria": "Donostia",
-"lekua": "San Telmo Museoa",
-"mota": "zinema",
-"url": "https://www.donostia.eus/eu/agenda/sinkronia",
-"hizkuntza": ""
-},
-{
-"izenburua": "Errezitaldia: 'Christmas in Versailles'",
-"data_hasiera": "2026-12-17",
-"data_amaiera": null,
-"ordua": "19:00",
-"herria": "Donostia",
-"lekua": "Principe Zinemak",
-"mota": "kontzertua",
-"url": "https://www.donostia.eus/eu/agenda/christmas-in-versailles",
-"hizkuntza": ""
-},
-{
 "izenburua": "Kutxa Fundazioa Kluba 10 urte: 'NODE'",
 "data_hasiera": "2026-12-17",
 "data_amaiera": null,
 "ordua": "",
-"herria": "Donostia",
+"herria": "",
 "lekua": "",
 "mota": "erakusketa",
 "url": "https://www.donostia.eus/eu/w/node",
@@ -6480,7 +5551,7 @@
 "data_hasiera": "2026-12-17",
 "data_amaiera": null,
 "ordua": "",
-"herria": "Donostia",
+"herria": "",
 "lekua": "",
 "mota": "kontzertua",
 "url": "https://www.donostia.eus/eu/w/concierto-de-navidad-de-el-diario-vasco",
@@ -6491,10 +5562,109 @@
 "data_hasiera": "2026-12-17",
 "data_amaiera": null,
 "ordua": "",
-"herria": "Donostia",
+"herria": "",
 "lekua": "",
 "mota": "zinema",
 "url": "https://www.donostia.eus/eu/w/laventura",
+"hizkuntza": ""
+},
+{
+"izenburua": "Gabonetako Azoka",
+"data_hasiera": "2026-12-04",
+"data_amaiera": "2027-01-06",
+"ordua": "",
+"herria": "",
+"lekua": "Pº Urumea + Ramon Labayen",
+"mota": "jaiak",
+"url": "https://www.donostia.eus/eu/agenda/gabonetako-azoka",
+"hizkuntza": ""
+},
+{
+"izenburua": "Chicas de calendario",
+"data_hasiera": "2026-12-17",
+"data_amaiera": null,
+"ordua": "18:00",
+"herria": "",
+"lekua": "Lugaritz K.E",
+"mota": "antzerkia",
+"url": "https://www.donostia.eus/eu/agenda/chicas-de-calendario",
+"hizkuntza": ""
+},
+{
+"izenburua": "Lan hitzarmenak eta lan kontratuak",
+"data_hasiera": "2026-12-17",
+"data_amaiera": null,
+"ordua": "18:00",
+"herria": "",
+"lekua": "Kontadores",
+"mota": "hitzaldia",
+"url": "https://www.donostia.eus/eu/agenda/lan-hitzarmenak-eta-lan-kontratuak",
+"hizkuntza": ""
+},
+{
+"izenburua": "Bisita solasaldia: 'Ehun trinkoan ebaki txikiak'",
+"data_hasiera": "2026-12-17",
+"data_amaiera": null,
+"ordua": "18:00",
+"herria": "",
+"lekua": "Tabakalera",
+"mota": "erakusketa",
+"url": "https://www.donostia.eus/eu/agenda/ehun-trinkoan-ebaki-txikiak-1",
+"hizkuntza": "eu"
+},
+{
+"izenburua": "Herrerako Comboak",
+"data_hasiera": "2026-12-17",
+"data_amaiera": null,
+"ordua": "18:30",
+"herria": "",
+"lekua": "Intxaurrondo K.E",
+"mota": "kontzertua",
+"url": "https://www.donostia.eus/eu/agenda/herrerako-comboak",
+"hizkuntza": ""
+},
+{
+"izenburua": "Liburu aurkezpena: 'Altza-Historia'",
+"data_hasiera": "2026-12-17",
+"data_amaiera": null,
+"ordua": "18:30",
+"herria": "",
+"lekua": "Tomasene K.E",
+"mota": "hitzaldia",
+"url": "https://www.donostia.eus/eu/agenda/altza-historia",
+"hizkuntza": ""
+},
+{
+"izenburua": "Aurkezpena: \"Iruñeko Topaketak...\" eta proiekzioa",
+"data_hasiera": "2026-12-17",
+"data_amaiera": null,
+"ordua": "18:30",
+"herria": "",
+"lekua": "Kutxa Fundazioa Kubo",
+"mota": "hitzaldia",
+"url": "https://www.donostia.eus/eu/agenda/iruneko-topaketak-eta-proiekzioa",
+"hizkuntza": ""
+},
+{
+"izenburua": "Sinkronia",
+"data_hasiera": "2026-12-17",
+"data_amaiera": null,
+"ordua": "19:00",
+"herria": "",
+"lekua": "San Telmo Museoa",
+"mota": "zinema",
+"url": "https://www.donostia.eus/eu/agenda/sinkronia",
+"hizkuntza": ""
+},
+{
+"izenburua": "Errezitaldia: 'Christmas in Versailles'",
+"data_hasiera": "2026-12-17",
+"data_amaiera": null,
+"ordua": "19:00",
+"herria": "",
+"lekua": "Principe Zinemak",
+"mota": "kontzertua",
+"url": "https://www.donostia.eus/eu/agenda/christmas-in-versailles",
 "hizkuntza": ""
 }
 ]
@@ -9004,6 +8174,327 @@
 }
 ]
 },
+"61b5cdb45a6f2219ec462dcd3c6b9b576544e0c25608f7732591d0b87a764dee": {
+"url": "https://www.uhartearakil.eus/index.asp?idi=EU&p1=kultur-agenda",
+"orri_url": "https://www.uhartearakil.eus/index.asp?idi=EU&p1=kultur-agenda",
+"data": "2026-12-17",
+"ekitaldiak": [
+{
+"izenburua": "2026KO SAN JUAN FESTAK",
+"data_hasiera": "2026-06-12",
+"data_amaiera": "2026-12-31",
+"ordua": "",
+"herria": "Uharte Arakil",
+"lekua": "",
+"mota": "jaiak",
+"url": "https://www.uhartearakil.eus/index.asp?idi=EU&p1=&p2=1&p3=2026-12-06&p4=2026ko-san-juan-festak",
+"hizkuntza": ""
+}
+]
+},
+"e67323515850cb40d2003f00c3c7963762b7772394dca70c4dee1da332026438": {
+"url": "https://ultzama.eus/agenda",
+"orri_url": "https://ultzama.eus/agenda",
+"data": "2026-12-17",
+"ekitaldiak": [
+{
+"izenburua": "Erakusketa: IMPULSA ECA: laneratzearen aldeko apustu bat",
+"data_hasiera": "2027-01-01",
+"data_amaiera": "2027-01-31",
+"ordua": "",
+"herria": "",
+"lekua": "Larraintzarko Gizarte Etxea",
+"mota": "erakusketa",
+"url": "https://ultzama.eus/agenda/erakusketa-impulsa-eca-laneratzearen-aldeko-apustu-bat",
+"hizkuntza": ""
+},
+{
+"izenburua": "Dokumentala: “ZAINKETAK ULTZAMALDEAN”",
+"data_hasiera": "2027-01-18",
+"data_amaiera": null,
+"ordua": "19:00",
+"herria": "Lantz (Ostatua)",
+"lekua": "",
+"mota": "zinema",
+"url": "https://ultzama.eus/agenda/dokumentala-zainketak-ultzamaldean",
+"hizkuntza": ""
+}
+]
+},
+"99e3ba896424f45d177940633535dda7b80eabeac6a611d59613856948eb82cf": {
+"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/",
+"orri_url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/",
+"data": "2026-12-17",
+"ekitaldiak": [
+{
+"izenburua": "HAURRENTZAKO GABONETAKO KRISMA ETA IPUIN LEHIAKETAKO SARI BANAKETA",
+"data_hasiera": "2026-12-17",
+"data_amaiera": null,
+"ordua": "18:00",
+"herria": "Zumarraga",
+"lekua": "Zelai Arizti kultur etxea",
+"mota": "lehiaketak",
+"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20106-haurrentzako-gabonetako-krisma-eta-ipuin-lehiaketako-sari-banaketa/",
+"hizkuntza": ""
+},
+{
+"izenburua": "GABONETAKO KONTZERTUA",
+"data_hasiera": "2026-12-18",
+"data_amaiera": null,
+"ordua": "19:30",
+"herria": "Urretxu",
+"lekua": "San Martin de Tours eliza",
+"mota": "kontzertua",
+"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/19729-gabonetako-kontzertua/",
+"hizkuntza": ""
+},
+{
+"izenburua": "BUTAK 21: ROSE",
+"data_hasiera": "2026-12-18",
+"data_amaiera": null,
+"ordua": "20:30",
+"herria": "Zumarraga",
+"lekua": "Zelai Arizti aretoa",
+"mota": "zinema",
+"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20378-butak-21-rose/",
+"hizkuntza": ""
+},
+{
+"izenburua": "GOIARGI ABESBATZAREN GABONETAKO KONTZERTUA",
+"data_hasiera": "2026-12-20",
+"data_amaiera": null,
+"ordua": "13:00",
+"herria": "Urretxu",
+"lekua": "San Martin de Tours eliza",
+"mota": "kontzertua",
+"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20108-goiargi-abesbatzaren-gabonetako-kontzertua/",
+"hizkuntza": ""
+},
+{
+"izenburua": "SEMAFOROA Logela Multimedia",
+"data_hasiera": "2026-12-20",
+"data_amaiera": null,
+"ordua": "17:00",
+"herria": "Urretxu",
+"lekua": "Labeaga Aretoa",
+"mota": "antzerkia",
+"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20360-semaforoa-logela-multimedia/",
+"hizkuntza": ""
+},
+{
+"izenburua": "GABONETAKO KONTZERTUA",
+"data_hasiera": "2026-12-21",
+"data_amaiera": null,
+"ordua": "19:00",
+"herria": "Urretxu",
+"lekua": "Labeaga Aretoa",
+"mota": "kontzertua",
+"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20374-gabonetako-kontzertua/",
+"hizkuntza": ""
+},
+{
+"izenburua": "GABON EGUNA",
+"data_hasiera": "2026-12-24",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Urretxu eta Zumarraga",
+"lekua": "Urretxu eta Zumarragako kaleak",
+"mota": "jaiak",
+"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20109-gabon-eguna/",
+"hizkuntza": ""
+},
+{
+"izenburua": "KONTZERTUA: RUPER ORDORIKA",
+"data_hasiera": "2026-12-26",
+"data_amaiera": null,
+"ordua": "19:00",
+"herria": "Urretxu",
+"lekua": "Labeaga Aretoa",
+"mota": "kontzertua",
+"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20375-kontzertua-ruper-ordorika/",
+"hizkuntza": ""
+},
+{
+"izenburua": "GABONETAKO HAURRENTZAKO PARKEA",
+"data_hasiera": "2026-12-28",
+"data_amaiera": "2026-12-30",
+"ordua": "",
+"herria": "Urretxu",
+"lekua": "Ederrena Pilotalekua",
+"mota": "haurrak",
+"url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20110-gabonetako-haurrentzako-parkea/",
+"hizkuntza": ""
+}
+]
+},
+"0f504f98d5ced3a9013490fe1372c182b653dec503f7b01a17f79bd67d2c1f0b": {
+"url": "https://www.urrugne.fr/agenda",
+"orri_url": "https://www.urrugne.fr/agenda",
+"data": "2026-12-17",
+"ekitaldiak": [
+{
+"izenburua": "Marché de Noël d'Urrugne",
+"data_hasiera": "2026-12-18",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Urruña",
+"lekua": "",
+"mota": "azoka",
+"url": "https://www.urrugne.fr/marche-de-noel-d-urrugne",
+"hizkuntza": ""
+},
+{
+"izenburua": "Marché de Noël d'Urrugne",
+"data_hasiera": "2026-12-19",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Urruña",
+"lekua": "",
+"mota": "azoka",
+"url": "https://www.urrugne.fr/marche-de-noel-d-urrugne-2",
+"hizkuntza": ""
+},
+{
+"izenburua": "Marché de Noël d'Urrugne",
+"data_hasiera": "2026-12-20",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Urruña",
+"lekua": "",
+"mota": "azoka",
+"url": "https://www.urrugne.fr/marche-de-noel-d-urrugne-3",
+"hizkuntza": ""
+},
+{
+"izenburua": "Mutxiko",
+"data_hasiera": "2026-12-20",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Urruña",
+"lekua": "",
+"mota": "dantza",
+"url": "https://www.urrugne.fr/mutxiko",
+"hizkuntza": ""
+},
+{
+"izenburua": "Jeux gonflables - Ttiki Park",
+"data_hasiera": "2026-12-26",
+"data_amaiera": "2026-12-30",
+"ordua": "",
+"herria": "Urruña",
+"lekua": "",
+"mota": "haurrak",
+"url": "https://www.urrugne.fr/jeux-gonflables-ttiki-park",
+"hizkuntza": ""
+}
+]
+},
+"2533273fddd1cc9305c236918994a17f9a3999ad09a0f3f072d9543996c70f5c": {
+"url": "https://www.ustaritz.fr/fr/agenda.html",
+"orri_url": "https://www.ustaritz.fr/fr/agenda.html",
+"data": "2026-12-17",
+"ekitaldiak": [
+{
+"izenburua": "ECOLE ARRAUNTZ - BOOM DE NOEL",
+"data_hasiera": "2026-12-18",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Uztaritze",
+"lekua": "",
+"mota": "jaiak",
+"url": "https://www.ustaritz.fr/fr/fr/evenement/ecole-arrauntz-boom-de-noel.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=18&cHash=a1a80e14b1892f4e036decb15e6df48e",
+"hizkuntza": ""
+},
+{
+"izenburua": "KUTUN - OLENTZERO",
+"data_hasiera": "2026-12-18",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Uztaritze",
+"lekua": "",
+"mota": "jaiak",
+"url": "https://www.ustaritz.fr/fr/fr/evenement/kutun-olentzero-1.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=18&cHash=dd53c51ba8779d9edb7074614df4969f",
+"hizkuntza": ""
+},
+{
+"izenburua": "STAGE DE SELF DEFENSE - 100% FEMININ",
+"data_hasiera": "2026-12-20",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Uztaritze",
+"lekua": "",
+"mota": "tailerra",
+"url": "https://www.ustaritz.fr/fr/fr/evenement/stage-de-self-defense-100-feminin.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=20&cHash=96d691cdb562487056f65fc7eb690c68",
+"hizkuntza": ""
+},
+{
+"izenburua": "LAPURTARRAK - CONCERT DE NOEL",
+"data_hasiera": "2026-12-20",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Uztaritze",
+"lekua": "",
+"mota": "kontzertua",
+"url": "https://www.ustaritz.fr/fr/fr/evenement/lapurtarrak-concert-de-noel-1.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=20&cHash=7a4ae945cda844d3fd7db0a420865b6b",
+"hizkuntza": ""
+},
+{
+"izenburua": "FEERIES DE NOËL – CONCERT ET ILLUMINATIONS",
+"data_hasiera": "2026-12-26",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Uztaritze",
+"lekua": "",
+"mota": "kontzertua",
+"url": "https://www.ustaritz.fr/fr/fr/evenement/feeries-de-noel-concert-et-illuminations.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=26&cHash=db2850bd352df14520763426eeb2840",
+"hizkuntza": ""
+},
+{
+"izenburua": "COMITE DES FETES D'ARRAUNTZ - MECHOUIS",
+"data_hasiera": "2027-01-23",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Uztaritze",
+"lekua": "",
+"mota": "jaiak",
+"url": "https://www.ustaritz.fr/fr/fr/evenement/comite-des-fetes-darrauntz-mechouis.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2027&tx_cal_controller%5Bmonth%5D=01&tx_cal_controller%5Bday%5D=23&cHash=7e81b591db2fdfedb39ab096558c693d",
+"hizkuntza": ""
+},
+{
+"izenburua": "ERROBIKO KASKAROTAK",
+"data_hasiera": "2027-01-24",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Uztaritze",
+"lekua": "",
+"mota": "dantza",
+"url": "https://www.ustaritz.fr/fr/fr/evenement/errobiko-kaskarotak-1.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2027&tx_cal_controller%5Bmonth%5D=01&tx_cal_controller%5Bday%5D=24&cHash=5f5e9012c439aba6011daffda9e60b39",
+"hizkuntza": ""
+},
+{
+"izenburua": "IKASTOLA TOR MAGOA - LE MAGICIEN TOR",
+"data_hasiera": "2027-01-24",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Uztaritze",
+"lekua": "",
+"mota": "antzerkia",
+"url": "https://www.ustaritz.fr/fr/fr/evenement/ikastola-tor-magoa-le-magicien-tor.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2027&tx_cal_controller%5Bmonth%5D=01&tx_cal_controller%5Bday%5D=24&cHash=7fbda3482499cde5219f9855c6a650f6",
+"hizkuntza": ""
+},
+{
+"izenburua": "HERRI SOINU - HARTZARO FESTIBALA",
+"data_hasiera": "2027-01-26",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Uztaritze",
+"lekua": "",
+"mota": "jaiak",
+"url": "https://www.ustaritz.fr/fr/fr/evenement/herri-soinu-artzaro-festibala.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2027&tx_cal_controller%5Bmonth%5D=01&tx_cal_controller%5Bday%5D=26&cHash=9e2465f2f59a11b8f397795d99c463db",
+"hizkuntza": ""
+}
+]
+},
 "dbac2182b6c858c5f1fb01e20259c2b1c1e561988b9db9ebc9ce43c1edd5b3cc": {
 "url": "https://www.villabuenadealava.org/es/agenda/",
 "orri_url": "https://www.villabuenadealava.org/es/agenda/",
@@ -9078,11 +8569,306 @@
 }
 ]
 },
+"3e3ffa0f33efda7c8c892082d9a073081b3749c1eb16c69f9d606695cecb43e2": {
+"url": "https://www.zerain.eus/aktualitatea/agenda/",
+"orri_url": "https://www.zerain.eus/aktualitatea/agenda/",
+"data": "2026-12-17",
+"ekitaldiak": []
+},
+"7bc05c99217a49443668583a594badf62d743bb90f3c89b5e564b0d9764daa0e": {
+"url": "https://mairie-ciboure.fr/agenda",
+"orri_url": "https://mairie-ciboure.fr/agenda",
+"data": "2026-12-17",
+"ekitaldiak": [
+{
+"izenburua": "C'est Noël à Ciboure ! Défilé d'Olentzero",
+"data_hasiera": "2026-12-18",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Ziburu",
+"lekua": "",
+"mota": "jaiak",
+"url": "https://mairie-ciboure.fr/c-est-noel-a-ciboure-defile-d-olentzero",
+"hizkuntza": ""
+},
+{
+"izenburua": "Les Portes Ouvertes de Noël - Egiategia",
+"data_hasiera": "2026-12-19",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Ziburu",
+"lekua": "",
+"mota": "erakusketa",
+"url": "https://mairie-ciboure.fr/les-portes-ouvertes-de-noel-egiategia",
+"hizkuntza": ""
+},
+{
+"izenburua": "Marché de produits régionaux",
+"data_hasiera": "2026-12-20",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Ziburu",
+"lekua": "",
+"mota": "azoka",
+"url": "https://mairie-ciboure.fr/marche-de-produits-regionaux",
+"hizkuntza": ""
+},
+{
+"izenburua": "Concert de Noël : choeurs pour coeur",
+"data_hasiera": "2026-12-22",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Ziburu",
+"lekua": "",
+"mota": "kontzertua",
+"url": "https://mairie-ciboure.fr/concert-de-noel-choeurs-pour-coeur",
+"hizkuntza": ""
+},
+{
+"izenburua": "Golf : Coupe de Noël",
+"data_hasiera": "2026-12-22",
+"data_amaiera": "2026-12-23",
+"ordua": "",
+"herria": "Ziburu",
+"lekua": "",
+"mota": "kirola",
+"url": "https://mairie-ciboure.fr/golf-coupe-de-noel",
+"hizkuntza": ""
+},
+{
+"izenburua": "Visite Pays d'Art et d'Histoire : Le couvent des Récollets, histoire et restauration",
+"data_hasiera": "2026-12-23",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Ziburu",
+"lekua": "",
+"mota": "erakusketa",
+"url": "https://mairie-ciboure.fr/visite-pays-d-art-et-d-histoire-le-couvent-des-recollets-histoire-et-restauration",
+"hizkuntza": ""
+}
+]
+},
 "5efcfed0ba5338bb5cc93b5377d4eacaac6c767c15892de0840f9cd55e299a1e": {
 "url": "https://cendeadecizur.es/2026/11/27/actividades-navidenas-2026/",
 "orri_url": "https://cendeadecizur.es/2026/11/27/actividades-navidenas-2026/",
 "data": "2026-12-17",
 "ekitaldiak": []
+},
+"0dc85936589b3f45334ca8c69c05cbeef0b8bc02a8a4be3c76f779139d2d7780": {
+"url": "https://zumaia.eus/eu/agenda",
+"orri_url": "https://zumaia.eus/eu/agenda",
+"data": "2026-12-17",
+"ekitaldiak": [
+{
+"izenburua": "DISTIRAren erakusketa kolektiboa",
+"data_hasiera": "2026-12-18",
+"data_amaiera": "2027-01-05",
+"ordua": "",
+"herria": "",
+"lekua": "OXFORD ARETOA",
+"mota": "erakusketa",
+"url": "https://zumaia.eus/eu/turismoa/agenda/distiraren-erakusketa-kolektiboa",
+"hizkuntza": ""
+},
+{
+"izenburua": "Futbola: asteburu honetako partidak",
+"data_hasiera": "2026-12-19",
+"data_amaiera": "2026-12-20",
+"ordua": "",
+"herria": "",
+"lekua": "Aita Mari futbol zelaia",
+"mota": "kirola",
+"url": "https://zumaia.eus/eu/agenda/futbola-asteburu-honetako-partidak-14",
+"hizkuntza": ""
+},
+{
+"izenburua": "Zine forum: \"Moscas\"",
+"data_hasiera": "2026-12-17",
+"data_amaiera": "2026-12-17",
+"ordua": "19:00",
+"herria": "",
+"lekua": "Aita Mari zinema",
+"mota": "zinema",
+"url": "https://zumaia.eus/eu/turismoa/agenda/zine-forum-moscas",
+"hizkuntza": ""
+},
+{
+"izenburua": "Zinea helduak: \"Scrooge y los fantasmas de la Navidad\"",
+"data_hasiera": "2026-12-18",
+"data_amaiera": "2026-12-21",
+"ordua": "19:00",
+"herria": "",
+"lekua": "Aita Mari aretoa",
+"mota": "zinema",
+"url": "https://zumaia.eus/eu/turismoa/agenda/zinea-helduak-scrooge-y-los-fantasmas-de-la-navidad-1",
+"hizkuntza": ""
+},
+{
+"izenburua": "\"Iktus baten ondoren etxera itzultzea\" Kontzertu solidarioa - ZUMBig Band",
+"data_hasiera": "2026-12-18",
+"data_amaiera": "2026-12-18",
+"ordua": "19:30",
+"herria": "",
+"lekua": "Torreateko aretoa, Komentua",
+"mota": "kontzertua",
+"url": "https://zumaia.eus/eu/turismoa/agenda/iktus-baten-ondoren-etxera-itzultzea-kontzertu-solidarioa-zumbig-band",
+"hizkuntza": ""
+},
+{
+"izenburua": "Eskubaloia: asteburu honetako partidak",
+"data_hasiera": "2026-12-19",
+"data_amaiera": "2026-12-20",
+"ordua": "",
+"herria": "",
+"lekua": "Lubaki kiroldegia",
+"mota": "kirola",
+"url": "https://zumaia.eus/eu/agenda/eskubaloia-asteburu-honetako-partidak-13",
+"hizkuntza": ""
+},
+{
+"izenburua": "GABON ARRATS, LAISTER URTATS - San Pedro abesbatza",
+"data_hasiera": "2026-12-19",
+"data_amaiera": "2026-12-19",
+"ordua": "20:00",
+"herria": "",
+"lekua": "Parrokia",
+"mota": "kontzertua",
+"url": "https://zumaia.eus/eu/turismoa/agenda/gabon-arrats-laister-urtats-san-pedro-abesbatza",
+"hizkuntza": ""
+},
+{
+"izenburua": "Haur antzerkia: AMA, AMAMA, MAMUAK! - Naita produkzioak",
+"data_hasiera": "2026-12-20",
+"data_amaiera": "2026-12-20",
+"ordua": "12:00",
+"herria": "",
+"lekua": "Aita Mari antzokia",
+"mota": "antzerkia",
+"url": "https://zumaia.eus/eu/turismoa/agenda/haur-antzerkia-ama-amama-mamuak-naita-produkzioak",
+"hizkuntza": ""
+},
+{
+"izenburua": "Ipuin kontaketa: \"Neguko gizontxo bizarduna\"",
+"data_hasiera": "2026-12-22",
+"data_amaiera": "2026-12-22",
+"ordua": "17:30",
+"herria": "",
+"lekua": "Haur liburutegian",
+"mota": "kontaketa",
+"url": "https://zumaia.eus/eu/turismoa/agenda/ipuin-kontaketa-neguko-gizontxo-bizarduna-1",
+"hizkuntza": ""
+},
+{
+"izenburua": "Zinea helduak: \"El mal padre\"",
+"data_hasiera": "2026-12-26",
+"data_amaiera": "2026-12-28",
+"ordua": "19:00",
+"herria": "",
+"lekua": "Aita Mari aretoa",
+"mota": "zinema",
+"url": "https://zumaia.eus/eu/turismoa/agenda/zinea-helduak-el-mal-padre",
+"hizkuntza": ""
+},
+{
+"izenburua": "Haurren zinema: \"Rebelde, nacida para ser libre\"",
+"data_hasiera": "2026-12-27",
+"data_amaiera": "2026-12-27",
+"ordua": "16:30",
+"herria": "",
+"lekua": "Aita Mari aretoa",
+"mota": "zinema",
+"url": "https://zumaia.eus/eu/turismoa/agenda/haurren-zinema-rebelde-nacida-para-ser-libre",
+"hizkuntza": ""
+},
+{
+"izenburua": "Gabonetako haur parkea",
+"data_hasiera": "2026-12-28",
+"data_amaiera": "2026-12-28",
+"ordua": "",
+"herria": "",
+"lekua": "Aitzuri pilotalekua",
+"mota": "haurrak",
+"url": "https://zumaia.eus/eu/turismoa/agenda/gabonetako-haur-parkea-5",
+"hizkuntza": ""
+},
+{
+"izenburua": "Bertsolari gazteen saioa Zumaian",
+"data_hasiera": "2026-12-30",
+"data_amaiera": "2026-12-30",
+"ordua": "19:00",
+"herria": "",
+"lekua": "Alondegiko Oxford aretoan",
+"mota": "bertsoak",
+"url": "https://zumaia.eus/eu/turismoa/agenda/bertsolari-gazteen-saioa-zumaian",
+"hizkuntza": ""
+},
+{
+"izenburua": "Kabalgata ibilbidea",
+"data_hasiera": "2027-01-05",
+"data_amaiera": "2027-01-05",
+"ordua": "18:30",
+"herria": "Zumaia",
+"lekua": "",
+"mota": "jaiak",
+"url": "https://zumaia.eus/eu/turismoa/agenda/kabalgata-ibilbidea-1",
+"hizkuntza": ""
+},
+{
+"izenburua": "GOSPEL ZIKLOA: Elvis Gospel, Goiko gelaren eskutik",
+"data_hasiera": "2027-01-17",
+"data_amaiera": "2027-01-17",
+"ordua": "19:00",
+"herria": "",
+"lekua": "Torreateko aretoa, Komentua",
+"mota": "kontzertua",
+"url": "https://zumaia.eus/eu/turismoa/agenda/elvis-gospel-goiko-gela",
+"hizkuntza": ""
+},
+{
+"izenburua": "Haur antzerkia: \"Tretatxu\"",
+"data_hasiera": "2027-01-24",
+"data_amaiera": "2027-01-24",
+"ordua": "12:00",
+"herria": "",
+"lekua": "Aita Mari aretoa",
+"mota": "antzerkia",
+"url": "https://zumaia.eus/eu/turismoa/agenda/haur-antzerkia-tretatxu",
+"hizkuntza": ""
+},
+{
+"izenburua": "Antzerkia: \"Sidari\"",
+"data_hasiera": "2027-01-29",
+"data_amaiera": "2027-01-29",
+"ordua": "20:00",
+"herria": "",
+"lekua": "Aita Mari aretoa",
+"mota": "antzerkia",
+"url": "https://zumaia.eus/eu/turismoa/agenda/antzerkia-sidari",
+"hizkuntza": ""
+},
+{
+"izenburua": "Haur antzerkia: \"Txepeldunak\"",
+"data_hasiera": "2027-03-07",
+"data_amaiera": "2027-03-07",
+"ordua": "12:00",
+"herria": "",
+"lekua": "Aita Mari aretoa",
+"mota": "antzerkia",
+"url": "https://zumaia.eus/eu/turismoa/agenda/haur-antzerkia-txepeldunak",
+"hizkuntza": ""
+},
+{
+"izenburua": "Antzerkia: \"Adriene Bergson-Johnson\"",
+"data_hasiera": "2027-03-12",
+"data_amaiera": "2027-03-12",
+"ordua": "20:00",
+"herria": "",
+"lekua": "Aita Mari aretoa",
+"mota": "antzerkia",
+"url": "https://zumaia.eus/eu/turismoa/agenda/antzerkia-adriene-bergson-johnson",
+"hizkuntza": ""
+}
+]
 },
 "8a59d59279d4f83662bf777029a3c2ab709ebcb1d74b834c44f712adae7bf7f8": {
 "url": "https://t.me/errekaleorbizirik/165",
@@ -9101,5 +8887,119 @@
 "hizkuntza": "eu"
 }
 ]
+},
+"67f8308473fee915de65df69918751c2ee6f29f07f7edd96cb6fa8467e05c17b": {
+"url": "https://t.me/errekaleorbizirik/167",
+"orri_url": "https://t.me/errekaleorbizirik/167",
+"data": "2026-12-17",
+"ekitaldiak": [
+{
+"izenburua": "Kontzertu akustikoa: Joxepanttoni eta Helios Ruiz",
+"data_hasiera": "2026-12-20",
+"data_amaiera": "2026-12-20",
+"ordua": "12:00",
+"herria": "Gasteiz",
+"lekua": "Errekaleorreko Gaztetxea",
+"mota": "kontzertua",
+"url": "",
+"hizkuntza": ""
+}
+]
+},
+"545189ecb9fd033e994ce204def9a6029e77bbd74a9541e8e97d2e6385335390": {
+"url": "https://t.me/GAZTAINO_info/2421",
+"orri_url": "https://t.me/GAZTAINO_info/2421",
+"data": "2026-12-17",
+"ekitaldiak": []
+},
+"be74c9e88ddb512ed94fc8188268ce940407713668d2a5b46cb08321341e3c5d": {
+"url": "https://t.me/GAZTAINO_info/2424",
+"orri_url": "https://t.me/GAZTAINO_info/2424",
+"data": "2026-12-17",
+"ekitaldiak": [
+{
+"izenburua": "PALESTINA ETA ORAIN ZER?",
+"data_hasiera": "2026-12-19",
+"data_amaiera": null,
+"ordua": "18:00",
+"herria": "Orereta",
+"lekua": "GAZTAÑO Auzoko lokala",
+"mota": "hitzaldia",
+"url": "https://t.me/GAZTAINO_info/2424",
+"hizkuntza": ""
+}
+]
+},
+"5ccc2bea0bd7801a4b4e1ea3da987f1dac91b6cf29fe6e03f30c574cd16db6a1": {
+"url": "https://t.me/GAZTAINO_info/2425",
+"orri_url": "https://t.me/GAZTAINO_info/2425",
+"data": "2026-12-17",
+"ekitaldiak": []
+},
+"f5be3e8e4c35b4025e3abe7764656eec01c59b53a727bd1fffb9233cc09e1755": {
+"url": "https://t.me/GAZTAINO_info/2426",
+"orri_url": "https://t.me/GAZTAINO_info/2426",
+"data": "2026-12-17",
+"ekitaldiak": []
+},
+"7686d7ff5cc6ada65bc3577296c252b859d74e6cbbf6dca7fefee831f1e96373": {
+"url": "https://t.me/GAZTAINO_info/2427",
+"orri_url": "https://t.me/GAZTAINO_info/2427",
+"data": "2026-12-17",
+"ekitaldiak": []
+},
+"e4797bc15c8c9c6c0de0db599fdd34823addf524084ea386d8fb848aefa8af50": {
+"url": "https://t.me/GAZTAINO_info/2429",
+"orri_url": "https://t.me/GAZTAINO_info/2429",
+"data": "2026-12-17",
+"ekitaldiak": []
+},
+"41003ee1cbbac6e1a2f6844bb7b0d1141e461c6a7768ae5839e127f6c11f36b9": {
+"url": "https://t.me/GAZTAINO_info/2430",
+"orri_url": "https://t.me/GAZTAINO_info/2430",
+"data": "2026-12-17",
+"ekitaldiak": []
+},
+"f234659134a03a3fc8b12f9582550401792ab0883d09fee485c51b85f51b4544": {
+"url": "https://t.me/GAZTAINO_info/2431",
+"orri_url": "https://t.me/GAZTAINO_info/2431",
+"data": "2026-12-17",
+"ekitaldiak": []
+},
+"3ed8d84004494a5c39a90ed9ecd0abd511e5f3d939704d02c42660786854c10b": {
+"url": "https://t.me/GAZTAINO_info/2432",
+"orri_url": "https://t.me/GAZTAINO_info/2432",
+"data": "2026-12-17",
+"ekitaldiak": [
+{
+"izenburua": "OLENTZERO eta MARIDOMINGI",
+"data_hasiera": "2026-12-24",
+"data_amaiera": null,
+"ordua": "17:00",
+"herria": "Errenteria",
+"lekua": "Auzoko lokalean",
+"mota": "jaiak",
+"url": "https://t.me/GAZTAINO_info/2432",
+"hizkuntza": "eu"
+}
+]
+},
+"97d957a66d514ea97d3c6b397ff42dc67b1b6496dd5eae14fffa74edd17e0330": {
+"url": "https://t.me/GAZTAINO_info/2433",
+"orri_url": "https://t.me/GAZTAINO_info/2433",
+"data": "2026-12-17",
+"ekitaldiak": []
+},
+"6e631fffd86edcfaeb55f1a8d991bb1b6d76eb002567b66362bcb9be11a1e780": {
+"url": "https://t.me/EHEbizi/2434",
+"orri_url": "https://t.me/EHEbizi/2434",
+"data": "2026-12-17",
+"ekitaldiak": []
+},
+"9fad3ab02d41f03811ad02cf9f07dc4361184d68704652f96311c60dde1392bd": {
+"url": "https://t.me/EHEbizi/2435",
+"orri_url": "https://t.me/EHEbizi/2435",
+"data": "2026-12-17",
+"ekitaldiak": []
 }
 }
