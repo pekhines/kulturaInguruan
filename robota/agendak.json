@@ -47,7 +47,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 74703
+   "tamaina": 76065
   }
  },
  {
@@ -77,19 +77,8 @@
   "lurraldea": "Nafarroa Garaia",
   "webgunea": "https://abaurrepea.com/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://abaurrepea.com/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://abaurrepea.com/comments/feed/"
-   }
-  ],
+  "plataforma": [],
+  "jarioak_hasieran": [],
   "agenda_estekak": []
  },
  {
@@ -103,11 +92,8 @@
   "id": "Q322437",
   "izena": "Ablitas",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "http://www.ablitas.com/",
-  "errorea": null,
-  "plataforma": [],
-  "jarioak_hasieran": [],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q519017",
@@ -188,7 +174,7 @@
    "plataforma": [
     "liferay"
    ],
-   "tamaina": 141933
+   "tamaina": 142888
   }
  },
  {
@@ -259,7 +245,7 @@
     "tribe-events",
     "wordpress"
    ],
-   "tamaina": 95891
+   "tamaina": 97277
   },
   "tribe_api": "http://www.ahetze.fr/wp-json/tribe/events/v1/events"
  },
@@ -315,7 +301,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 99552
+   "tamaina": 101044
   }
  },
  {
@@ -343,60 +329,8 @@
   "id": "Q792921",
   "izena": "Aiegi",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://www.ayegui.org/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.ayegui.org/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.ayegui.org/comments/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.ayegui.org/home/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda",
-    "url": "https://www.ayegui.org/agenda/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "AGENDA Nuestra agenda de los próximos eventos",
-    "url": "http://www.ayegui.org/agenda/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "FIESTAS DE AYEGUI 2019- AIEGIKO JAIAK",
-    "url": "https://www.ayegui.org/galerias/fiestas-de-ayegui-2019-aiegiko-jaiak/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.ayegui.org/agenda/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.ayegui.org/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.ayegui.org/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 147040
-  }
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "FR64086",
@@ -442,7 +376,7 @@
    "jarioak": [],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 14761
+   "tamaina": 13143
   }
  },
  {
@@ -478,7 +412,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 73662
+   "tamaina": 72300
   }
  },
  {
@@ -502,48 +436,11 @@
   "id": "FR64161",
   "izena": "Akamarre",
   "lurraldea": "Nafarroa Beherea",
-  "webgunea": "https://mairie-came.fr/",
+  "webgunea": "https://www.mairie-came.fr/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://mairie-came.fr/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Loto Bingo organisé par l’APE",
-    "url": "https://mairie-came.fr/evenements/loto-bingo-organise-par-lape/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Cérémonie des vœux 2027",
-    "url": "https://mairie-came.fr/evenements/ceremonie-des-voeux-2026-485/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Tous les évènements",
-    "url": "https://mairie-came.fr/evenements/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://mairie-came.fr/evenements/loto-bingo-organise-par-lape/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://mairie-came.fr/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 1,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 174962
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q1639421",
@@ -576,24 +473,17 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 69467
+   "tamaina": 70813
   }
  },
  {
   "id": "FR64016",
   "izena": "Aldude",
   "lurraldea": "Nafarroa Beherea",
-  "webgunea": "https://vallee-aldudes.com/",
+  "webgunea": "http://www.vallee-aldudes.com/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://vallee-aldudes.com/feed/"
-   }
-  ],
+  "plataforma": [],
+  "jarioak_hasieran": [],
   "agenda_estekak": []
  },
  {
@@ -624,23 +514,23 @@
     "kanpokoa": false
    },
    {
-    "testua": "Abe 10 Gabonetako eskulan tailerra",
-    "url": "https://www.alegia.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87501&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
+    "testua": "Abe 23 Gabonetako XXIV. Pilota Topaketa",
+    "url": "https://www.alegia.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87507&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    },
    {
-    "testua": "Abe 13 Gaztain jatea",
-    "url": "https://www.alegia.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87502&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
+    "testua": "Abe 24 Alegiako eskoletako ikasleak kalean kantari",
+    "url": "https://www.alegia.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87508&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    },
    {
-    "testua": "Abe 14 Liburutegia topagune: Idoia Torregarai",
-    "url": "https://www.alegia.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=83505&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
+    "testua": "Abe 24 Gabonetako Kantu Eske Herrikoia",
+    "url": "https://www.alegia.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87509&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    },
    {
-    "testua": "Abe 17 Loatzo musika eskolaren gabonetako emanaldia",
-    "url": "https://www.alegia.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87503&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
+    "testua": "Abe 24 Olentzero eta Mari Domingiren etorrera",
+    "url": "https://www.alegia.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87510&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    }
   ],
@@ -657,7 +547,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 96208
+   "tamaina": 97546
   }
  },
  {
@@ -845,7 +735,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 105850
+   "tamaina": 107184
   }
  },
  {
@@ -861,59 +751,16 @@
   "lurraldea": "Nafarroa Beherea",
   "webgunea": "https://amendeuix-oneix.com/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://amendeuix-oneix.com/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "",
-    "url": "https://amendeuix-oneix.com/agenda-de-prise-de-rendez-vous/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://amendeuix-oneix.com/agenda-de-prise-de-rendez-vous/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://amendeuix-oneix.com/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 158149
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q1636180",
   "izena": "Ameskoabarrena",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://www.amescoabaja.org/",
-  "errorea": null,
-  "plataforma": [],
-  "jarioak_hasieran": [],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda",
-    "url": "https://www.amescoabaja.org/es/ciudadanos/agenda",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.amescoabaja.org/es/ciudadanos/agenda",
-   "jarioak": [],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [],
-   "tamaina": 24080
-  }
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q942106",
@@ -983,28 +830,8 @@
   "id": "Q481760",
   "izena": "Amurrio",
   "lurraldea": "Araba",
-  "webgunea": "http://amurrio.eus/eus/",
-  "errorea": null,
-  "plataforma": [
-   "joomla"
-  ],
-  "jarioak_hasieran": [],
-  "agenda_estekak": [
-   {
-    "testua": "",
-    "url": "https://udala.amurrio.eus/eus/agenda",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://udala.amurrio.eus/eus/agenda",
-   "jarioak": [],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "joomla"
-   ],
-   "tamaina": 127289
-  }
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q1598976",
@@ -1038,53 +865,18 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 67613
+   "tamaina": 68955
   }
  },
  {
   "id": "Q425775",
   "izena": "Andosilla",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://andosilla.net/",
+  "webgunea": "https://www.andosilla.net/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://andosilla.net/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://andosilla.net/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "ACTIVIDADES ECONÓMICAS",
-    "url": "https://andosilla.net/actividades-economicas/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://andosilla.net/actividades-economicas/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://andosilla.net/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://andosilla.net/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 140449
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "FR64024",
@@ -1135,7 +927,7 @@
    "plataforma": [
     "typo3"
    ],
-   "tamaina": 203986
+   "tamaina": 202794
   }
  },
  {
@@ -1191,35 +983,9 @@
   "lurraldea": "Gipuzkoa",
   "webgunea": "https://antzuola.eus/",
   "errorea": null,
-  "plataforma": [
-   "joomla"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://antzuola.eus/?format=feed&type=rss"
-   },
-   {
-    "mota": "application/atom+xml",
-    "url": "https://antzuola.eus/?format=feed&type=atom"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "",
-    "url": "https://antzuola.eus/images/Agenda/AGENDA_ABENDUA_2026_WEBGUNERAKO.jpg",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Jaiak eta ohiturak",
-    "url": "https://antzuola.eus/antzuola/jaiak-eta-ohiturak",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://antzuola.eus/images/Agenda/AGENDA_ABENDUA_2026_WEBGUNERAKO.jpg",
-   "errorea": "robots.txt-ek debekatuta"
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q1636204",
@@ -1232,22 +998,8 @@
   "id": "Q1773024",
   "izena": "Araitz",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://araitz.eus/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://araitz.eus/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://araitz.eus/comments/feed/"
-   }
-  ],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q971263",
@@ -1260,51 +1012,11 @@
   "id": "Q1753006",
   "izena": "Arakil",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://arakil.eus/",
+  "webgunea": "http://www.arakil.eus/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://arakil.eus/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://arakil.eus/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda",
-    "url": "https://arakil.eus/agenda/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "AGENDA",
-    "url": "https://arakil.eus/events/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://arakil.eus/agenda/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://arakil.eus/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://arakil.eus/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 209241
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q1625902",
@@ -1342,7 +1054,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 92322
+   "tamaina": 93656
   }
  },
  {
@@ -1391,7 +1103,7 @@
    ],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 15834
+   "tamaina": 15806
   }
  },
  {
@@ -1405,22 +1117,8 @@
   "id": "Q768954",
   "izena": "Arano",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://arano.eus/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://arano.eus/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://arano.eus/comments/feed/"
-   }
-  ],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q1763689",
@@ -1433,16 +1131,8 @@
   "id": "Q1228124",
   "izena": "Arantzazu",
   "lurraldea": "Bizkaia",
-  "webgunea": "https://www.arantzazukoudala.com/",
-  "errorea": null,
-  "plataforma": [],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.arantzazukoudala.com/_layouts/feed.aspx"
-   }
-  ],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "HTTP 502"
  },
  {
   "id": "Q1645807",
@@ -1559,7 +1249,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 94733
+   "tamaina": 102164
   }
  },
  {
@@ -1649,6 +1339,16 @@
     "kanpokoa": false
    },
    {
+    "testua": "Arguedas presenta una Navidad con actividades para todas las edades, música, cin",
+    "url": "https://www.infoarguedas.com/arguedas-presenta-una-navidad-con-actividades-para-todas-las-edades-musica-cine-y-una-exposicion-de-maquinas-arcade-originales/",
+    "kanpokoa": false
+   },
+   {
+    "testua": "Entrega Calendarios 2027 y Programa de Actividades Navidad Arguedas 2026/2027",
+    "url": "https://www.infoarguedas.com/entrega-calendarios-2027-y-programa-de-actividades-navidad-arguedas-2026-2027/",
+    "kanpokoa": false
+   },
+   {
     "testua": "Actividades",
     "url": "https://www.bardenas.es/actividades/",
     "kanpokoa": true
@@ -1730,21 +1430,10 @@
   "id": "Q1113519",
   "izena": "Armiñon",
   "lurraldea": "Araba",
-  "webgunea": "https://www.cuadrilladeanana.es",
+  "webgunea": "https://www.cuadrilladeanana.es/arminon/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.cuadrilladeanana.es/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.cuadrilladeanana.es/comments/feed/"
-   }
-  ],
+  "plataforma": [],
+  "jarioak_hasieran": [],
   "agenda_estekak": []
  },
  {
@@ -1758,46 +1447,8 @@
   "id": "Q1369040",
   "izena": "Arraia-Maeztu",
   "lurraldea": "Araba",
-  "webgunea": "https://www.arraia-maeztu.eus",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.arraia-maeztu.eus/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.arraia-maeztu.eus/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda / Eventos",
-    "url": "https://www.arraia-maeztu.eus/actualidad/event-directory/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.arraia-maeztu.eus/actualidad/event-directory/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.arraia-maeztu.eus/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.arraia-maeztu.eus/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 134282
-  }
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "FR64038",
@@ -1879,7 +1530,7 @@
    },
    {
     "testua": "Marché d’Arcangues",
-    "url": "https://www.arcangues.fr/agenda/marche-darcangues-10-2/",
+    "url": "https://www.arcangues.fr/agenda/marche-darcangues-10-2-2-3/",
     "kanpokoa": false
    }
   ],
@@ -1928,7 +1579,7 @@
     "tribe-events",
     "wordpress"
    ],
-   "tamaina": 1008893
+   "tamaina": 1014505
   },
   "tribe_api": "https://www.arcangues.fr/wp-json/tribe/events/v1/events"
  },
@@ -1992,24 +1643,8 @@
   "id": "Q1645816",
   "izena": "Arroitz",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://www.arroniz.org/",
-  "errorea": null,
-  "plataforma": [],
-  "jarioak_hasieran": [],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda cultural",
-    "url": "https://www.arroniz.org/es/actualidad/agenda-cultural",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.arroniz.org/es/actualidad/agenda-cultural",
-   "jarioak": [],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [],
-   "tamaina": 26852
-  }
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "FR64468",
@@ -2024,50 +1659,21 @@
   "lurraldea": "Nafarroa Beherea",
   "webgunea": "https://www.saintmartindarrossa.fr/",
   "errorea": null,
-  "plataforma": [
-   "tribe-events",
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.saintmartindarrossa.fr/feed/"
-   },
-   {
-    "mota": "text/calendar",
-    "url": "https://www.saintmartindarrossa.fr/evenements/?ical=1"
-   }
-  ],
+  "plataforma": [],
+  "jarioak_hasieran": [],
   "agenda_estekak": [
    {
-    "testua": "Agenda",
-    "url": "https://www.saintmartindarrossa.fr/evenements/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "dimanche 13/12/2026 Burger gaua",
-    "url": "https://www.saintmartindarrossa.fr/evenements/burger-gaua/",
+    "testua": "Consulter tout l'agenda",
+    "url": "https://www.saintmartindarrossa.fr/agenda",
     "kanpokoa": false
    }
   ],
   "agenda": {
-   "url": "https://www.saintmartindarrossa.fr/evenements/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.saintmartindarrossa.fr/feed/"
-    },
-    {
-     "mota": "text/calendar",
-     "url": "https://www.saintmartindarrossa.fr/evenements/?ical=1"
-    }
-   ],
+   "url": "https://www.saintmartindarrossa.fr/agenda",
+   "jarioak": [],
    "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "tribe-events",
-    "wordpress"
-   ],
-   "tamaina": 47980
+   "plataforma": [],
+   "tamaina": 14527
   }
  },
  {
@@ -2171,7 +1777,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 76043
+   "tamaina": 74792
   }
  },
  {
@@ -2215,7 +1821,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 92003
+   "tamaina": 93362
   }
  },
  {
@@ -2263,22 +1869,8 @@
   "id": "Q4472",
   "izena": "Aulesti",
   "lurraldea": "Bizkaia",
-  "webgunea": "https://aulesti.net/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://aulesti.net/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://aulesti.net/comments/feed/"
-   }
-  ],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "HTTP 521"
  },
  {
   "id": "Q5431",
@@ -2348,7 +1940,7 @@
    "jarioak": [],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 17847
+   "tamaina": 15671
   }
  },
  {
@@ -2416,23 +2008,23 @@
     "kanpokoa": false
    },
    {
-    "testua": "Artisau Azoka",
-    "url": "https://www.azpeitia.eus/agenda/artisau-azoka",
+    "testua": "Dantza urbanoen tailerra",
+    "url": "https://www.azpeitia.eus/agenda/dantza-urbanoen-tailerra",
     "kanpokoa": false
    },
    {
-    "testua": "Santaluziak Elosiagan",
-    "url": "https://www.azpeitia.eus/agenda/santaluziak-elosiagan",
+    "testua": "Zirku tailerra",
+    "url": "https://www.azpeitia.eus/agenda/zirku-tailerra",
     "kanpokoa": false
    },
    {
-    "testua": "Ikuskizuna: 'Loa eta Laia'",
-    "url": "https://www.azpeitia.eus/agenda/ikuskizuna-loa-eta-laia",
+    "testua": "Kirolaz Blai ekintzak",
+    "url": "https://www.azpeitia.eus/agenda/kirolaz-blai-ekintzak",
     "kanpokoa": false
    },
    {
-    "testua": "Zinema: 'Los juegos del hambre. Amanecer en la cosecha'",
-    "url": "https://www.azpeitia.eus/agenda/zinema-los-juegos-del-hambre-amanecer-en-la-cosecha",
+    "testua": "Olentzero eta Maridomingiren etorrera",
+    "url": "https://www.azpeitia.eus/agenda/olentzero-eta-maridomingiren-etorrera",
     "kanpokoa": false
    }
   ],
@@ -2443,7 +2035,7 @@
    "plataforma": [
     "plone"
    ],
-   "tamaina": 42274
+   "tamaina": 78669
   }
  },
  {
@@ -2492,21 +2084,10 @@
   "id": "Q1113405",
   "izena": "Añana",
   "lurraldea": "Araba",
-  "webgunea": "https://www.cuadrilladeanana.es",
+  "webgunea": "https://www.cuadrilladeanana.es/anana/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.cuadrilladeanana.es/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.cuadrilladeanana.es/comments/feed/"
-   }
-  ],
+  "plataforma": [],
+  "jarioak_hasieran": [],
   "agenda_estekak": []
  },
  {
@@ -2536,7 +2117,7 @@
    "jarioak": [],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 16407
+   "tamaina": 15202
   }
  },
  {
@@ -2659,18 +2240,15 @@
    "jarioak": [],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 15755
+   "tamaina": 17940
   }
  },
  {
   "id": "Q1757471",
   "izena": "Bargota",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://ww16.bargota.org/?sub1=20261209-0219-15a3-97d5-09b107182035",
-  "errorea": null,
-  "plataforma": [],
-  "jarioak_hasieran": [],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "HTTP 403"
  },
  {
   "id": "Q1645760",
@@ -2691,7 +2269,31 @@
     "url": "https://barillas.es/comments/feed/"
    }
   ],
-  "agenda_estekak": []
+  "agenda_estekak": [
+   {
+    "testua": "Agenda cultural",
+    "url": "https://barillas.es/agenda-cultural/",
+    "kanpokoa": false
+   }
+  ],
+  "agenda": {
+   "url": "https://barillas.es/agenda-cultural/",
+   "jarioak": [
+    {
+     "mota": "application/rss+xml",
+     "url": "https://barillas.es/feed/"
+    },
+    {
+     "mota": "application/rss+xml",
+     "url": "https://barillas.es/comments/feed/"
+    }
+   ],
+   "jsonld_ekitaldiak": 0,
+   "plataforma": [
+    "wordpress"
+   ],
+   "tamaina": 124697
+  }
  },
  {
   "id": "FR64093",
@@ -2711,22 +2313,8 @@
   "id": "Q961216",
   "izena": "Barrundia",
   "lurraldea": "Araba",
-  "webgunea": "http://www.barrundia.eus/eu/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "http://www.barrundia.eus/eu/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "http://www.barrundia.eus/eu/comments/feed/"
-   }
-  ],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q1773013",
@@ -2772,7 +2360,7 @@
     "animsa",
     "wordpress"
    ],
-   "tamaina": 102624
+   "tamaina": 110242
   }
  },
  {
@@ -2786,35 +2374,11 @@
   "id": "Q1155351",
   "izena": "Bastida",
   "lurraldea": "Araba",
-  "webgunea": "https://www.labastida.eus/index.php/es/",
+  "webgunea": "https://www.labastida-bastida.org/",
   "errorea": null,
-  "plataforma": [
-   "google-sites",
-   "joomla"
-  ],
+  "plataforma": [],
   "jarioak_hasieran": [],
-  "agenda_estekak": [
-   {
-    "testua": "Calendario de Eventos",
-    "url": "https://www.labastida.eus/index.php/es/ayuntamiento/calendario-de-eventos",
-    "kanpokoa": false
-   },
-   {
-    "testua": "CALENDARIO DE EVENTOS",
-    "url": "https://www.labastida.eus/index.php/ayuntamiento/calendario-de-eventos",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.labastida.eus/index.php/es/ayuntamiento/calendario-de-eventos",
-   "jarioak": [],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "google-sites",
-    "joomla"
-   ],
-   "tamaina": 280159
-  }
+  "agenda_estekak": []
  },
  {
   "id": "FR64289",
@@ -2897,7 +2461,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 408102
+   "tamaina": 407928
   }
  },
  {
@@ -2924,28 +2488,28 @@
     "kanpokoa": false
    },
    {
-    "testua": "Erakusketa: Banaezinak. Natura eta gizakia: historia partekatu bat",
-    "url": "https://www.beasain.eus/ezagutu/zatoz/agenda/ekitaldiaren%20zehaztasunak/120109/-/erakusketa-banaezinak-natura-eta-gizakia-historia-partekatu-bat",
+    "testua": "XXV. GOIERRIKO ARTISTEN TOPAKETA",
+    "url": "https://www.beasain.eus/ezagutu/zatoz/agenda/ekitaldiaren%20zehaztasunak/120311/-/xxv-goierriko-artisten-topaketa",
     "kanpokoa": false
    },
    {
-    "testua": "WIKIEMAKUMEOK - JABETZE ESKOLA",
-    "url": "https://www.beasain.eus/ezagutu/zatoz/agenda/ekitaldiaren%20zehaztasunak/119754/-/wikiemakumeok-jabetze-eskola",
+    "testua": "Pilota Jaialdia",
+    "url": "https://www.beasain.eus/ezagutu/zatoz/agenda/ekitaldiaren%20zehaztasunak/120451/-/pilota-jaialdia",
     "kanpokoa": false
    },
    {
-    "testua": "MIGRAZIO-DOLUARI BURUZKO TAILERRA",
-    "url": "https://www.beasain.eus/ezagutu/zatoz/agenda/ekitaldiaren%20zehaztasunak/120178/-/migrazio-doluari-buruzko-tailerra",
+    "testua": "OLENTZERO ETA MARI DOMINGIRI ONGI-ETORRIA",
+    "url": "https://www.beasain.eus/ezagutu/zatoz/agenda/ekitaldiaren%20zehaztasunak/120332/-/olentzero-eta-mari-domingiri-ongi-etorria",
     "kanpokoa": false
    },
    {
-    "testua": "BEASAINPEDIA EDIZIO TALDEA",
-    "url": "https://www.beasain.eus/ezagutu/zatoz/agenda/ekitaldiaren%20zehaztasunak/119768/-/beasainpedia-edizio-taldea",
+    "testua": "Beasaingo Zanpaldunen irteera",
+    "url": "https://www.beasain.eus/ezagutu/zatoz/agenda/ekitaldiaren%20zehaztasunak/120453/-/beasaingo-zanpaldunen-irteera",
     "kanpokoa": false
    },
    {
-    "testua": "\"Gabonetako oparirik onena\" (Maite Franko)",
-    "url": "https://www.beasain.eus/ezagutu/zatoz/agenda/ekitaldiaren%20zehaztasunak/120268/-/gabonetako-oparirik-onena-maite-franko",
+    "testua": "GABON ESKEA, OLENTZERO ETA MARI DOMINGI",
+    "url": "https://www.beasain.eus/ezagutu/zatoz/agenda/ekitaldiaren%20zehaztasunak/120333/-/gabon-eskea-olentzero-eta-mari-domingi",
     "kanpokoa": false
    }
   ],
@@ -2965,7 +2529,7 @@
    "plataforma": [
     "joomla"
    ],
-   "tamaina": 314626
+   "tamaina": 321250
   }
  },
  {
@@ -3046,7 +2610,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 69157
+   "tamaina": 70499
   }
  },
  {
@@ -3080,7 +2644,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 62177
+   "tamaina": 63527
   }
  },
  {
@@ -3117,21 +2681,10 @@
   "id": "Q1368868",
   "izena": "Berantevilla",
   "lurraldea": "Araba",
-  "webgunea": "https://www.cuadrilladeanana.es",
+  "webgunea": "https://www.cuadrilladeanana.es/berantevilla/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.cuadrilladeanana.es/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.cuadrilladeanana.es/comments/feed/"
-   }
-  ],
+  "plataforma": [],
+  "jarioak_hasieran": [],
   "agenda_estekak": []
  },
  {
@@ -3159,6 +2712,11 @@
     "kanpokoa": false
    },
    {
+    "testua": "ABENDUKO AGENDA",
+    "url": "https://www.berastegi.eus/eu/-/abenduko-agenda-7",
+    "kanpokoa": false
+   },
+   {
     "testua": "AZAROKO AGENDA",
     "url": "https://www.berastegi.eus/eu/-/azaroko-agenda-1",
     "kanpokoa": false
@@ -3177,11 +2735,6 @@
     "testua": "EKAINEKO AGENDA",
     "url": "https://www.berastegi.eus/eu/-/ekaineko-agenda",
     "kanpokoa": false
-   },
-   {
-    "testua": "APIRILEKO AGENDA",
-    "url": "https://www.berastegi.eus/eu/-/apirileko-agenda",
-    "kanpokoa": false
    }
   ],
   "agenda": {
@@ -3192,7 +2745,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 77817
+   "tamaina": 81062
   }
  },
  {
@@ -3219,44 +2772,44 @@
   ],
   "agenda_estekak": [
    {
-    "testua": "9",
-    "url": "https://www.bergara.eus/eu/agenda#egun-2026-12-09",
+    "testua": "23",
+    "url": "https://www.bergara.eus/eu/agenda#egun-2026-12-23",
     "kanpokoa": false
    },
    {
-    "testua": "11",
-    "url": "https://www.bergara.eus/eu/agenda#egun-2026-12-11",
+    "testua": "26",
+    "url": "https://www.bergara.eus/eu/agenda#egun-2026-12-26",
     "kanpokoa": false
    },
    {
-    "testua": "12",
-    "url": "https://www.bergara.eus/eu/agenda#egun-2026-12-12",
+    "testua": "27",
+    "url": "https://www.bergara.eus/eu/agenda#egun-2026-12-27",
     "kanpokoa": false
    },
    {
-    "testua": "13",
-    "url": "https://www.bergara.eus/eu/agenda#egun-2026-12-13",
+    "testua": "28",
+    "url": "https://www.bergara.eus/eu/agenda#egun-2026-12-28",
     "kanpokoa": false
    },
    {
-    "testua": "14",
-    "url": "https://www.bergara.eus/eu/agenda#egun-2026-12-14",
+    "testua": "29",
+    "url": "https://www.bergara.eus/eu/agenda#egun-2026-12-29",
     "kanpokoa": false
    },
    {
-    "testua": "16",
-    "url": "https://www.bergara.eus/eu/agenda#egun-2026-12-16",
+    "testua": "30",
+    "url": "https://www.bergara.eus/eu/agenda#egun-2026-12-30",
     "kanpokoa": false
    }
   ],
   "agenda": {
-   "url": "https://www.bergara.eus/eu/agenda#egun-2026-12-09",
+   "url": "https://www.bergara.eus/eu/agenda#egun-2026-12-23",
    "jarioak": [],
    "jsonld_ekitaldiak": 0,
    "plataforma": [
     "drupal"
    ],
-   "tamaina": 212359
+   "tamaina": 129651
   }
  },
  {
@@ -3277,46 +2830,8 @@
   "id": "Q1368822",
   "izena": "Bernedo",
   "lurraldea": "Araba",
-  "webgunea": "https://www.bernedo.org/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.bernedo.org/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.bernedo.org/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "ACTIVIDADES DEPORTIVAS | CURSO 2026-2027",
-    "url": "https://www.bernedo.org/actividades-deportivas-curso-2026-2027/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.bernedo.org/actividades-deportivas-curso-2026-2027/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.bernedo.org/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.bernedo.org/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 73793
-  }
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q1228064",
@@ -3409,7 +2924,7 @@
    "plataforma": [
     "typo3"
    ],
-   "tamaina": 225254
+   "tamaina": 225605
   }
  },
  {
@@ -3456,7 +2971,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 61170
+   "tamaina": 57339
   }
  },
  {
@@ -3495,7 +3010,7 @@
    "plataforma": [
     "typo3"
    ],
-   "tamaina": 235389
+   "tamaina": 232993
   }
  },
  {
@@ -3524,7 +3039,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 69676
+   "tamaina": 71046
   }
  },
  {
@@ -3574,8 +3089,8 @@
     "kanpokoa": false
    },
    {
-    "testua": "Exposition de peintures de Gérard Léobon",
-    "url": "https://www.bidart.fr/agenda/evenement/5883",
+    "testua": "Exposition de l'artiste Dominique Daru au Bar du Fronton",
+    "url": "https://www.bidart.fr/agenda/evenement/6328",
     "kanpokoa": false
    },
    {
@@ -3594,8 +3109,8 @@
     "kanpokoa": false
    },
    {
-    "testua": "Exposition de peintures de Gérard Léobon",
-    "url": "https://www.bidart.fr/agenda/evenement/exposition-de-peintures-de-gerard-leobon-5747-5747",
+    "testua": "Exposition de l'artiste Dominique Daru au Bar du Fronton",
+    "url": "https://www.bidart.fr/agenda/evenement/exposition-de-lartiste-dominique-daru-au-bar-du-fronton-6252-6252",
     "kanpokoa": false
    }
   ],
@@ -3606,7 +3121,7 @@
    "plataforma": [
     "typo3"
    ],
-   "tamaina": 168921
+   "tamaina": 169428
   }
  },
  {
@@ -3636,7 +3151,7 @@
    "jarioak": [],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 19033
+   "tamaina": 16907
   }
  },
  {
@@ -3700,7 +3215,7 @@
    "plataforma": [
     "typo3"
    ],
-   "tamaina": 93074
+   "tamaina": 91256
   }
  },
  {
@@ -3746,19 +3261,19 @@
     },
     {
      "mota": "esteka",
-     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fwww.boucau.fr%2F%3Fpost_type%3Dtribe_events%26tribe-bar-date%3D2026-12-08%26ical%3D1%26eventDisplay%3Dlist"
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fwww.boucau.fr%2F%3Fpost_type%3Dtribe_events%26tribe-bar-date%3D2026-12-22%26ical%3D1%26eventDisplay%3Dlist"
     },
     {
      "mota": "esteka",
-     "url": "webcal://www.boucau.fr/?post_type=tribe_events&tribe-bar-date=2026-12-08&ical=1&eventDisplay=list"
+     "url": "webcal://www.boucau.fr/?post_type=tribe_events&tribe-bar-date=2026-12-22&ical=1&eventDisplay=list"
     },
     {
      "mota": "esteka",
-     "url": "https://outlook.office.com/owa?path=%2Fcalendar%2Faction%2Fcompose&rru=addsubscription&url=webcal%253A%252F%252Fwww.boucau.fr%252F%253Fpost_type%253Dtribe_events%2526tribe-bar-date%253D2026-12-08%2526eventDisplay%253Dlist%26ical%3D1&name=Mairie+de+Boucau+%C3%89v%C3%A8nements+%E2%80%93+Mairie+de+Boucau"
+     "url": "https://outlook.office.com/owa?path=%2Fcalendar%2Faction%2Fcompose&rru=addsubscription&url=webcal%253A%252F%252Fwww.boucau.fr%252F%253Fpost_type%253Dtribe_events%2526tribe-bar-date%253D2026-12-22%2526eventDisplay%253Dlist%26ical%3D1&name=Mairie+de+Boucau+%C3%89v%C3%A8nements+%E2%80%93+Mairie+de+Boucau"
     },
     {
      "mota": "esteka",
-     "url": "https://outlook.live.com/owa?path=%2Fcalendar%2Faction%2Fcompose&rru=addsubscription&url=webcal%253A%252F%252Fwww.boucau.fr%252F%253Fpost_type%253Dtribe_events%2526tribe-bar-date%253D2026-12-08%2526eventDisplay%253Dlist%26ical%3D1&name=Mairie+de+Boucau+%C3%89v%C3%A8nements+%E2%80%93+Mairie+de+Boucau"
+     "url": "https://outlook.live.com/owa?path=%2Fcalendar%2Faction%2Fcompose&rru=addsubscription&url=webcal%253A%252F%252Fwww.boucau.fr%252F%253Fpost_type%253Dtribe_events%2526tribe-bar-date%253D2026-12-22%2526eventDisplay%253Dlist%26ical%3D1&name=Mairie+de+Boucau+%C3%89v%C3%A8nements+%E2%80%93+Mairie+de+Boucau"
     },
     {
      "mota": "esteka",
@@ -3769,12 +3284,12 @@
      "url": "https://www.boucau.fr/agenda/liste/?outlook-ical=1"
     }
    ],
-   "jsonld_ekitaldiak": 12,
+   "jsonld_ekitaldiak": 10,
    "plataforma": [
     "tribe-events",
     "wordpress"
    ],
-   "tamaina": 107242
+   "tamaina": 103472
   },
   "tribe_api": "http://www.boucau.fr/wp-json/tribe/events/v1/events"
  },
@@ -3796,11 +3311,8 @@
   "id": "Q1382246",
   "izena": "Burgu",
   "lurraldea": "Araba",
-  "webgunea": "http://www.elburgo-burgelu.com/",
-  "errorea": null,
-  "plataforma": [],
-  "jarioak_hasieran": [],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "FR64113",
@@ -3856,7 +3368,7 @@
   "izena": "Cadreita",
   "lurraldea": "Nafarroa Garaia",
   "webgunea": null,
-  "errorea": "HTTP 404"
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q1641846",
@@ -3897,37 +3409,8 @@
   "id": "Q1637322",
   "izena": "Cintruénigo",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://www.cintruenigo.com/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.cintruenigo.com/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.cintruenigo.com/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "JUSTIFICACIÓN SUBVENCIONES PARA ACTIVIDADES CULTURALES Y DEPORTIVAS 2026",
-    "url": "https://www.cintruenigo.com/wp-content/uploads/2026/11/CONVOCATORIA-2026.pdf#new_tab",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Actividades",
-    "url": "https://cintruenigo.estaraldia.net/45-Actividades",
-    "kanpokoa": true
-   }
-  ],
-  "agenda": {
-   "url": "https://www.cintruenigo.com/wp-content/uploads/2026/11/CONVOCATORIA-2026.pdf#new_tab",
-   "errorea": "ez da HTML"
-  }
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q550407",
@@ -3958,6 +3441,11 @@
    {
     "testua": "Actividades deportivas",
     "url": "https://www.corella.es/actividades-deportivas/",
+    "kanpokoa": false
+   },
+   {
+    "testua": "Programación de Navidad 2026",
+    "url": "https://www.corella.es/programacion-de-navidad-2026/",
     "kanpokoa": false
    }
   ],
@@ -3991,7 +3479,7 @@
   "izena": "Cortes",
   "lurraldea": "Nafarroa Garaia",
   "webgunea": null,
-  "errorea": "robots.txt-ek debekatuta"
+  "errorea": "ConnectionError"
  },
  {
   "id": "Q1648466",
@@ -4004,8 +3492,28 @@
   "id": "Q1611504",
   "izena": "Deba",
   "lurraldea": "Gipuzkoa",
-  "webgunea": null,
-  "errorea": "HTTP 429"
+  "webgunea": "https://www.deba.eus/eu",
+  "errorea": null,
+  "plataforma": [
+   "plone"
+  ],
+  "jarioak_hasieran": [],
+  "agenda_estekak": [
+   {
+    "testua": "Agenda",
+    "url": "https://www.deba.eus/eu/aktualitatea/agenda",
+    "kanpokoa": false
+   }
+  ],
+  "agenda": {
+   "url": "https://www.deba.eus/eu/aktualitatea/agenda",
+   "jarioak": [],
+   "jsonld_ekitaldiak": 0,
+   "plataforma": [
+    "plone"
+   ],
+   "tamaina": 311934
+  }
  },
  {
   "id": "Q1133148",
@@ -4071,7 +3579,7 @@
     "tribe-events",
     "wordpress"
    ],
-   "tamaina": 234417
+   "tamaina": 234798
   },
   "tribe_api": "https://www.derio.eus/wp-json/tribe/events/v1/events"
  },
@@ -4128,58 +3636,11 @@
   "id": "FR64493",
   "izena": "Donapaleu",
   "lurraldea": "Nafarroa Beherea",
-  "webgunea": "https://www.saint-palais.fr/",
+  "webgunea": "http://www.saint-palais.fr/",
   "errorea": null,
-  "plataforma": [
-   "google-sites",
-   "jimdo",
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.saint-palais.fr/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.saint-palais.fr/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "> Tous les événements",
-    "url": "https://www.saint-palais.fr/agenda/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Evénements",
-    "url": "https://www.saint-palais.fr/category/agenda/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Festival de la Force Basque / Fêtes de Saint Palais",
-    "url": "https://www.saint-palais.fr/culture/evenements-festival-de-la-force-basque-fetes-de-saint-palais/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.saint-palais.fr/agenda/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.saint-palais.fr/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.saint-palais.fr/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 43166
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "FR64484",
@@ -4196,6 +3657,11 @@
     "testua": "L'agenda complet",
     "url": "https://saintjeanlevieux.fr/tout-agenda/",
     "kanpokoa": false
+   },
+   {
+    "testua": "Le 08/01 Cérémonie des vœux 19h30",
+    "url": "https://saintjeanlevieux.fr/agenda/ceremonie-des-voeux-8-01-2027-19h30/",
+    "kanpokoa": false
    }
   ],
   "agenda": {
@@ -4205,7 +3671,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 36631
+   "tamaina": 38543
   }
  },
  {
@@ -4287,13 +3753,13 @@
     "kanpokoa": false
    },
    {
-    "testua": "Marché de Noël – GARAZI",
-    "url": "https://www.st-jean-pied-de-port.fr/evenements/marche-de-noel-garazi/",
+    "testua": "Trône du Père Noël",
+    "url": "https://www.st-jean-pied-de-port.fr/evenements/trone-pere-noel-2/",
     "kanpokoa": false
    },
    {
-    "testua": "Partie de Pelote",
-    "url": "https://www.st-jean-pied-de-port.fr/evenements/partie-de-pelote-3/",
+    "testua": "Animations de Noël – Rue d’Uhart",
+    "url": "https://www.st-jean-pied-de-port.fr/evenements/animations-de-noel-rue-duhart/",
     "kanpokoa": false
    }
   ],
@@ -4322,7 +3788,7 @@
     "tribe-events",
     "wordpress"
    ],
-   "tamaina": 416605
+   "tamaina": 416452
   }
  },
  {
@@ -4362,18 +3828,18 @@
     "kanpokoa": false
    },
    {
-    "testua": "28 novembre 3 janvier Animation Jeune Public, Animations locales, Divertissement",
-    "url": "https://www.saintjeandeluz.fr/fr/evenements/noel-a-saint-jean-de-luz/",
+    "testua": "Évènements 13 mai 16 mai Festival andalou 2026",
+    "url": "https://www.saintjeandeluz.fr/fr/evenements/festival-andalou-2026/",
     "kanpokoa": false
    },
    {
-    "testua": "1 décembre 24 décembre Animation Jeune Public, Animations locales, Divertissemen",
-    "url": "https://www.saintjeandeluz.fr/fr/evenements/calendrier-de-lavent-des-commercants/",
+    "testua": "Évènements 6 juillet Internationaux professionnels de Cesta Punta",
+    "url": "https://www.saintjeandeluz.fr/fr/evenements/internationaux-professionnels-de-cesta-punta/",
     "kanpokoa": false
    },
    {
-    "testua": "8 décembre Animation Jeune Public, Animations locales, Divertissement, Marché Le",
-    "url": "https://www.saintjeandeluz.fr/fr/evenements/le-village-de-noel/",
+    "testua": "Évènements 8 juillet Internationaux professionnels de Cesta Punta",
+    "url": "https://www.saintjeandeluz.fr/fr/evenements/internationaux-professionnels-de-cesta-punta-2/",
     "kanpokoa": false
    }
   ],
@@ -4394,7 +3860,7 @@
     "tribe-events",
     "wordpress"
    ],
-   "tamaina": 108563
+   "tamaina": 108001
   },
   "tribe_api": "https://www.saintjeandeluz.fr/wp-json/tribe/events/v1/events"
  },
@@ -4422,7 +3888,7 @@
    "plataforma": [
     "liferay"
    ],
-   "tamaina": 276805
+   "tamaina": 284345
   }
  },
  {
@@ -4479,8 +3945,11 @@
   "id": "Q496567",
   "izena": "Eibar",
   "lurraldea": "Gipuzkoa",
-  "webgunea": null,
-  "errorea": "HTTP 429"
+  "webgunea": "https://www.eibar.eus/",
+  "errorea": null,
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "FR64492",
@@ -4531,8 +4000,8 @@
     "kanpokoa": false
    },
    {
-    "testua": "Azaroko Agenda",
-    "url": "https://www.elduain.eus/eu/hasiera/-/asset_publisher/rTU6YgLIG2XT/content/azaroko-agenda?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_rTU6YgLIG2XT_assetEntryId=45642274&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_rTU6YgLIG2XT_redirect=https%3A%2F%2Fwww.elduain.eus%2Feu%2Fhasiera%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_rTU6YgLIG2XT%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_rTU6YgLIG2XT_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_rTU6YgLIG2XT_assetEntryId%3D45642274",
+    "testua": "ABENDUKO AGENDA",
+    "url": "https://www.elduain.eus/eu/hasiera/-/asset_publisher/rTU6YgLIG2XT/content/abenduko-agenda?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_rTU6YgLIG2XT_assetEntryId=45876195&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_rTU6YgLIG2XT_redirect=https%3A%2F%2Fwww.elduain.eus%2Feu%2Fhasiera%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_rTU6YgLIG2XT%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_rTU6YgLIG2XT_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_rTU6YgLIG2XT_assetEntryId%3D45876195",
     "kanpokoa": false
    },
    {
@@ -4640,8 +4109,8 @@
     "kanpokoa": false
    },
    {
-    "testua": "Karateka Herriko Antzokia Agenda",
-    "url": "https://elgoibar.eus/event/karateka/",
+    "testua": "14 Abe 14 Abe - 06 Urt GABONAK 2026-12-14 - 2027-01-06 - Agenda",
+    "url": "https://elgoibar.eus/event/gabonak/",
     "kanpokoa": false
    },
    {
@@ -4666,7 +4135,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 157434
+   "tamaina": 160606
   }
  },
  {
@@ -4680,11 +4149,8 @@
   "id": "Q1648031",
   "izena": "Elizagorria",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://www.lazagurria.es/es/presentacion.php",
-  "errorea": null,
-  "plataforma": [],
-  "jarioak_hasieran": [],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q1914401",
@@ -4738,7 +4204,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 79784
+   "tamaina": 81547
   }
  },
  {
@@ -4859,7 +4325,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 32439
+   "tamaina": 33775
   }
  },
  {
@@ -4919,91 +4385,17 @@
   "id": "Q1445256",
   "izena": "Erriberabeitia",
   "lurraldea": "Araba",
-  "webgunea": "https://www.riberabaja.eus/",
-  "errorea": null,
-  "plataforma": [
-   "tribe-events",
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.riberabaja.eus/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.riberabaja.eus/comments/feed/"
-   },
-   {
-    "mota": "text/calendar",
-    "url": "https://www.riberabaja.eus/agenda/?ical=1"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda",
-    "url": "https://www.riberabaja.eus/agenda/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Agenda",
-    "url": "http://riberabaja.eus/agenda",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Registro de Actividades de Tratamiento",
-    "url": "https://www.riberabaja.eus/wp-content/uploads/2024/10/Registro-de-actividades-de-tratamiento_RB.pdf",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.riberabaja.eus/agenda/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.riberabaja.eus/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.riberabaja.eus/comments/feed/"
-    },
-    {
-     "mota": "text/calendar",
-     "url": "https://www.riberabaja.eus/agenda/?ical=1"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.riberabaja.eus/agenda/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 4,
-   "plataforma": [
-    "tribe-events",
-    "wordpress"
-   ],
-   "tamaina": 426828
-  },
-  "tribe_api": "https://www.riberabaja.eus/wp-json/tribe/events/v1/events"
+  "webgunea": null,
+  "errorea": "ChunkedEncodingError"
  },
  {
   "id": "Q1633915",
   "izena": "Erriberagoitia",
   "lurraldea": "Araba",
-  "webgunea": "https://www.cuadrilladeanana.es",
+  "webgunea": "https://www.cuadrilladeanana.es/ralta/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.cuadrilladeanana.es/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.cuadrilladeanana.es/comments/feed/"
-   }
-  ],
+  "plataforma": [],
+  "jarioak_hasieran": [],
   "agenda_estekak": []
  },
  {
@@ -5070,18 +4462,28 @@
     "kanpokoa": true
    },
    {
-    "testua": "ERAKUSKETA: EÑAUT ZUBIZARRETA “TRIGGER”",
-    "url": "https://www.eskoriatzakoagenda.eus/agenda/erakusketa-enaut-zubizarreta-trigger/",
+    "testua": "Kapsula kuantikoa",
+    "url": "https://www.eskoriatzakoagenda.eus/agenda/kapsula-kuantikoa/",
     "kanpokoa": true
    },
    {
-    "testua": "HITZALDIA: EUSKARA ETA NATURA TXIRIKORDATUZ",
-    "url": "https://www.eskoriatzakoagenda.eus/agenda/hitzaldia-euskara-eta-natura-txirikordatuz/",
+    "testua": "IPUIN KONTAKETA: OLENTZERO ENBORRA.",
+    "url": "https://www.eskoriatzakoagenda.eus/agenda/ipuin-kontaketa-olentzero-enborra/",
     "kanpokoa": true
    },
    {
-    "testua": "ONGI ETORRI GABONAK",
-    "url": "https://www.eskoriatzakoagenda.eus/agenda/ongi-etorri-gabonak-4/",
+    "testua": "Olentzero eta Mari Domingi",
+    "url": "https://www.eskoriatzakoagenda.eus/agenda/olentzero-eta-mari-domingi-10/",
+    "kanpokoa": true
+   },
+   {
+    "testua": "KONTZERTUA: BESAIDE FOLK",
+    "url": "https://www.eskoriatzakoagenda.eus/agenda/kontzertua-besaide-folk/",
+    "kanpokoa": true
+   },
+   {
+    "testua": "Gabonetako parkea – Ur jolasak",
+    "url": "https://www.eskoriatzakoagenda.eus/agenda/gabonetak-parkea-ur-jolasak/",
     "kanpokoa": true
    }
   ]
@@ -5092,19 +4494,8 @@
   "lurraldea": "Nafarroa Garaia",
   "webgunea": "https://eslava.es/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://eslava.es/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://eslava.es/comments/feed/"
-   }
-  ],
+  "plataforma": [],
+  "jarioak_hasieran": [],
   "agenda_estekak": []
  },
  {
@@ -5173,15 +4564,18 @@
    ],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 9332
+   "tamaina": 9546
   }
  },
  {
   "id": "Q923976",
   "izena": "Etxalar",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": null,
-  "errorea": "HTTP 404"
+  "webgunea": "https://www.etxalar.eus/es/index_e.htm",
+  "errorea": null,
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q943700",
@@ -5223,7 +4617,22 @@
    },
    {
     "testua": "",
-    "url": "https://www.etxarriaranatz.eus/eu/agenda/2026-12-11/simpol-maria-cruickshanken-bakarrizketa",
+    "url": "https://www.etxarriaranatz.eus/eu/agenda/2026-12-10/gabonetako-kultur-agenda-2026-2027",
+    "kanpokoa": false
+   },
+   {
+    "testua": "",
+    "url": "https://www.etxarriaranatz.eus/eu/agenda/2026-12-22/udal-musika-eskolako-ikasleen-gabonetako-kontzertua-6",
+    "kanpokoa": false
+   },
+   {
+    "testua": "",
+    "url": "https://www.etxarriaranatz.eus/eu/agenda/2026-12-24/olentzero-eta-maridomingi-badatoz-1",
+    "kanpokoa": false
+   },
+   {
+    "testua": "",
+    "url": "https://www.etxarriaranatz.eus/eu/agenda/2026-12-27/superthings",
     "kanpokoa": false
    }
   ],
@@ -5237,7 +4646,7 @@
    ],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 24685
+   "tamaina": 28097
   }
  },
  {
@@ -5307,7 +4716,7 @@
    ],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 17155
+   "tamaina": 17136
   }
  },
  {
@@ -5361,7 +4770,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 84974
+   "tamaina": 85496
   }
  },
  {
@@ -5375,72 +4784,18 @@
   "id": "FR64214",
   "izena": "Ezpeize-Ündüreine",
   "lurraldea": "Zuberoa",
-  "webgunea": null,
-  "errorea": "webgunerik ez"
+  "webgunea": "https://www.espes-undurein.fr/",
+  "errorea": null,
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "FR64213",
   "izena": "Ezpeleta",
   "lurraldea": "Lapurdi",
-  "webgunea": "https://www.mairie-espelette.fr/fr/",
-  "errorea": null,
-  "plataforma": [
-   "tribe-events",
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.mairie-espelette.fr/fr/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.mairie-espelette.fr/fr/comments/feed/"
-   },
-   {
-    "mota": "text/calendar",
-    "url": "https://www.mairie-espelette.fr/evenements/?ical=1"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda des manifestations",
-    "url": "https://www.mairie-espelette.fr/fr/vie-pratique/agenda-des-manifestations/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Agenda",
-    "url": "https://www.mairie-espelette.fr/fr/evenements",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.mairie-espelette.fr/fr/evenements/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.mairie-espelette.fr/fr/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.mairie-espelette.fr/fr/comments/feed/"
-    },
-    {
-     "mota": "text/calendar",
-     "url": "https://www.mairie-espelette.fr/evenements/?ical=1"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.mairie-espelette.fr/fr/evenements/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "tribe-events",
-    "wordpress"
-   ],
-   "tamaina": 98108
-  }
+  "webgunea": null,
+  "errorea": "ConnectionError"
  },
  {
   "id": "Q1641825",
@@ -5458,97 +4813,23 @@
   "lurraldea": "Nafarroa Beherea",
   "webgunea": "https://www.esterencuby.com/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.esterencuby.com/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.esterencuby.com/comments/feed/"
-   }
-  ],
+  "plataforma": [],
+  "jarioak_hasieran": [],
   "agenda_estekak": []
  },
  {
   "id": "Q1641884",
   "izena": "Faltzes",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://www.falces.org/",
-  "errorea": null,
-  "plataforma": [
-   "google-sites",
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.falces.org/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.falces.org/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda",
-    "url": "https://www.falces.org/agenda/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "VER PROGRAMACIÓN",
-    "url": "https://www.falces.org/2020/wp-content/uploads/2026/10/Cartel-oct-dic-2026-baja.jpg",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.falces.org/agenda/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.falces.org/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.falces.org/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "google-sites",
-    "wordpress"
-   ],
-   "tamaina": 72244
-  }
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q1773030",
   "izena": "Fitero",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://fitero.es/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://fitero.es/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://fitero.es/comments/feed/"
-   },
-   {
-    "mota": "esteka",
-    "url": "https://fitero.es/wp-content/uploads/2016/02/guia-participacion-rss.pdf"
-   }
-  ],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q1768078",
@@ -5556,59 +4837,9 @@
   "lurraldea": "Nafarroa Garaia",
   "webgunea": "https://www.fontellas.es/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.fontellas.es/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.fontellas.es/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "",
-    "url": "https://www.fontellas.es/agenda-y-noticias/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "",
-    "url": "https://www.fontellas.es/agenda-diciembre-2026/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Agenda",
-    "url": "https://www.fontellas.es/category/agenda/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "",
-    "url": "https://www.fontellas.es/agenda-noviembre-2026/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.fontellas.es/agenda-y-noticias/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.fontellas.es/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.fontellas.es/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 131152
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q679513",
@@ -5668,7 +4899,7 @@
    ],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 47467
+   "tamaina": 47928
   }
  },
  {
@@ -5689,22 +4920,8 @@
   "id": "Q1639399",
   "izena": "Gabiria",
   "lurraldea": "Gipuzkoa",
-  "webgunea": "https://gabiria.eus/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://gabiria.eus/feed"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://gabiria.eus/comments/feed"
-   }
-  ],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q1633877",
@@ -5742,7 +4959,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 67498
+   "tamaina": 68840
   }
  },
  {
@@ -5819,7 +5036,7 @@
    "plataforma": [
     "typo3"
    ],
-   "tamaina": 225254
+   "tamaina": 225605
   }
  },
  {
@@ -5902,32 +5119,34 @@
   "jarioak_hasieran": [],
   "agenda_estekak": [
    {
+    "testua": "Actividades de invierno del CEA Inscripciones a partir del 26 de diciembre",
+    "url": "https://cea.vitoria-gasteiz.org/portal/es/agenda-de-actividades",
+    "kanpokoa": false
+   },
+   {
     "testua": "Agenda",
     "url": "https://www.vitoria-gasteiz.org/wb021/was/we001Action.do?idioma=es&accionWe001=ficha&accion=calMunicipales&primeraVezCalen=true",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Plazas libres en las actividades de los centros cívicos Inscripciones desde el 9",
-    "url": "https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u_59fb242a_13121bda898__7fed",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Día Internacional del Euskera Teatro, magia, talleres y otras actividades en dic",
-    "url": "https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u_526719c0_1588f9a877e__7f5f",
     "kanpokoa": false
    },
    {
     "testua": "Agenda",
     "url": "https://www.vitoria-gasteiz.org/wb021/was/we001Action.do?idioma=es&accionWe001=ficha&accion=calMunicipales&accesodirecto",
     "kanpokoa": false
+   },
+   {
+    "testua": "Vuelve el Parque Infantil de Navidad con dos nuevos espacios y más actividades P",
+    "url": "https://blogs.vitoria-gasteiz.org/medios/2026/12/17/vuelve-el-parque-infantil-de-navidad-con-dos-nuevos-espacios-y-mas-actividades/",
+    "kanpokoa": false
    }
   ],
   "agenda": {
-   "url": "https://www.vitoria-gasteiz.org/wb021/was/we001Action.do?idioma=es&accionWe001=ficha&accion=calMunicipales&primeraVezCalen=true",
+   "url": "https://cea.vitoria-gasteiz.org/portal/es/agenda-de-actividades",
    "jarioak": [],
    "jsonld_ekitaldiak": 0,
-   "plataforma": [],
-   "tamaina": 269016
+   "plataforma": [
+    "liferay"
+   ],
+   "tamaina": 435056
   }
  },
  {
@@ -5957,7 +5176,7 @@
    "jarioak": [],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 12182
+   "tamaina": 12196
   }
  },
  {
@@ -5993,7 +5212,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 70692
+   "tamaina": 72034
   }
  },
  {
@@ -6038,7 +5257,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 103256
+   "tamaina": 105787
   }
  },
  {
@@ -6066,57 +5285,11 @@
   "id": "Q849330",
   "izena": "Getaria",
   "lurraldea": "Gipuzkoa",
-  "webgunea": "https://getaria.eus/",
+  "webgunea": "https://www.getaria.eus/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://getaria.eus/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://getaria.eus/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda",
-    "url": "https://getaria.eus/agenda/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Azaroa eta abenduko agenda Gozatu herriko agenda zabalaz! Sartu",
-    "url": "https://getaria.eus/wp-content/uploads/2026/11/Agenda-2026-Azaroa-Abendua-2.pdf",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Irakurri",
-    "url": "https://getaria.eus/agenda/gabonetako-apaingarrien-tailerra/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Irakurri",
-    "url": "https://getaria.eus/agenda/katukale-irakurle-taldearen-saioa-18/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Irakurri",
-    "url": "https://getaria.eus/agenda/ganbon-kanten-entsegua/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Irakurri",
-    "url": "https://getaria.eus/agenda/jarduerak-familian-cristobal-balenciaga-museoan-5/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://getaria.eus/agenda/",
-   "errorea": "HTTP 429"
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "FR64249",
@@ -6169,22 +5342,22 @@
    },
    {
     "testua": "",
-    "url": "https://www.getxo.eus/es/agenda/detalle-evento/100017018",
+    "url": "https://www.getxo.eus/es/agenda/detalle-evento/100018547",
     "kanpokoa": false
    },
    {
     "testua": "",
-    "url": "https://www.getxo.eus/es/agenda/detalle-evento/20120",
-    "kanpokoa": false
-   },
-   {
-    "testua": "",
-    "url": "https://www.getxo.eus/es/agenda/detalle-evento/100017804",
+    "url": "https://www.getxo.eus/es/agenda/detalle-evento/20124",
     "kanpokoa": false
    },
    {
     "testua": "",
     "url": "https://www.getxo.eus/es/agenda/detalle-evento/17925",
+    "kanpokoa": false
+   },
+   {
+    "testua": "",
+    "url": "https://www.getxo.eus/es/agenda/detalle-evento/100017796",
     "kanpokoa": false
    }
   ],
@@ -6200,7 +5373,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 59772
+   "tamaina": 59645
   }
  },
  {
@@ -6262,7 +5435,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 57804
+   "tamaina": 59129
   }
  },
  {
@@ -6314,36 +5487,9 @@
   "lurraldea": "Zuberoa",
   "webgunea": "https://www.gotein-libarrenx.fr/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://gotein-libarrenx.fr/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda novembre/décembre",
-    "url": "https://gotein-libarrenx.fr/5637/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://gotein-libarrenx.fr/5637/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://gotein-libarrenx.fr/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 60064
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q1773019",
@@ -6462,7 +5608,7 @@
     "tribe-events",
     "wordpress"
    ],
-   "tamaina": 197813
+   "tamaina": 195959
   },
   "tribe_api": "https://hasparren.fr/wp-json/tribe/events/v1/events"
  },
@@ -6470,28 +5616,11 @@
   "id": "FR64259",
   "izena": "Heleta",
   "lurraldea": "Nafarroa Beherea",
-  "webgunea": "https://helette.fr/",
+  "webgunea": "https://www.helette.fr/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://helette.fr/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "L’agenda",
-    "url": "https://helette.fr/evenements/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://helette.fr/evenements/",
-   "errorea": "HTTP 404"
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "FR64260",
@@ -6530,18 +5659,18 @@
     "kanpokoa": false
    },
    {
-    "testua": "Exposition – Côte basque, un littoral en mouvement 5 Sep 12 Déc Exposition",
-    "url": "https://www.hendaye.fr/fr/evenements/exposition-cote-basque-un-littoral-en-mouvement/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Exposition « Le Songe des Rives » 20 Oct 20 Déc Exposition",
-    "url": "https://www.hendaye.fr/fr/evenements/exposition-le-songe-des-rives/",
-    "kanpokoa": false
-   },
-   {
     "testua": "Exposition – Faune et flore 14 Nov 20 Jan Exposition",
     "url": "https://www.hendaye.fr/fr/evenements/exposition-faune-et-flore/",
+    "kanpokoa": false
+   },
+   {
+    "testua": "Exposition – Artistes à Aguerria 1 Déc 31 Déc 16:00 Exposition",
+    "url": "https://www.hendaye.fr/fr/evenements/exposition-artistes-a-aguerria/",
+    "kanpokoa": false
+   },
+   {
+    "testua": "Artistes de rue et barbe à papa 22 Déc 15:00 Animation Jeune Public, Divertissem",
+    "url": "https://www.hendaye.fr/fr/evenements/artistes-de-rue-et-barbe-a-papa/",
     "kanpokoa": false
    }
   ],
@@ -6587,11 +5716,6 @@
     "testua": "Ekitaldiak",
     "url": "https://turismoa.hernani.eus/eu/ekitaldiak",
     "kanpokoa": false
-   },
-   {
-    "testua": "Neguko Oporretan, 18 ekitaldi ondo pasatzeko",
-    "url": "https://www.hernani.eus/eu/-/neguko-oporretan-18-ekitaldi-ondo-pasatzeko",
-    "kanpokoa": false
    }
   ],
   "agenda": {
@@ -6602,7 +5726,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 125049
+   "tamaina": 129758
   }
  },
  {
@@ -6650,23 +5774,23 @@
     "kanpokoa": false
    },
    {
-    "testua": "22 septembre 19 décembre Stage de théâtre en basque pour enfants",
-    "url": "https://www.saintpierredirube.fr/fr/evenements/stage-de-theatre-en-basque-pour-enfants/",
-    "kanpokoa": false
-   },
-   {
     "testua": "4 décembre 31 janvier 2027 Inscriptions à l’AMAP",
     "url": "https://www.saintpierredirube.fr/fr/evenements/18079/",
     "kanpokoa": false
    },
    {
-    "testua": "8 décembre 10 décembre Busito – café itinérant",
-    "url": "https://www.saintpierredirube.fr/fr/evenements/busito-cafe-itinerant-2/",
+    "testua": "mercredi 23 décembre Partage de passion – Apprenez le crochet avec Mireille !",
+    "url": "https://www.saintpierredirube.fr/fr/evenements/partage-de-passion-apprenez-le-crochet-avec-mireille-3/",
     "kanpokoa": false
    },
    {
-    "testua": "mercredi 9 décembre Repas des aînés",
-    "url": "https://www.saintpierredirube.fr/fr/evenements/repas-des-aines-2026/",
+    "testua": "samedi 9 janvier 2027 Lecture pour les tout-petits & Heure du conte",
+    "url": "https://www.saintpierredirube.fr/fr/evenements/lecture-pour-les-tout-petits-heure-du-conte/",
+    "kanpokoa": false
+   },
+   {
+    "testua": "samedi 9 janvier 2027 Vœux du maire aux associations",
+    "url": "https://www.saintpierredirube.fr/fr/evenements/voeux-du-maire-aux-associations-4/",
     "kanpokoa": false
    }
   ],
@@ -6687,7 +5811,7 @@
     "tribe-events",
     "wordpress"
    ],
-   "tamaina": 72457
+   "tamaina": 67496
   }
  },
  {
@@ -6716,7 +5840,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 868047
+   "tamaina": 876337
   }
  },
  {
@@ -6782,28 +5906,28 @@
     "kanpokoa": false
    },
    {
-    "testua": "Abe 09 Bisita gidatua Lazkaoko Beneditarren artxibora",
-    "url": "https://www.idiazabal.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=85908&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
+    "testua": "Abe 24 Gabon eskea eta Olentzero eta Mari Domingiren etorrera",
+    "url": "https://www.idiazabal.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=88711&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    },
    {
-    "testua": "Abe 10 Bisita gidatua Lazkaoko Beneditarren artxibora",
-    "url": "https://www.idiazabal.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=85909&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
+    "testua": "Abe 28 Izan zaitez epaimahaikide egun batez",
+    "url": "https://www.idiazabal.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=88706&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    },
    {
-    "testua": "Abe 11 Goierriko bertsolarien saioa",
-    "url": "https://www.idiazabal.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87606&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
+    "testua": "Abe 29 Gabonetako haur parkea",
+    "url": "https://www.idiazabal.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=88710&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    },
    {
-    "testua": "Abe 14 Irakurle Taldea: \"72 ordu\" (Kepa Iribar)",
-    "url": "https://www.idiazabal.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87704&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
+    "testua": "Abe 29 Gazta eta ardo apardunen arteko maridajea",
+    "url": "https://www.idiazabal.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=88707&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    },
    {
-    "testua": "Abe 19 Kontzertua: Amorante",
-    "url": "https://www.idiazabal.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87703&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
+    "testua": "Urt 01 Ardo partizioa",
+    "url": "https://www.idiazabal.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=88712&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    }
   ],
@@ -6815,7 +5939,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 100525
+   "tamaina": 101875
   }
  },
  {
@@ -6867,7 +5991,7 @@
   "izena": "Ikaztegieta",
   "lurraldea": "Gipuzkoa",
   "webgunea": null,
-  "errorea": "ReadTimeout"
+  "errorea": "HTTP 444"
  },
  {
   "id": "FR64272",
@@ -6880,50 +6004,8 @@
   "id": "Q1647962",
   "izena": "Imotz",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://www.imotz.eus/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.imotz.eus/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.imotz.eus/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda",
-    "url": "https://www.imotz.eus/category/agenda/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.imotz.eus/category/agenda/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.imotz.eus/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.imotz.eus/comments/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.imotz.eus/category/agenda/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 142379
-  }
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q784935",
@@ -6989,7 +6071,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 118303
+   "tamaina": 114176
   }
  },
  {
@@ -7022,7 +6104,7 @@
    "plataforma": [
     "liferay"
    ],
-   "tamaina": 160128
+   "tamaina": 158641
   }
  },
  {
@@ -7067,6 +6149,11 @@
    {
     "testua": "Agenda",
     "url": "https://www.irunadeoca.com/agenda/",
+    "kanpokoa": false
+   },
+   {
+    "testua": "Un espectáculo de luz y sonido, principal novedad de la programación navideña en",
+    "url": "https://www.irunadeoca.com/programacion-navidad-2026-iruna-de-oca/",
     "kanpokoa": false
    }
   ],
@@ -7119,7 +6206,7 @@
     "tribe-events",
     "wordpress"
    ],
-   "tamaina": 384867
+   "tamaina": 384488
   },
   "tribe_api": "https://www.irunadeoca.com/wp-json/tribe/events/v1/events"
  },
@@ -7135,13 +6222,13 @@
   "jarioak_hasieran": [],
   "agenda_estekak": [
    {
-    "testua": "Descarga la programación completa",
-    "url": "https://www.pamplona.es/sites/default/files/2026-12/civivox-adultos-diciembre-enero-2026-2027web.pdf",
+    "testua": "Ver toda la programación",
+    "url": "https://www.pamplona.es/navidad2026",
     "kanpokoa": false
    },
    {
-    "testua": "Programación por barrios",
-    "url": "https://www.pamplona.es/pamplona-te-cuida/red-mayores",
+    "testua": "Descarga la programación completa",
+    "url": "https://www.pamplona.es/sites/default/files/2026-12/civivox-adultos-diciembre-enero-2026-2027web.pdf",
     "kanpokoa": false
    },
    {
@@ -7150,13 +6237,13 @@
     "kanpokoa": false
    },
    {
-    "testua": "Proceso participativo - Aquavox San Agustín - Sesión informativa - 09/12/26",
-    "url": "https://www.pamplona.es/actualidad/eventos/proceso-participativo-aquavox-san-agustin-sesion-informativa-091226",
+    "testua": "Exposición - Joseja Casado",
+    "url": "https://www.pamplona.es/actualidad/eventos/exposicion-joseja-casado-0",
     "kanpokoa": false
    },
    {
-    "testua": "Ciclo Confluencias - Encuentro - Crítica cinematográfica: la subjetividad que cr",
-    "url": "https://www.pamplona.es/actualidad/eventos/ciclo-confluencias-encuentro-critica-cinematografica-la-subjetividad-que-crea",
+    "testua": "Navidad 2026 - Visitas Escolares a la Exposición Los Belenes - Baluarte",
+    "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-visitas-escolares-la-exposicion-los-belenes-baluarte",
     "kanpokoa": false
    },
    {
@@ -7166,8 +6253,13 @@
    }
   ],
   "agenda": {
-   "url": "https://www.pamplona.es/sites/default/files/2026-12/civivox-adultos-diciembre-enero-2026-2027web.pdf",
-   "errorea": "ez da HTML"
+   "url": "https://www.pamplona.es/Navidad2026",
+   "jarioak": [],
+   "jsonld_ekitaldiak": 0,
+   "plataforma": [
+    "drupal"
+   ],
+   "tamaina": 66890
   }
  },
  {
@@ -7201,7 +6293,7 @@
    "plataforma": [
     "drupal"
    ],
-   "tamaina": 26456
+   "tamaina": 26457
   }
  },
  {
@@ -7224,7 +6316,7 @@
    "jarioak": [],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 14175
+   "tamaina": 13355
   }
  },
  {
@@ -7276,46 +6368,8 @@
   "id": "Q545577",
   "izena": "Izaba",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://isaba.es/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://isaba.es/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://isaba.es/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda",
-    "url": "https://isaba.es/agenda/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://isaba.es/agenda/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://isaba.es/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://isaba.es/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 4,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 91964
-  }
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "FR64275",
@@ -7444,7 +6498,7 @@
     "tribe-events",
     "wordpress"
    ],
-   "tamaina": 130278
+   "tamaina": 117836
   },
   "tribe_api": "https://www.cambolesbains.fr/wp-json/tribe/events/v1/events"
  },
@@ -7452,8 +6506,11 @@
   "id": "Q1373973",
   "izena": "Kanpezu",
   "lurraldea": "Araba",
-  "webgunea": null,
-  "errorea": "HTTP 522"
+  "webgunea": "http://www.campezo.org/",
+  "errorea": null,
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q686837",
@@ -7480,22 +6537,8 @@
   "id": "Q1369053",
   "izena": "Kripan",
   "lurraldea": "Araba",
-  "webgunea": "https://www.kripan.org/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.kripan.org/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.kripan.org/comments/feed/"
-   }
-  ],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q1368846",
@@ -7539,7 +6582,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 192643
+   "tamaina": 193737
   }
  },
  {
@@ -7585,7 +6628,7 @@
    "plataforma": [
     "liferay"
    ],
-   "tamaina": 128508
+   "tamaina": 129008
   }
  },
  {
@@ -7658,7 +6701,7 @@
   "id": "Q1447382",
   "izena": "Lantaron",
   "lurraldea": "Araba",
-  "webgunea": "http://www.aytolantaron.com/",
+  "webgunea": "https://www.aytolantaron.es/",
   "errorea": null,
   "plataforma": [],
   "jarioak_hasieran": [],
@@ -7668,54 +6711,18 @@
   "id": "Q1647913",
   "izena": "Lantz",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://lantz.es/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://lantz.es/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://lantz.es/comments/feed/"
-   }
-  ],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q1443959",
   "izena": "Lantziego",
   "lurraldea": "Araba",
-  "webgunea": "https://lanciego.org/index.php/es/",
+  "webgunea": "https://lanciego.org/",
   "errorea": null,
-  "plataforma": [
-   "joomla"
-  ],
+  "plataforma": [],
   "jarioak_hasieran": [],
-  "agenda_estekak": [
-   {
-    "testua": "Calendario de Eventos",
-    "url": "https://lanciego.org/index.php/es/ayuntamiento/calendario-de-eventos",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Calendario de Eventos",
-    "url": "https://lanciego.org/index.php/ayuntamiento/calendario-de-eventos",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://lanciego.org/index.php/es/ayuntamiento/calendario-de-eventos",
-   "jarioak": [],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "joomla"
-   ],
-   "tamaina": 89549
-  }
+  "agenda_estekak": []
  },
  {
   "id": "Q1637542",
@@ -7809,18 +6816,8 @@
   "id": "FR64316",
   "izena": "Larraine",
   "lurraldea": "Zuberoa",
-  "webgunea": "http://www.larrau.org/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "esteka",
-    "url": "http://www.larrau.org/feed/rss/"
-   }
-  ],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "HTTP 500"
  },
  {
   "id": "Q1639443",
@@ -7870,31 +6867,7 @@
     "url": "https://www.larraun.eus/comments/feed/"
    }
   ],
-  "agenda_estekak": [
-   {
-    "testua": "ABENDUKO KULTURA ETA AISIALDI AGENDA",
-    "url": "https://www.larraun.eus/abenduko-kultura-eta-aisialdi-agenda-2/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.larraun.eus/abenduko-kultura-eta-aisialdi-agenda-2/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.larraun.eus/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.larraun.eus/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 157231
-  }
+  "agenda_estekak": []
  },
  {
   "id": "FR64317",
@@ -7986,7 +6959,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 368128
+   "tamaina": 362835
   }
  },
  {
@@ -8027,7 +7000,7 @@
    "plataforma": [
     "joomla"
    ],
-   "tamaina": 81922
+   "tamaina": 62988
   }
  },
  {
@@ -8098,105 +7071,22 @@
    ],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 9066
+   "tamaina": 9280
   }
  },
  {
   "id": "Q1113716",
   "izena": "Legazpi",
   "lurraldea": "Gipuzkoa",
-  "webgunea": "https://www.legazpi.eus/",
-  "errorea": null,
-  "plataforma": [
-   "joomla"
-  ],
-  "jarioak_hasieran": [],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda",
-    "url": "https://www.legazpi.eus/legazpi/bizi/agenda",
-    "kanpokoa": false
-   },
-   {
-    "testua": "ZARZUELA: \"La viuda alegre\" Musika 2026/12/09 18:30 - 23:59",
-    "url": "https://www.legazpi.eus/legazpi/bizi/agenda/ekitaldiaren%20zehaztasunak/2134/-/zarzuela-la-viuda-alegre",
-    "kanpokoa": false
-   },
-   {
-    "testua": "HITZALDI-BILKURA Iruñeko Donibane Auzo Elkartearekin Hitzaldiak 2026/12/11 18:00",
-    "url": "https://www.legazpi.eus/legazpi/bizi/agenda/ekitaldiaren%20zehaztasunak/2138/-/hitzaldi-bilkura-iruneko-donibane-auzo-elkartearekin",
-    "kanpokoa": false
-   },
-   {
-    "testua": "ZINE-KLUBA: Wildwood: el bosque salvaje Haurrak, Zinea / Ikusentzunezkoa 2026/12",
-    "url": "https://www.legazpi.eus/legazpi/bizi/agenda/ekitaldiaren%20zehaztasunak/2062/-/zine-kluba-wildwood-el-bosque-salvaje",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.legazpi.eus/legazpi/bizi/agenda",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.legazpi.eus/index.php?option=com_jevents&task=modlatest.rss&format=feed&type=rss&Itemid=156&modid=158"
-    },
-    {
-     "mota": "application/atom+xml",
-     "url": "https://www.legazpi.eus/index.php?option=com_jevents&task=modlatest.rss&format=feed&type=atom&Itemid=156&modid=158"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "joomla"
-   ],
-   "tamaina": 223652
-  }
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q1639412",
   "izena": "Legorreta",
   "lurraldea": "Gipuzkoa",
-  "webgunea": "https://www.legorreta.eus/",
-  "errorea": null,
-  "plataforma": [
-   "joomla"
-  ],
-  "jarioak_hasieran": [],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda",
-    "url": "https://www.legorreta.eus/agenda",
-    "kanpokoa": false
-   },
-   {
-    "testua": "[Film emanaldia] Onbuaren itzala",
-    "url": "https://www.legorreta.eus/agenda/ekitaldiaren%20zehaztasunak/618/-/film-emanaldia-onbuaren-itzala",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Jaiak",
-    "url": "https://www.legorreta.eus/herria-ezagutu/jaiak",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.legorreta.eus/agenda",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.legorreta.eus/index.php?option=com_jevents&task=modlatest.rss&format=feed&type=rss&Itemid=152&modid=0"
-    },
-    {
-     "mota": "application/atom+xml",
-     "url": "https://www.legorreta.eus/index.php?option=com_jevents&task=modlatest.rss&format=feed&type=atom&Itemid=152&modid=0"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "joomla"
-   ],
-   "tamaina": 105953
-  }
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q1611490",
@@ -8250,7 +7140,7 @@
    "jarioak": [],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 13516
+   "tamaina": 12772
   }
  },
  {
@@ -8379,85 +7269,8 @@
   "id": "Q1773037",
   "izena": "Lekunberri",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://www.lekunberri.eus/",
-  "errorea": null,
-  "plataforma": [
-   "tribe-events",
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.lekunberri.eus/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.lekunberri.eus/comments/feed/"
-   },
-   {
-    "mota": "text/calendar",
-    "url": "https://www.lekunberri.eus/agenda/?ical=1"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda",
-    "url": "https://www.lekunberri.eus/agenda/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.lekunberri.eus/agenda/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.lekunberri.eus/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.lekunberri.eus/comments/feed/"
-    },
-    {
-     "mota": "text/calendar",
-     "url": "https://www.lekunberri.eus/agenda/?ical=1"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.lekunberri.eus/agenda/feed/"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fwww.lekunberri.eus%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
-    },
-    {
-     "mota": "esteka",
-     "url": "webcal://www.lekunberri.eus/?post_type=tribe_events&ical=1&eventDisplay=list"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fwww.lekunberri.eus%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Lekunberriko+Udala+-+Ayuntamiento+de+Lekunberri+Lekunberriko+Udala+–+Ayuntamiento+de+Lekunberri"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fwww.lekunberri.eus%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Lekunberriko+Udala+-+Ayuntamiento+de+Lekunberri+Lekunberriko+Udala+–+Ayuntamiento+de+Lekunberri"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://www.lekunberri.eus/agenda/hilabetea/?ical=1"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://www.lekunberri.eus/agenda/hilabetea/?outlook-ical=1"
-    }
-   ],
-   "jsonld_ekitaldiak": 17,
-   "plataforma": [
-    "tribe-events",
-    "wordpress"
-   ],
-   "tamaina": 319074
-  },
-  "tribe_api": "https://www.lekunberri.eus/wp-json/tribe/events/v1/events"
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "FR64327",
@@ -8612,7 +7425,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 61723
+   "tamaina": 63069
   }
  },
  {
@@ -8626,114 +7439,11 @@
   "id": "Q984882",
   "izena": "Lodosa",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://www.lodosa.es/",
+  "webgunea": "http://www.lodosa.es/",
   "errorea": null,
-  "plataforma": [
-   "tribe-events",
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.lodosa.es/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.lodosa.es/comments/feed/"
-   },
-   {
-    "mota": "text/calendar",
-    "url": "https://www.lodosa.es/agenda/?ical=1"
-   },
-   {
-    "mota": "esteka",
-    "url": "https://www.lodosa.es/evento/teatro-musical-teatro-musical-antem-presenta-mamma-mia/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "AGENDA",
-    "url": "https://lodosa.es/agenda",
-    "kanpokoa": false
-   },
-   {
-    "testua": "CULTURA",
-    "url": "https://www.lodosa.es/agenda/categoria/cultura/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "DEPORTE",
-    "url": "https://www.lodosa.es/agenda/categoria/deportes/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Ver calendario",
-    "url": "https://www.lodosa.es/agenda/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "BANDO / IMPUESTO DE ACTIVIDADES ECONOMICAS",
-    "url": "https://www.lodosa.es/bandos-avisos/bando-iae-2026/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Registro de Actividades de Tratamiento",
-    "url": "https://www.lodosa.es/wp-content/uploads/2024/03/Registro-de-tratamiento-_-AYUNTAMIENTO-DE-LODOSA.pdf",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.lodosa.es/agenda/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.lodosa.es/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.lodosa.es/comments/feed/"
-    },
-    {
-     "mota": "text/calendar",
-     "url": "https://www.lodosa.es/agenda/?ical=1"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.lodosa.es/agenda/feed/"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://www.lodosa.es/evento/teatro-musical-teatro-musical-antem-presenta-mamma-mia/"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fwww.lodosa.es%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
-    },
-    {
-     "mota": "esteka",
-     "url": "webcal://www.lodosa.es/?post_type=tribe_events&ical=1&eventDisplay=list"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fwww.lodosa.es%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Ayuntamiento+de+Lodosa+Eventos+archivo+-+Ayuntamiento+de+Lodosa"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fwww.lodosa.es%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Ayuntamiento+de+Lodosa+Eventos+archivo+-+Ayuntamiento+de+Lodosa"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://www.lodosa.es/agenda/lista/?ical=1"
-    }
-   ],
-   "jsonld_ekitaldiak": 3,
-   "plataforma": [
-    "tribe-events",
-    "wordpress"
-   ],
-   "tamaina": 175703
-  },
-  "tribe_api": "https://www.lodosa.es/wp-json/tribe/events/v1/events"
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "FR64345",
@@ -8767,38 +7477,11 @@
   "id": "FR64350",
   "izena": "Luhuso",
   "lurraldea": "Lapurdi",
-  "webgunea": "https://louhossoa.eus/",
+  "webgunea": "https://www.louhossoa.eus/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://louhossoa.eus/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "AGENDA COMPLET",
-    "url": "https://louhossoa.eus/agenda/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://louhossoa.eus/agenda/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://louhossoa.eus/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 165533
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q1647428",
@@ -8852,7 +7535,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 79848
+   "tamaina": 79865
   }
  },
  {
@@ -8978,51 +7661,11 @@
   "id": "Q959084",
   "izena": "Melida",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://melida.es/",
+  "webgunea": "http://www.melida.es/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://melida.es/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://melida.es/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "",
-    "url": "https://melida.es/agenda-cultural-del-mes-de-diciembre/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "",
-    "url": "https://melida.es/agenda-cultural-del-mes-de-diciembre-2026/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://melida.es/agenda-cultural-del-mes-de-diciembre/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://melida.es/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://melida.es/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 123529
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q1648554",
@@ -9049,28 +7692,28 @@
     "kanpokoa": false
    },
    {
-    "testua": "Abe 09 Antzerkia eta txontxongiloak",
-    "url": "https://www.mendaro.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87418&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
+    "testua": "Abe 22 Ameikutz Musika Eskolako gabonetako jaialdia",
+    "url": "https://www.mendaro.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87104&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    },
    {
-    "testua": "Abe 10 \"Bigunak\" tailerra",
-    "url": "https://www.mendaro.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87804&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
+    "testua": "Abe 24 Olentzero eta Mari Domingirekin kalejira eta gabon azoka",
+    "url": "https://www.mendaro.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=88715&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    },
    {
-    "testua": "Abe 11 Ekintza librea, gabonetako postalak, mahai-jokoak",
-    "url": "https://www.mendaro.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87422&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
+    "testua": "Abe 26 Futbolin txapelketa, ekintza librea",
+    "url": "https://www.mendaro.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87424&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    },
    {
-    "testua": "Abe 11 Haize berriak. Jazz Mendaro",
-    "url": "https://www.mendaro.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87901&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
+    "testua": "Abe 28 Gabonetako haur parkea",
+    "url": "https://www.mendaro.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=86215&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    },
    {
-    "testua": "Abe 12 Gararock udazkenean. Gailu",
-    "url": "https://www.mendaro.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=85104&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
+    "testua": "Abe 31 San Silbestrea",
+    "url": "https://www.mendaro.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87911&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    }
   ],
@@ -9189,7 +7832,7 @@
    "plataforma": [
     "typo3"
    ],
-   "tamaina": 225254
+   "tamaina": 225605
   }
  },
  {
@@ -9210,85 +7853,18 @@
   "id": "FR64558",
   "izena": "Milafranga",
   "lurraldea": "Lapurdi",
-  "webgunea": "https://www.villefranque.fr/",
-  "errorea": null,
-  "plataforma": [],
-  "jarioak_hasieran": [],
-  "agenda_estekak": [
-   {
-    "testua": "Consulter tout l'agenda",
-    "url": "https://www.villefranque.fr/agenda",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.villefranque.fr/agenda",
-   "jarioak": [],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [],
-   "tamaina": 13324
-  }
+  "webgunea": null,
+  "errorea": "HTTP 503"
  },
  {
   "id": "Q644537",
   "izena": "Milagro",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://milagro.es/",
+  "webgunea": "http://www.milagro.es/",
   "errorea": null,
-  "plataforma": [
-   "animsa",
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://milagro.es/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://milagro.es/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "",
-    "url": "https://milagro.es/agenda-cultural/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "FIESTAS PATRONALES SAN BLAS",
-    "url": "https://milagro.es/category/agenda/fiestas-patronales-san-blas/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "AGENDA",
-    "url": "https://milagro.es/category/agenda/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "ACTOS Y EVENTOS DÍA A DÍA FIESTAS PATRONALES 2026",
-    "url": "https://milagro.es/actos-y-eventos-dia-a-dia-fiestas-patronales-2026/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://milagro.es/ayuntamiento/agenda-cultural/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://milagro.es/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://milagro.es/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 104896
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q1648015",
@@ -9376,7 +7952,7 @@
    "plataforma": [
     "typo3"
    ],
-   "tamaina": 225254
+   "tamaina": 225605
   }
  },
  {
@@ -9398,7 +7974,8 @@
     "url": "https://ayuntamiento.monteagudo.es/comments/feed/"
    }
   ],
-  "agenda_estekak": []
+  "agenda_estekak": [],
+  "tribe_api": "https://ayuntamiento.monteagudo.es/wp-json/tribe/events/v1/events"
  },
  {
   "id": "FR64404",
@@ -9455,7 +8032,7 @@
   "izena": "Morga",
   "lurraldea": "Bizkaia",
   "webgunea": null,
-  "errorea": "ez da HTML"
+  "errorea": "HTTP 404"
  },
  {
   "id": "Q610818",
@@ -9468,24 +8045,8 @@
   "id": "FR64407",
   "izena": "Mugerre",
   "lurraldea": "Lapurdi",
-  "webgunea": "https://mouguerre.fr/",
-  "errorea": null,
-  "plataforma": [],
-  "jarioak_hasieran": [],
-  "agenda_estekak": [
-   {
-    "testua": "Consulter tout l'agenda",
-    "url": "https://mouguerre.fr/agenda",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://mouguerre.fr/agenda",
-   "jarioak": [],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [],
-   "tamaina": 14723
-  }
+  "webgunea": null,
+  "errorea": "HTTP 503"
  },
  {
   "id": "Q786126",
@@ -9543,7 +8104,7 @@
    "plataforma": [
     "liferay"
    ],
-   "tamaina": 136639
+   "tamaina": 136640
   }
  },
  {
@@ -9557,56 +8118,11 @@
   "id": "Q1772996",
   "izena": "Murchante",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://www.murchante.es/",
+  "webgunea": "http://www.murchante.com/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.murchante.es/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.murchante.es/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Eventos Anuales",
-    "url": "https://www.murchante.es/conoce-murchante/eventos-anuales/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Actividades",
-    "url": "https://www.murchante.es/actividades/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Actividades",
-    "url": "https://www.murchante.es/galerias/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.murchante.es/conoce-murchante/eventos-anuales/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.murchante.es/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.murchante.es/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 86437
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q1773026",
@@ -9626,46 +8142,8 @@
   "id": "Q1648105",
   "izena": "Murieta",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://www.murieta.org/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.murieta.org/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.murieta.org/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Actividades",
-    "url": "https://www.murieta.org/actividades/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.murieta.org/actividades/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.murieta.org/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.murieta.org/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 246607
-  }
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q922926",
@@ -9721,7 +8199,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 73237
+   "tamaina": 74579
   }
  },
  {
@@ -9742,22 +8220,17 @@
    },
    {
     "testua": "",
-    "url": "https://www.mutriku.eus/eu/agenda/giza-eskubideen-nazioarteko-eguna-3",
+    "url": "https://www.mutriku.eus/eu/agenda/olentzero-eta-mari-domingi-1",
     "kanpokoa": false
    },
    {
     "testua": "",
-    "url": "https://www.mutriku.eus/eu/agenda/lgtbiq-diagnostikoaren-aurkezpena",
+    "url": "https://www.mutriku.eus/eu/agenda/hil-sindy-berbenas-xxii-abendurock",
     "kanpokoa": false
    },
    {
     "testua": "",
-    "url": "https://www.mutriku.eus/eu/agenda/kirol-gala-2026",
-    "kanpokoa": false
-   },
-   {
-    "testua": "",
-    "url": "https://www.mutriku.eus/eu/agenda/haur-eta-gazteen-v-erakusketa-artea-eta-giza-eskubideak",
+    "url": "https://www.mutriku.eus/eu/agenda/mutrikuko-musika-bandaren-gabonetako-kontzertua",
     "kanpokoa": false
    }
   ],
@@ -9768,7 +8241,7 @@
    "plataforma": [
     "plone"
    ],
-   "tamaina": 52955
+   "tamaina": 28258
   }
  },
  {
@@ -9851,7 +8324,7 @@
    ],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 9023
+   "tamaina": 8999
   }
  },
  {
@@ -9888,7 +8361,7 @@
    ],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 18887
+   "tamaina": 19291
   }
  },
  {
@@ -9984,7 +8457,7 @@
     "animsa",
     "wordpress"
    ],
-   "tamaina": 96055
+   "tamaina": 96058
   }
  },
  {
@@ -10097,7 +8570,7 @@
    ],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 8432
+   "tamaina": 8646
   }
  },
  {
@@ -10134,16 +8607,8 @@
   "lurraldea": "Nafarroa Beherea",
   "webgunea": "https://oregue.fr/",
   "errorea": null,
-  "plataforma": [
-   "tribe-events",
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://oregue.fr/feed/"
-   }
-  ],
+  "plataforma": [],
+  "jarioak_hasieran": [],
   "agenda_estekak": []
  },
  {
@@ -10164,37 +8629,8 @@
   "id": "Q672483",
   "izena": "Ordizia",
   "lurraldea": "Gipuzkoa",
-  "webgunea": "https://www.ordizia.eus/",
-  "errorea": null,
-  "plataforma": [
-   "joomla"
-  ],
-  "jarioak_hasieran": [],
-  "agenda_estekak": [
-   {
-    "testua": "agenda",
-    "url": "https://www.ordizia.eus/ekintzak",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.ordizia.eus/ekintzak",
-   "jarioak": [
-    {
-     "mota": "esteka",
-     "url": "https://www.ordizia.eus/es/noticias-destacadas?format=feed&type=rss"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://www.ordizia.eus/albisteak?format=feed&type=rss"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "joomla"
-   ],
-   "tamaina": 71532
-  }
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q1633885",
@@ -10214,6 +8650,11 @@
     "kanpokoa": false
    },
    {
+    "testua": "Orendaingo Abenduko agenda",
+    "url": "https://www.orendain.eus/eu/index/-/asset_publisher/kfVkJOv5so0W/content/orendaingo-abenduko-agenda-2?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_assetEntryId=45813633&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_redirect=https%3A%2F%2Fwww.orendain.eus%2Feu%2Findex%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_assetEntryId%3D45813633",
+    "kanpokoa": false
+   },
+   {
     "testua": "Orendaingo Azaroko agenda",
     "url": "https://www.orendain.eus/eu/index/-/asset_publisher/kfVkJOv5so0W/content/orendaingo-azaroko-agenda-2?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_assetEntryId=45635257&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_redirect=https%3A%2F%2Fwww.orendain.eus%2Feu%2Findex%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_assetEntryId%3D45635257",
     "kanpokoa": false
@@ -10221,11 +8662,6 @@
    {
     "testua": "Orendaingo Urriko agenda",
     "url": "https://www.orendain.eus/eu/index/-/asset_publisher/kfVkJOv5so0W/content/orendaingo-urriko-agenda-2?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_assetEntryId=45509662&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_redirect=https%3A%2F%2Fwww.orendain.eus%2Feu%2Findex%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_assetEntryId%3D45509662",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Orendaingo iraileko agenda",
-    "url": "https://www.orendain.eus/eu/index/-/asset_publisher/kfVkJOv5so0W/content/orendaingo-iraileko-agenda-1?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_assetEntryId=45226682&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_redirect=https%3A%2F%2Fwww.orendain.eus%2Feu%2Findex%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_kfVkJOv5so0W_assetEntryId%3D45226682",
     "kanpokoa": false
    }
   ],
@@ -10237,7 +8673,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 114926
+   "tamaina": 117133
   }
  },
  {
@@ -10284,18 +8720,23 @@
     "kanpokoa": false
    },
    {
-    "testua": "Abe 04 ostirala | San Nikolas festak Irakurri",
-    "url": "https://orio.eus/agenda#21420",
+    "testua": "Abe 22 asteartea | Gabonetako kontzertua | 19:30 | Eliza Irakurri",
+    "url": "https://orio.eus/agenda#21578",
     "kanpokoa": false
    },
    {
-    "testua": "Abe 11 ostirala | Hitzaldia: 'Gabonak ez dira guztiontzat berdinak'. Patxi eta A",
-    "url": "https://orio.eus/agenda#21480",
+    "testua": "Abe 24 osteguna | Gabon-eskea | 11:00 | Baxoalde parkea Irakurri",
+    "url": "https://orio.eus/agenda#21581",
     "kanpokoa": false
    },
    {
-    "testua": "Abe 12 larunbata | Liburu, jostailu eta umeen arropen Truke Azoka | 17:00-19.00 ",
-    "url": "https://orio.eus/agenda#21362",
+    "testua": "Abe 24 osteguna | Mari Domingi eta Olentzeroren etorrera | 17:30 | Kalez kale he",
+    "url": "https://orio.eus/agenda#21587",
+    "kanpokoa": false
+   },
+   {
+    "testua": "Abe 24 osteguna | Txokolate-jana | 17:30 | Herriko Plaza Irakurri",
+    "url": "https://orio.eus/agenda#21584",
     "kanpokoa": false
    }
   ],
@@ -10319,7 +8760,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 173792
+   "tamaina": 189546
   }
  },
  {
@@ -10342,6 +8783,10 @@
    {
     "mota": "application/rss+xml",
     "url": "https://www.orkoien.com/feed/"
+   },
+   {
+    "mota": "esteka",
+    "url": "https://www.orkoien.com/events/conciertos-de-navidad-taller-lenguaje-musical-coro-flauta-violin-y-canto/"
    }
   ],
   "agenda_estekak": [
@@ -10360,6 +8805,10 @@
     },
     {
      "mota": "esteka",
+     "url": "https://www.orkoien.com/events/conciertos-de-navidad-taller-lenguaje-musical-coro-flauta-violin-y-canto/"
+    },
+    {
+     "mota": "esteka",
      "url": "https://www.orkoien.com/events/musical-disaster-sisters/"
     }
    ],
@@ -10367,7 +8816,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 362643
+   "tamaina": 522283
   }
  },
  {
@@ -10390,9 +8839,7 @@
   "lurraldea": "Nafarroa Garaia",
   "webgunea": "https://www.oroz-betelu.com/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
+  "plataforma": [],
   "jarioak_hasieran": [],
   "agenda_estekak": []
  },
@@ -10437,15 +8884,8 @@
   "lurraldea": "Nafarroa Beherea",
   "webgunea": "https://ortzaize.eus/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://ortzaize.eus/feed/"
-   }
-  ],
+  "plataforma": [],
+  "jarioak_hasieran": [],
   "agenda_estekak": []
  },
  {
@@ -10542,23 +8982,23 @@
     "kanpokoa": false
    },
    {
-    "testua": "Zinema",
-    "url": "https://www.xn--oati-gqa.eus/eu/agenda?tag=Zinema",
+    "testua": "Ekitaldia",
+    "url": "https://www.xn--oati-gqa.eus/eu/agenda?tag=Ekitaldia",
     "kanpokoa": false
    },
    {
-    "testua": "Asteburuko zinema: abenduaren 4tik 7ra",
-    "url": "https://www.xn--oati-gqa.eus/eu/agenda/asteburuko-zinema-3/",
+    "testua": "Gabonak Txaloka Ludotekan",
+    "url": "https://www.xn--oati-gqa.eus/eu/agenda/txaloka-ludotekako-ekintza-bereziak/",
     "kanpokoa": false
    },
    {
-    "testua": "Zinema emanaldi berezia: NAZA",
-    "url": "https://www.xn--oati-gqa.eus/eu/agenda/zinema-emanaldi-berezia",
+    "testua": "Solasaldia",
+    "url": "https://www.xn--oati-gqa.eus/eu/agenda?tag=Solasaldia",
     "kanpokoa": false
    },
    {
-    "testua": "Hitzaldia",
-    "url": "https://www.xn--oati-gqa.eus/eu/agenda?tag=Hitzaldia",
+    "testua": "Tertulixan gazteleraz",
+    "url": "https://www.xn--oati-gqa.eus/eu/agenda/tertulixan-irakurketa-kluba-gaztelaniaz",
     "kanpokoa": false
    }
   ],
@@ -10569,7 +9009,7 @@
    "plataforma": [
     "plone"
    ],
-   "tamaina": 37601
+   "tamaina": 37581
   }
  },
  {
@@ -10613,6 +9053,11 @@
     "testua": "Jaiak",
     "url": "https://www.pasaia.eus/eu/jaiak1",
     "kanpokoa": false
+   },
+   {
+    "testua": "Gabonetan, haurrentzako egitarau oparoa Pasaian",
+    "url": "https://www.pasaia.eus/eu/-/gabonetako-haurjaia-2026",
+    "kanpokoa": false
    }
   ],
   "agenda": {
@@ -10623,7 +9068,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 152282
+   "tamaina": 141750
   }
  },
  {
@@ -10673,7 +9118,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 113422
+   "tamaina": 113395
   }
  },
  {
@@ -10846,48 +9291,9 @@
   "lurraldea": "Nafarroa Garaia",
   "webgunea": "https://sartaguda.net/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://sartaguda.net/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://sartaguda.net/comments/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://sartaguda.net/sartaguda-diversidad-y-calidad-de-vida/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Fiestas de la Monlora 2026 en Sartaguda: programa de actividades del 11 al 13 de",
-    "url": "https://sartaguda.net/fiestas-de-la-monlora-2026-en-sartaguda-programa-de-actividades-del-11-al-13-de-diciembre/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://sartaguda.net/fiestas-de-la-monlora-2026-en-sartaguda-programa-de-actividades-del-11-al-13-de-diciembre/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://sartaguda.net/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://sartaguda.net/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 82015
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q1959105",
@@ -10926,7 +9332,7 @@
    "jarioak": [],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 17732
+   "tamaina": 17711
   }
  },
  {
@@ -10947,38 +9353,11 @@
   "id": "FR64188",
   "izena": "Sohüta",
   "lurraldea": "Zuberoa",
-  "webgunea": "https://cheraute.fr/",
+  "webgunea": "https://www.cheraute.fr/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://cheraute.fr/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "En savoir +",
-    "url": "https://cheraute.fr/agenda/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://cheraute.fr/agenda/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://cheraute.fr/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 52646
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q942025",
@@ -11034,23 +9413,23 @@
     "kanpokoa": false
    },
    {
-    "testua": "Azaroak 25: Emakumeenganako indarkeriaren aurkako nazioarteko eguna",
-    "url": "https://www.soraluze.eus/eu/agenda/azaroak-25-emakumeenganako-indarkeriaren-aurkako-nazioarteko-eguna",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Haurreskolako izen-ematea: urtarrila",
-    "url": "https://www.soraluze.eus/eu/agenda/haurreskolako-izen-ematea-urtarrila-1",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Irteera: Bergara monumentala",
-    "url": "https://www.soraluze.eus/eu/agenda/irteera-bergara-monumentala",
-    "kanpokoa": false
-   },
-   {
     "testua": "Erakusketa: \"Udal artxiboa\"",
     "url": "https://www.soraluze.eus/eu/agenda/erakusketa-udal-artxiboa",
+    "kanpokoa": false
+   },
+   {
+    "testua": "Erakusketa: \"Bildumako obrak\"",
+    "url": "https://www.soraluze.eus/eu/agenda/erakusketa-bildumako-obrak",
+    "kanpokoa": false
+   },
+   {
+    "testua": "Bigarren eskuko azoka",
+    "url": "https://www.soraluze.eus/eu/agenda/bigarren-eskuko-azoka-4",
+    "kanpokoa": false
+   },
+   {
+    "testua": "Bilera: Santiago eta Santa Ana jaien prestaketa",
+    "url": "https://www.soraluze.eus/eu/agenda/bilera-santiago-eta-santa-ana-jaien-prestaketa",
     "kanpokoa": false
    },
    {
@@ -11079,7 +9458,7 @@
    "plataforma": [
     "plone"
    ],
-   "tamaina": 30761
+   "tamaina": 42457
   }
  },
  {
@@ -11109,26 +9488,9 @@
   "lurraldea": "Nafarroa Garaia",
   "webgunea": "https://www.sumbilla.com/",
   "errorea": null,
-  "plataforma": [
-   "joomla"
-  ],
+  "plataforma": [],
   "jarioak_hasieran": [],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda, zer egin",
-    "url": "https://www.sumbilla.com/index.php/es/non-lo-egin/agenda",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.sumbilla.com/index.php/es/non-lo-egin/agenda",
-   "jarioak": [],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "joomla"
-   ],
-   "tamaina": 21168
-  }
+  "agenda_estekak": []
  },
  {
   "id": "Q820224",
@@ -11180,7 +9542,7 @@
    "plataforma": [
     "drupal"
    ],
-   "tamaina": 61965
+   "tamaina": 57835
   }
  },
  {
@@ -11239,19 +9601,8 @@
   "lurraldea": "Nafarroa Garaia",
   "webgunea": "https://www.tulebras.es/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.tulebras.es/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.tulebras.es/comments/feed/"
-   }
-  ],
+  "plataforma": [],
+  "jarioak_hasieran": [],
   "agenda_estekak": []
  },
  {
@@ -11265,61 +9616,11 @@
   "id": "Q244747",
   "izena": "Tutera",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://www.tudela.es/",
+  "webgunea": "http://www.tudela.com/",
   "errorea": null,
-  "plataforma": [
-   "google-sites"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.tudela.es/actualidad.rss"
-   },
-   {
-    "mota": "esteka",
-    "url": "https://www.tudela.es/noticias/todas/1.rss"
-   },
-   {
-    "mota": "esteka",
-    "url": "https://www.tudela.es/anuncios/todas/1.rss"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda deportiva",
-    "url": "http://tudela.es/docs/deporte/agenda-deportiva.pdf",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Agenda Urbana",
-    "url": "https://www.tudela.es/noticias/agenda-urbana",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Agenda urbana de Tudela",
-    "url": "https://www.tudela.es/tu-ayuntamiento/tudela-2030/agenda-urbana-tudela",
-    "kanpokoa": false
-   },
-   {
-    "testua": "",
-    "url": "https://www.tudela.es/docs/cultura/agenda-cultural-noviembre.pdf",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Agenda deportiva del 26 a 29 noviembre 2026",
-    "url": "https://www.tudela.es/anuncio/agenda-deportiva-del-26-a-29-noviembre-2026",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Servicios y Actividades",
-    "url": "https://www.tudela.es/tu-ciudad/comercio/servicios-actividades",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "http://tudela.es/docs/deporte/agenda-deportiva.pdf",
-   "errorea": "ez da HTML"
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q17709",
@@ -11373,23 +9674,23 @@
     "kanpokoa": false
    },
    {
-    "testua": "",
-    "url": "https://huarte.es/cultura/agenda-de-diciembre/",
-    "kanpokoa": false
-   },
-   {
     "testua": "Actividades deportivas",
     "url": "https://huarte.es/deporte/actividades-deportivas/",
     "kanpokoa": false
    },
    {
-    "testua": "PROGRAMACIÓN NAVIDEÑA COMPARSA DE GIGANTES Y CABEZUDOS DE HUARTE",
-    "url": "https://huarte.es/cultura/programacion-navidena-comparsa-de-gigantes-y-cabezudos-de-huarte/",
+    "testua": "",
+    "url": "https://huarte.es/eventos/superklaus/",
     "kanpokoa": false
    },
    {
     "testua": "",
-    "url": "https://huarte.es/eventos/exposicion-los-otros-vecinos/",
+    "url": "https://huarte.es/eventos/concierto-navideno-coral/",
+    "kanpokoa": false
+   },
+   {
+    "testua": "",
+    "url": "https://huarte.es/eventos/mercado-de-trueque-y-segunda-mano/",
     "kanpokoa": false
    }
   ],
@@ -11409,7 +9710,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 674621
+   "tamaina": 678012
   }
  },
  {
@@ -11447,7 +9748,7 @@
    ],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 66297
+   "tamaina": 66440
   }
  },
  {
@@ -11496,7 +9797,7 @@
    "jarioak": [],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 15205
+   "tamaina": 13989
   }
  },
  {
@@ -11539,23 +9840,8 @@
   "id": "Q1647425",
   "izena": "Urdiain",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://urdiain.eus/",
-  "errorea": null,
-  "plataforma": [
-   "animsa",
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://urdiain.eus/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://urdiain.eus/comments/feed/"
-   }
-  ],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "FR64424",
@@ -11592,17 +9878,10 @@
   "id": "FR64543",
   "izena": "Urepele",
   "lurraldea": "Nafarroa Beherea",
-  "webgunea": "http://vallee-aldudes.com/urepele/",
+  "webgunea": "http://vallee-aldudes.com/urepele",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://vallee-aldudes.com/feed/"
-   }
-  ],
+  "plataforma": [],
+  "jarioak_hasieran": [],
   "agenda_estekak": []
  },
  {
@@ -11675,7 +9954,7 @@
     "tribe-events",
     "wordpress"
    ],
-   "tamaina": 153935
+   "tamaina": 153050
   },
   "tribe_api": "https://www.urcuit.fr/wp-json/tribe/events/v1/events"
  },
@@ -11774,7 +10053,7 @@
    "plataforma": [
     "joomla"
    ],
-   "tamaina": 496245
+   "tamaina": 456021
   }
  },
  {
@@ -11783,39 +10062,9 @@
   "lurraldea": "Nafarroa Garaia",
   "webgunea": "https://urroz-villa.com/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://urroz-villa.com/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://urroz-villa.com/comments/feed/"
-   },
-   {
-    "mota": "esteka",
-    "url": "webcal://urroz-villa.com/?plugin=all-in-one-event-calendar&controller=ai1ec_exporter_controller&action=export_events&no_html=true"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda",
-    "url": "https://urroz-villa.com/calendar/action~agenda/request_format~json/",
-    "kanpokoa": false
-   },
-   {
-    "testua": "Agenda de eventos",
-    "url": "https://urroz-villa.com/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://urroz-villa.com/calendar/action~agenda/request_format~json/",
-   "errorea": "robots.txt-ek debekatuta"
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q1647396",
@@ -11844,7 +10093,7 @@
    "jarioak": [],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 18317
+   "tamaina": 13925
   }
  },
  {
@@ -11892,7 +10141,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 135120
+   "tamaina": 136462
   }
  },
  {
@@ -11933,11 +10182,11 @@
    },
    {
     "mota": "esteka",
-    "url": "https://www.ustaritz.fr/fr/evenement/ape-herauritz-fete-de-noel.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=11&cHash=adca6aae95df5bce0eb2616456319195"
+    "url": "https://www.ustaritz.fr/fr/evenement/feeries-de-noel-concert-et-illuminations.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=26&cHash=db2850bd6352df14520763426eeb2840"
    },
    {
     "mota": "esteka",
-    "url": "https://www.ustaritz.fr/fr/evenement/ikastola-distribution-de-colis.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=11&cHash=e982d41d9cc9c2f811dfe9d0d9bf45eb"
+    "url": "https://www.ustaritz.fr/fr/evenement/comite-des-fetes-darrauntz-mechouis.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2027&tx_cal_controller%5Bmonth%5D=01&tx_cal_controller%5Bday%5D=23&cHash=7e81b591db2fdfedb39ab096558c693d"
    }
   ],
   "agenda_estekak": [
@@ -11964,51 +10213,46 @@
     },
     {
      "mota": "esteka",
-     "url": "https://www.ustaritz.fr/fr/fr/evenement/ape-herauritz-fete-de-noel.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=11&cHash=adca6aae95df5bce0eb2616456319195"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://www.ustaritz.fr/fr/fr/evenement/ikastola-distribution-de-colis.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=11&cHash=e982d41d9cc9c2f811dfe9d0d9bf45eb"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://www.ustaritz.fr/fr/fr/evenement/kapito-harri-gouter-de-noel.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=16&cHash=1d280c0c81c82ed6b6550581ee03d26f"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://www.ustaritz.fr/fr/fr/evenement/ecole-arrauntz-boom-de-noel.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=18&cHash=a1a80e14b1892f4e036decb15e6df48e"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://www.ustaritz.fr/fr/fr/evenement/kutun-olentzero-1.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=18&cHash=dd53c51ba8779d9edb7074614df4969f"
-    },
-    {
-     "mota": "esteka",
-     "url": "https://www.ustaritz.fr/fr/fr/evenement/stage-de-self-defense-100-feminin.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=20&cHash=96d691cdb562487056f65fc7eb690c68"
-    },
-    {
-     "mota": "esteka",
      "url": "https://www.ustaritz.fr/fr/fr/evenement/feeries-de-noel-concert-et-illuminations.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2026&tx_cal_controller%5Bmonth%5D=12&tx_cal_controller%5Bday%5D=26&cHash=db2850bd6352df14520763426eeb2840"
+    },
+    {
+     "mota": "esteka",
+     "url": "https://www.ustaritz.fr/fr/fr/evenement/comite-des-fetes-darrauntz-mechouis.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2027&tx_cal_controller%5Bmonth%5D=01&tx_cal_controller%5Bday%5D=23&cHash=7e81b591db2fdfedb39ab096558c693d"
+    },
+    {
+     "mota": "esteka",
+     "url": "https://www.ustaritz.fr/fr/fr/evenement/errobiko-kaskarotak-1.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2027&tx_cal_controller%5Bmonth%5D=01&tx_cal_controller%5Bday%5D=24&cHash=5f5e9012c439aba6011daffda9e60b39"
+    },
+    {
+     "mota": "esteka",
+     "url": "https://www.ustaritz.fr/fr/fr/evenement/ikastola-tor-magoa-le-magicien-tor.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2027&tx_cal_controller%5Bmonth%5D=01&tx_cal_controller%5Bday%5D=24&cHash=7fbda3482499cde5219f9855c6a650f6"
+    },
+    {
+     "mota": "esteka",
+     "url": "https://www.ustaritz.fr/fr/fr/evenement/herri-soinu-artzaro-festibala.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2027&tx_cal_controller%5Bmonth%5D=01&tx_cal_controller%5Bday%5D=26&cHash=9e2465f2f59a11b8f397795d99c463db"
+    },
+    {
+     "mota": "esteka",
+     "url": "https://www.ustaritz.fr/fr/fr/evenement/comite-des-fetes-darrauntz-course-laurent-carrere.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2027&tx_cal_controller%5Bmonth%5D=01&tx_cal_controller%5Bday%5D=27&cHash=f0dd2fa8340e627fb113a84f3110221e"
+    },
+    {
+     "mota": "esteka",
+     "url": "https://www.ustaritz.fr/fr/fr/evenement/ur-begi-conference-4.html?tx_cal_controller%5Bview%5D=event&tx_cal_controller%5Btype%5D=tx_cal_phpicalendar&tx_cal_controller%5Byear%5D=2027&tx_cal_controller%5Bmonth%5D=01&tx_cal_controller%5Bday%5D=29&cHash=10f09c1dc7b6993d42d5a44b83207f73"
     }
    ],
    "jsonld_ekitaldiak": 0,
    "plataforma": [
     "typo3"
    ],
-   "tamaina": 40296
+   "tamaina": 40378
   }
  },
  {
   "id": "Q1647450",
   "izena": "Uztarroze",
   "lurraldea": "Nafarroa Garaia",
-  "webgunea": "https://uztarroz.es/",
-  "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [],
-  "agenda_estekak": []
+  "webgunea": null,
+  "errorea": "ConnectTimeout"
  },
  {
   "id": "Q1751469",
@@ -12229,13 +10473,13 @@
     "kanpokoa": false
    },
    {
-    "testua": "Abe 04 Gabonetako parkea 2026",
+    "testua": "Abe 18 Gabonetako parkea 2026",
     "url": "https://www.zarautz.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=77923&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    },
    {
-    "testua": "Abe 08 Zinema familian: Hechizo",
-    "url": "https://www.zarautz.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=87903&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
+    "testua": "Abe 22 Zinema: VENGADORES DOOMSDAY",
+    "url": "https://www.zarautz.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_scheduleEventId=88725&_net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet_view=event-detail",
     "kanpokoa": false
    }
   ],
@@ -12247,7 +10491,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 163017
+   "tamaina": 164359
   }
  },
  {
@@ -12323,7 +10567,7 @@
     "tribe-events",
     "wordpress"
    ],
-   "tamaina": 168656
+   "tamaina": 168759
   },
   "tribe_api": "https://www.carcastillo.es/wp-json/tribe/events/v1/events"
  },
@@ -12355,7 +10599,7 @@
   "agenda_estekak": [
    {
     "testua": "AGENDA",
-    "url": "https://www.zegama.eus/eu/agenda",
+    "url": "https://www.zegama.eus/eu/agenda.zegama.eus",
     "kanpokoa": false
    },
    {
@@ -12365,14 +10609,14 @@
    }
   ],
   "agenda": {
-   "url": "https://www.zegama.eus/eu/agenda",
+   "url": "https://www.zegama.eus/eu/agenda.zegama.eus",
    "jarioak": [],
    "jsonld_ekitaldiak": 0,
    "plataforma": [
     "izfe",
     "liferay"
    ],
-   "tamaina": 79015
+   "tamaina": 79513
   }
  },
  {
@@ -12381,44 +10625,9 @@
   "lurraldea": "Gipuzkoa",
   "webgunea": "https://www.zerain.eus/",
   "errorea": null,
-  "plataforma": [
-   "wordpress"
-  ],
-  "jarioak_hasieran": [
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.zerain.eus/feed/"
-   },
-   {
-    "mota": "application/rss+xml",
-    "url": "https://www.zerain.eus/comments/feed/"
-   }
-  ],
-  "agenda_estekak": [
-   {
-    "testua": "Agenda",
-    "url": "https://www.zerain.eus/aktualitatea/agenda/",
-    "kanpokoa": false
-   }
-  ],
-  "agenda": {
-   "url": "https://www.zerain.eus/aktualitatea/agenda/",
-   "jarioak": [
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.zerain.eus/feed/"
-    },
-    {
-     "mota": "application/rss+xml",
-     "url": "https://www.zerain.eus/comments/feed/"
-    }
-   ],
-   "jsonld_ekitaldiak": 0,
-   "plataforma": [
-    "wordpress"
-   ],
-   "tamaina": 79717
-  }
+  "plataforma": [],
+  "jarioak_hasieran": [],
+  "agenda_estekak": []
  },
  {
   "id": "Q1618393",
@@ -12476,15 +10685,10 @@
   ],
   "agenda": {
    "url": "https://mairie-ciboure.fr/agenda",
-   "jarioak": [
-    {
-     "mota": "esteka",
-     "url": "https://mairie-ciboure.fr/c-est-noel-a-ciboure-voyage-musical-et-sensoriel-so"
-    }
-   ],
+   "jarioak": [],
    "jsonld_ekitaldiak": 0,
    "plataforma": [],
-   "tamaina": 19565
+   "tamaina": 19536
   }
  },
  {
@@ -12577,7 +10781,7 @@
    "plataforma": [
     "wordpress"
    ],
-   "tamaina": 163658
+   "tamaina": 164087
   }
  },
  {
@@ -12613,7 +10817,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 71806
+   "tamaina": 67834
   }
  },
  {
@@ -12700,17 +10904,17 @@
    },
    {
     "testua": "",
-    "url": "https://zumaia.eus/eu/turismoa/agenda/erakusketa-erretratuak-idoia-rodrigo",
-    "kanpokoa": false
-   },
-   {
-    "testua": "",
     "url": "https://zumaia.eus/eu/turismoa/agenda/abenduko-agenda-1",
     "kanpokoa": false
    },
    {
     "testua": "",
     "url": "https://zumaia.eus/eu/turismoa/agenda/irakurtzen-duten-zumaiarrak-arriskutsuak-dira-1",
+    "kanpokoa": false
+   },
+   {
+    "testua": "",
+    "url": "https://zumaia.eus/eu/turismoa/agenda/2027ko-inauteritako-kartel-lehiaketaren-oinarriak",
     "kanpokoa": false
    }
   ],
@@ -12734,7 +10938,7 @@
    "plataforma": [
     "plone"
    ],
-   "tamaina": 45337
+   "tamaina": 49247
   }
  },
  {
@@ -12763,7 +10967,7 @@
     "izfe",
     "liferay"
    ],
-   "tamaina": 105299
+   "tamaina": 106649
   }
  },
  {
