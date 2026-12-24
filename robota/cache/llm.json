@@ -1,5 +1,5 @@
 {
-"9642d809e278941f8a97044760bac01b968525886dc903cf63d52807bbad4a9f": {
+"99a383d8c1880b2acf056ca3ba7b0d6b313319a4f74e0941eb2363434add43eb": {
 "url": "https://geuria.eus/agenda/",
 "orri_url": "https://geuria.eus/agenda/",
 "data": "2026-12-24",
@@ -481,7 +481,7 @@
 }
 ]
 },
-"6f6dfe125496e78e014f0a0c2407a65ad041a99acade1a8efd3c0903b2fbb8d3": {
+"cbe74870fd5ae6ee54e7ba5b211aa2b5149f9616980ceeac4955eab97b12b45c": {
 "url": "https://www.kafeantzokia.eus/agenda/",
 "orri_url": "https://www.kafeantzokia.eus/agenda/",
 "data": "2026-12-24",
@@ -489,7 +489,7 @@
 {
 "izenburua": "Mikel Urdangarin",
 "data_hasiera": "2026-12-26",
-"data_amaiera": "2026-12-26",
+"data_amaiera": null,
 "ordua": "22:00",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -500,7 +500,7 @@
 {
 "izenburua": "McEnroe",
 "data_hasiera": "2026-12-27",
-"data_amaiera": "2026-12-27",
+"data_amaiera": null,
 "ordua": "19:00",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -511,7 +511,7 @@
 {
 "izenburua": "Peiremans + (Bigarren data - abenduak 28) (Sarrerak agortuta)",
 "data_hasiera": "2026-12-28",
-"data_amaiera": "2026-12-28",
+"data_amaiera": null,
 "ordua": "20:30",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -522,7 +522,7 @@
 {
 "izenburua": "Peiremans + (Sarrerak agortuta)",
 "data_hasiera": "2026-12-29",
-"data_amaiera": "2026-12-29",
+"data_amaiera": null,
 "ordua": "20:30",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -533,7 +533,7 @@
 {
 "izenburua": "Arnau & The Honky Tonk Losers + Swamp Stringband (Kutxa Beltza aretoan)",
 "data_hasiera": "2026-12-30",
-"data_amaiera": "2026-12-30",
+"data_amaiera": null,
 "ordua": "20:30",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -544,7 +544,7 @@
 {
 "izenburua": "Gabon Zaharra 2026 - Ongi Etorri 2027",
 "data_hasiera": "2026-12-31",
-"data_amaiera": "2026-12-31",
+"data_amaiera": null,
 "ordua": "01:30",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -555,7 +555,7 @@
 {
 "izenburua": "Eñaut Elorrieta - \"Festina Lente\" disko berriaren aurkezpena eta 30. urteurreneko bira (sarrerak agortuta)",
 "data_hasiera": "2027-01-02",
-"data_amaiera": "2027-01-02",
+"data_amaiera": null,
 "ordua": "22:00",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -566,7 +566,7 @@
 {
 "izenburua": "Stereorocks - Extre + Erlo + Zelaia (Goiko aretoan)",
 "data_hasiera": "2027-01-02",
-"data_amaiera": "2027-01-02",
+"data_amaiera": null,
 "ordua": "23:59",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -577,7 +577,7 @@
 {
 "izenburua": "Parabellum + Arpaviejas",
 "data_hasiera": "2027-01-05",
-"data_amaiera": "2027-01-05",
+"data_amaiera": null,
 "ordua": "21:30",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -588,7 +588,7 @@
 {
 "izenburua": "Txelu's Band - Erregeetako kotilloia",
 "data_hasiera": "2027-01-08",
-"data_amaiera": "2027-01-08",
+"data_amaiera": null,
 "ordua": "22:00",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -599,7 +599,7 @@
 {
 "izenburua": "Stereorocks x Selecta: Jon + Fabeiro + Watusi (Goiko aretoan)",
 "data_hasiera": "2027-01-08",
-"data_amaiera": "2027-01-08",
+"data_amaiera": null,
 "ordua": "23:59",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -610,7 +610,7 @@
 {
 "izenburua": "Brigade Loco + Streetwise (Sarrerak agortuta)",
 "data_hasiera": "2027-01-09",
-"data_amaiera": "2027-01-09",
+"data_amaiera": null,
 "ordua": "21:30",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -621,7 +621,7 @@
 {
 "izenburua": "Cosimo & The Hot Coals (Kutxa Beltza aretoan)",
 "data_hasiera": "2027-01-10",
-"data_amaiera": "2027-01-10",
+"data_amaiera": null,
 "ordua": "19:00",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -632,7 +632,7 @@
 {
 "izenburua": "Onintza Enbeita - hitzaldia (kutxa beltza aretoan)",
 "data_hasiera": "2027-01-12",
-"data_amaiera": "2027-01-12",
+"data_amaiera": null,
 "ordua": "16:15",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -643,7 +643,7 @@
 {
 "izenburua": "Barrrk - \"Madarikatu\" EP berriaren aurkezpena (Kutxa Beltza aretoan)",
 "data_hasiera": "2027-01-14",
-"data_amaiera": "2027-01-14",
+"data_amaiera": null,
 "ordua": "20:15",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -654,7 +654,7 @@
 {
 "izenburua": "Supercremalleras",
 "data_hasiera": "2027-01-14",
-"data_amaiera": "2027-01-14",
+"data_amaiera": null,
 "ordua": "21:30",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -665,7 +665,7 @@
 {
 "izenburua": "The Rapants - Negufest 2027",
 "data_hasiera": "2027-01-15",
-"data_amaiera": "2027-01-15",
+"data_amaiera": null,
 "ordua": "22:00",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -676,7 +676,7 @@
 {
 "izenburua": "Stereorocks - Distopia Club: Adriana Lopez + Traversable Message (goiko aretoan / en la sala de arriba)",
 "data_hasiera": "2027-01-15",
-"data_amaiera": "2027-01-15",
+"data_amaiera": null,
 "ordua": "23:59",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -687,7 +687,7 @@
 {
 "izenburua": "Stereorocks - Distopia Club: Adriana Lopez + Traversable Message (Goiko aretoan)",
 "data_hasiera": "2027-01-15",
-"data_amaiera": "2027-01-15",
+"data_amaiera": null,
 "ordua": "23:59",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -698,7 +698,7 @@
 {
 "izenburua": "Standstill - Negufest 2027",
 "data_hasiera": "2027-01-16",
-"data_amaiera": "2027-01-16",
+"data_amaiera": null,
 "ordua": "22:00",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
@@ -1210,15 +1210,15 @@
 }
 ]
 },
-"281db07d93130839b69fd929fb896f343175056630ef230fe284291cadf31ec9": {
+"2eefafa8340bc50e50112db99d2bca11071dd9f9b9630e4866b688ade71f2b5a": {
 "url": "https://www.bermeo.eus/115.html?&L=0",
 "orri_url": "https://www.bermeo.eus/herria/jaiak",
 "data": "2026-12-24",
 "ekitaldiak": [
 {
 "izenburua": "Herriko jai nagusiak",
-"data_hasiera": "2026-12-08",
-"data_amaiera": "2026-12-16",
+"data_hasiera": "2027-10-08",
+"data_amaiera": "2027-10-16",
 "ordua": "",
 "herria": "Bermeo",
 "lekua": "",
@@ -1232,29 +1232,29 @@
 "data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "Goiko Plaza / Gaztelugatxe",
+"lekua": "",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
 },
 {
 "izenburua": "Madalen eguna",
-"data_hasiera": "2026-07-22",
+"data_hasiera": "2027-07-22",
 "data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "Baztarre / Santa Eufemia / Izaro / Elantxobe",
+"lekua": "",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
 },
 {
 "izenburua": "Roke Deuna",
-"data_hasiera": "2026-12-16",
+"data_hasiera": "2027-08-16",
 "data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "Talan",
+"lekua": "",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
@@ -1265,7 +1265,7 @@
 "data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "Demiku",
+"lekua": "Demiku auzoan",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
@@ -1276,7 +1276,7 @@
 "data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "Almike",
+"lekua": "Almike auzoan",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
@@ -1287,25 +1287,25 @@
 "data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "Arene",
+"lekua": "Arene auzoan",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
 },
 {
 "izenburua": "Karmengo Ama Birjina",
-"data_hasiera": "2026-07-16",
+"data_hasiera": "2027-07-16",
 "data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "Mañu",
+"lekua": "Mañu auzoan",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
 },
 {
 "izenburua": "Mikel Deuna",
-"data_hasiera": "2026-09-29",
+"data_hasiera": "2027-09-29",
 "data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
@@ -1316,22 +1316,22 @@
 },
 {
 "izenburua": "Frantzisko Deuna",
-"data_hasiera": "2026-10-04",
+"data_hasiera": "2027-10-04",
 "data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "Aggarre",
+"lekua": "Agarre Auzoan",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
 },
 {
 "izenburua": "Ander Deuna",
-"data_hasiera": "2026-11-30",
+"data_hasiera": "2027-11-30",
 "data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "Ander Deuna",
+"lekua": "Ander Deuna auzoan",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
@@ -1349,7 +1349,7 @@
 },
 {
 "izenburua": "Zezile Deuna",
-"data_hasiera": "2026-11-22",
+"data_hasiera": "2027-11-22",
 "data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
@@ -1360,29 +1360,18 @@
 }
 ]
 },
-"043630538338821ca4078060586cd62426aa5b5f36798113f75c8791cf7c23a2": {
+"775615c3aa0f91c6e6242df011c03e706640c6d1d5d2bf43a21ab30e64c65430": {
 "url": "https://kultura.errenteria.eus/agenda/",
 "orri_url": "https://kultura.errenteria.eus/agenda/",
 "data": "2026-12-24",
 "ekitaldiak": [
-{
-"izenburua": "Kolyada maskara eta jantzi ukrainarren erakusketa",
-"data_hasiera": "2026-12-24",
-"data_amaiera": null,
-"ordua": "17:00",
-"herria": "Errenteria",
-"lekua": "Xenpelar etxea",
-"mota": "erakusketa",
-"url": "https://kultura.errenteria.eus/agenda/ekitaldia/kolyada-maskara-eta-jantzi-ukrainarren-erakusketa-hc6af",
-"hizkuntza": ""
-},
 {
 "izenburua": "Olentzero",
 "data_hasiera": "2026-12-24",
 "data_amaiera": null,
 "ordua": "18:15",
 "herria": "Errenteria",
-"lekua": "Erdiguneko kaleetan zehar",
+"lekua": "",
 "mota": "jaiak",
 "url": "https://kultura.errenteria.eus/agenda/ekitaldia/olentzero-2jq3s",
 "hizkuntza": ""
@@ -1405,7 +1394,7 @@
 "ordua": "11:00",
 "herria": "Errenteria",
 "lekua": "Jantziaren zentroa",
-"mota": "erakusketa",
+"mota": "antzerkia",
 "url": "https://kultura.errenteria.eus/agenda/ekitaldia/baserritarrak-yx0luw",
 "hizkuntza": ""
 },
@@ -1427,7 +1416,7 @@
 "ordua": "17:00",
 "herria": "Errenteria",
 "lekua": "Jantziaren zentroa",
-"mota": "erakusketa",
+"mota": "antzerkia",
 "url": "https://kultura.errenteria.eus/agenda/ekitaldia/baserritarrak-acm0ye",
 "hizkuntza": ""
 },
@@ -1482,7 +1471,7 @@
 "ordua": "11:00",
 "herria": "Errenteria",
 "lekua": "Jantziaren zentroa",
-"mota": "erakusketa",
+"mota": "antzerkia",
 "url": "https://kultura.errenteria.eus/agenda/ekitaldia/baserritarrak-vw1uq",
 "hizkuntza": ""
 },
@@ -1495,6 +1484,17 @@
 "lekua": "Niessen kulturgunea",
 "mota": "zinema",
 "url": "https://kultura.errenteria.eus/agenda/ekitaldia/bizitu-zinema-egokitua-bj4pox",
+"hizkuntza": ""
+},
+{
+"izenburua": "Kolyada maskara eta jantzi ukrainarren erakusketa",
+"data_hasiera": "2026-12-28",
+"data_amaiera": null,
+"ordua": "17:00",
+"herria": "Errenteria",
+"lekua": "Xenpelar etxea",
+"mota": "erakusketa",
+"url": "https://kultura.errenteria.eus/agenda/ekitaldia/kolyada-maskara-eta-jantzi-ukrainarren-erakusketa-ltbwbq",
 "hizkuntza": ""
 }
 ]
@@ -4522,11 +4522,51 @@
 }
 ]
 },
-"c5826d65cd6852c193b5d8134ac17f93c839174d4e86c5ebb99122857a895328": {
+"d5830325d40551455209acf2eaedfc2d9f5c32403decbcdac3657404384db01b": {
 "url": "https://www.bidart.fr/bouger-sortir/culture/agenda-et-grands-rendez-vous",
 "orri_url": "https://www.bidart.fr/bouger-sortir/culture/agenda-et-grands-rendez-vous",
 "data": "2026-12-24",
 "ekitaldiak": []
+},
+"aec6953011a3803e5a247523369217ab956e9531bd9a74ad85b1c707fd1795fe": {
+"url": "https://www.bidache.fr/agenda",
+"orri_url": "https://www.bidache.fr/agenda",
+"data": "2026-12-24",
+"ekitaldiak": [
+{
+"izenburua": "Ateliers de Sophrologie au Pôle culturel",
+"data_hasiera": "2026-12-28",
+"data_amaiera": "2027-01-23",
+"ordua": "",
+"herria": "Bidaxune",
+"lekua": "Pôle culturel",
+"mota": "tailerra",
+"url": "https://www.bidache.fr/ateliers-de-sophrologie-au-pole-culturel",
+"hizkuntza": ""
+},
+{
+"izenburua": "Nuit de la lecture - Samedi 23/01/2027 à partir de 15h",
+"data_hasiera": "2027-01-23",
+"data_amaiera": null,
+"ordua": "15:00",
+"herria": "Bidaxune",
+"lekua": "",
+"mota": "hitzaldia",
+"url": "https://www.bidache.fr/nuit-de-la-lecture-samedi-23-01-2027-a-partir-de-15h",
+"hizkuntza": ""
+},
+{
+"izenburua": "Marché Charnegou - Samedi 9 janvier 2027 matin",
+"data_hasiera": "2027-01-09",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Bidaxune",
+"lekua": "",
+"mota": "azoka",
+"url": "https://www.bidache.fr/marche-charnegou-samedi-9-janvier-matin",
+"hizkuntza": ""
+}
+]
 },
 "76f1b1716a995f8f09a34cd8c17f5e9436cc2700ad8292c3e6cdc1d400717728": {
 "url": "https://www.deba.eus/eu/aktualitatea/agenda",
@@ -7804,5 +7844,142 @@
 "orri_url": "https://t.me/GAZTAINO_info/2433",
 "data": "2026-12-24",
 "ekitaldiak": []
+},
+"38edb942726148295d5cde9c71ab8af2d4832bf1c4f84ffc905d17ef763c0060": {
+"url": "https://t.me/GAZTAINO_info/2448",
+"orri_url": "https://t.me/GAZTAINO_info/2448",
+"data": "2026-12-24",
+"ekitaldiak": [
+{
+"izenburua": "San Tomas 2026 - Bazkari autogestionatua",
+"data_hasiera": "2026-12-21",
+"data_amaiera": null,
+"ordua": "14:30",
+"herria": "Errenteria",
+"lekua": "Gaztaño auzoa",
+"mota": "jaiak",
+"url": "",
+"hizkuntza": ""
+},
+{
+"izenburua": "San Tomas 2026 - DJ Irrintzi",
+"data_hasiera": "2026-12-21",
+"data_amaiera": null,
+"ordua": "00:30",
+"herria": "Errenteria",
+"lekua": "Gaztaño auzoa",
+"mota": "kontzertua",
+"url": "",
+"hizkuntza": ""
+}
+]
+},
+"a6745c10e4d854f4994fbbc9f7c45523ec94c7088eb0baba15d4ae626b2223fb": {
+"url": "https://t.me/GAZTAINO_info/2449",
+"orri_url": "https://t.me/GAZTAINO_info/2449",
+"data": "2026-12-24",
+"ekitaldiak": [
+{
+"izenburua": "Olentzero Maridomingi — auzoan barrena kantari",
+"data_hasiera": "2026-12-24",
+"data_amaiera": null,
+"ordua": "17:00",
+"herria": "Errenteria",
+"lekua": "Gaztaño auzo lokala",
+"mota": "jaiak",
+"url": "https://t.me/GAZTAINO_info/2449",
+"hizkuntza": ""
+}
+]
+},
+"64fc5f0d66f1fb52330447b3816fe0a7a09536dfe918ced8ec1a2bb42cb1365e": {
+"url": "https://t.me/GAZTAINO_info/2452",
+"orri_url": "https://t.me/GAZTAINO_info/2452",
+"data": "2026-12-24",
+"ekitaldiak": [
+{
+"izenburua": "Ostiko Kantari",
+"data_hasiera": "2026-12-24",
+"data_amaiera": null,
+"ordua": "10:30",
+"herria": "Errenteria",
+"lekua": "Gaztetxea",
+"mota": "kantaldia",
+"url": "https://t.me/GAZTAINO_info/2452",
+"hizkuntza": ""
+}
+]
+},
+"378b22818ae92113b748510caf4f29e8f90a4c690fd2f773f89455a3e08279b6": {
+"url": "https://t.me/GAZTAINO_info/2454",
+"orri_url": "https://t.me/GAZTAINO_info/2454",
+"data": "2026-12-24",
+"ekitaldiak": [
+{
+"izenburua": "Olentzero eta Maridomingi",
+"data_hasiera": "2026-12-24",
+"data_amaiera": null,
+"ordua": "19:00",
+"herria": "Gaztaño (Errenteria)",
+"lekua": "Auzo Lokala",
+"mota": "jaiak",
+"url": "",
+"hizkuntza": ""
+}
+]
+},
+"9fad3ab02d41f03811ad02cf9f07dc4361184d68704652f96311c60dde1392bd": {
+"url": "https://t.me/EHEbizi/2435",
+"orri_url": "https://t.me/EHEbizi/2435",
+"data": "2026-12-24",
+"ekitaldiak": []
+},
+"98a333811ecfb579a4463a6c2b672bcd91ca2cb0d88170657cb5d8b183d644ef": {
+"url": "https://t.me/EHEbizi/2447",
+"orri_url": "https://t.me/EHEbizi/2447",
+"data": "2026-12-24",
+"ekitaldiak": []
+},
+"5bb2753e347939086d4a2d8ca3be5fb2d4186f9b1788f4e92a7a4541c4e577c4": {
+"url": "https://t.me/EHEbizi/2448",
+"orri_url": "https://t.me/EHEbizi/2448",
+"data": "2026-12-24",
+"ekitaldiak": [
+{
+"izenburua": "Euskal Herriko Bertsolari Txapelketa Nagusia: Finala Iruñean",
+"data_hasiera": "2026-12-20",
+"data_amaiera": null,
+"ordua": "",
+"herria": "Iruñea",
+"lekua": "Nafarroa Arena",
+"mota": "bertsoak",
+"url": "",
+"hizkuntza": ""
+}
+]
+},
+"6efa2345067aef2d7811b99193b19b13c57bfb0d76dba272e95fea67d81b45ec": {
+"url": "https://t.me/EHEbizi/2450",
+"orri_url": "https://t.me/EHEbizi/2450",
+"data": "2026-12-24",
+"ekitaldiak": []
+},
+"6e75c14dd085a7983685133011663c9691affb50086e1d649dccdf367fe2d777": {
+"url": "https://t.me/EHEbizi/2453",
+"orri_url": "https://t.me/EHEbizi/2453",
+"data": "2026-12-24",
+"ekitaldiak": [
+{
+"izenburua": "Gasteizko Herri Mugimenduaren Herri Denda",
+"data_hasiera": "2026-12-05",
+"data_amaiera": "2027-01-06",
+"ordua": "",
+"herria": "Gasteiz",
+"lekua": "",
+"mota": "azoka",
+"url": "https://t.me/EHEbizi/2453",
+"hizkuntza": ""
+}
+]
 }
 }
