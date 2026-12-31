@@ -1,5 +1,5 @@
 {
-"43b79c94457acd30b480485ec6769399c60cb774ea4b489cc24a11b7095e0d43": {
+"2de2abebf45831f209d2b43280cbb9112ea258bd4acb42ba3c29065a81400e49": {
 "url": "https://geuria.eus/agenda/",
 "orri_url": "https://geuria.eus/agenda/",
 "data": "2026-12-31",
@@ -448,7 +448,7 @@
 }
 ]
 },
-"b99da9fee1c0d743e5054b7c275ef74d48ac6a1ab9d1f7da6be60d71aaaf0ad8": {
+"f8bfb32d9f4c354866ceacc32f0a990cd79e2f8fa6b93eda8ba63787159110af": {
 "url": "https://www.kafeantzokia.eus/agenda/",
 "orri_url": "https://www.kafeantzokia.eus/agenda/",
 "data": "2026-12-31",
@@ -525,7 +525,7 @@
 "data_amaiera": null,
 "ordua": "19:00",
 "herria": "Bilbo",
-"lekua": "Kutxa Beltza",
+"lekua": "Kafe Antzokia",
 "mota": "kontzertua",
 "url": "https://www.kafeantzokia.eus/agenda/cosimo-and-the-hoat-coals-kafeantzokia-urtarrila-2027-bilbo/",
 "hizkuntza": ""
@@ -536,7 +536,7 @@
 "data_amaiera": null,
 "ordua": "16:15",
 "herria": "Bilbo",
-"lekua": "Kutxa Beltza",
+"lekua": "Kafe Antzokia",
 "mota": "hitzaldia",
 "url": "https://www.kafeantzokia.eus/agenda/onintza-enbeita-hitzaldia-urtarrila2027-kafeantzokia-bilbo/",
 "hizkuntza": ""
@@ -547,7 +547,7 @@
 "data_amaiera": null,
 "ordua": "20:15",
 "herria": "Bilbo",
-"lekua": "Kutxa Beltza",
+"lekua": "Kafe Antzokia",
 "mota": "kontzertua",
 "url": "https://www.kafeantzokia.eus/agenda/barrrk-kafeantzokia-urtarril2027-bilbo/",
 "hizkuntza": ""
@@ -602,7 +602,7 @@
 "data_amaiera": null,
 "ordua": "19:00",
 "herria": "Bilbo",
-"lekua": "Kutxa Beltza",
+"lekua": "Kafe Antzokia",
 "mota": "hitzaldia",
 "url": "https://www.kafeantzokia.eus/agenda/oraina-kontakizun-urtarrila2027-kafeantzokia-bilbo/",
 "hizkuntza": ""
@@ -613,7 +613,7 @@
 "data_amaiera": null,
 "ordua": "20:15",
 "herria": "Bilbo",
-"lekua": "Kutxa Beltza",
+"lekua": "Kafe Antzokia",
 "mota": "kontzertua",
 "url": "https://www.kafeantzokia.eus/agenda/apotheke90-urtarrila2027-kafeantzokia-bilbo/",
 "hizkuntza": ""
@@ -636,7 +636,7 @@
 "ordua": "21:30",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
-"mota": "kontzertua",
+"mota": "jaiak",
 "url": "https://www.kafeantzokia.eus/agenda/haypoco-ostirala-urtarrila2027-kafeantzokia-bilbo/",
 "hizkuntza": ""
 },
@@ -658,7 +658,7 @@
 "ordua": "21:30",
 "herria": "Bilbo",
 "lekua": "Kafe Antzokia",
-"mota": "kontzertua",
+"mota": "jaiak",
 "url": "https://www.kafeantzokia.eus/agenda/haypoco-urtarrila2027-kafeantzokia-bilbo/",
 "hizkuntza": ""
 },
@@ -971,7 +971,7 @@
 }
 ]
 },
-"abbef9671674fd5554ce7bcc78662c79b37c6d4b3b6fa4b914d8d5503ea6717e": {
+"88bf36886d8e6e33d489b638ad87d94d41c412120b01eed4e634116543c1c85e": {
 "url": "https://t.me/s/GAZTAINO_info",
 "orri_url": "https://t.me/s/GAZTAINO_info",
 "data": "2026-12-31",
@@ -1287,7 +1287,7 @@
 }
 ]
 },
-"670cea51f1c494dd8e7d623727e66123905822def2342ac5623d1299a4a9a315": {
+"13263aa5f1354d4b2468f9d0ef3255e2db53302ea63928be3c73da549d4c6171": {
 "url": "https://www.bermeo.eus/115.html?&L=0",
 "orri_url": "https://www.bermeo.eus/herria/jaiak",
 "data": "2026-12-31",
@@ -1306,7 +1306,7 @@
 {
 "izenburua": "Doniene eguna",
 "data_hasiera": "2027-06-24",
-"data_amaiera": "2027-06-24",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
 "lekua": "",
@@ -1317,7 +1317,7 @@
 {
 "izenburua": "Madalen eguna",
 "data_hasiera": "2027-07-22",
-"data_amaiera": "2027-07-22",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
 "lekua": "",
@@ -1328,7 +1328,7 @@
 {
 "izenburua": "Roke Deuna",
 "data_hasiera": "2027-08-16",
-"data_amaiera": "2027-08-16",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
 "lekua": "",
@@ -1339,10 +1339,10 @@
 {
 "izenburua": "Kandelaria eguna",
 "data_hasiera": "2027-02-02",
-"data_amaiera": "2027-02-02",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "",
+"lekua": "Demiku auzoa",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
@@ -1350,10 +1350,10 @@
 {
 "izenburua": "Guardako Aingerua",
 "data_hasiera": "2027-03-01",
-"data_amaiera": "2027-03-01",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "",
+"lekua": "Almike auzoa",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
@@ -1361,10 +1361,10 @@
 {
 "izenburua": "Doniene eguna",
 "data_hasiera": "2027-06-24",
-"data_amaiera": "2027-06-24",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "",
+"lekua": "Arene auzoa",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
@@ -1372,10 +1372,10 @@
 {
 "izenburua": "Karmengo Ama Birjina",
 "data_hasiera": "2027-07-16",
-"data_amaiera": "2027-07-16",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "",
+"lekua": "Mañu auzoa",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
@@ -1383,7 +1383,7 @@
 {
 "izenburua": "Mikel Deuna",
 "data_hasiera": "2027-09-29",
-"data_amaiera": "2027-09-29",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
 "lekua": "",
@@ -1394,7 +1394,7 @@
 {
 "izenburua": "Frantzisko Deuna",
 "data_hasiera": "2027-10-04",
-"data_amaiera": "2027-10-04",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
 "lekua": "",
@@ -1405,10 +1405,10 @@
 {
 "izenburua": "Ander Deuna",
 "data_hasiera": "2027-11-30",
-"data_amaiera": "2027-11-30",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "",
+"lekua": "Ander Deuna auzoa",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
@@ -1416,10 +1416,10 @@
 {
 "izenburua": "Antonio Deuna",
 "data_hasiera": "2027-06-13",
-"data_amaiera": "2027-06-13",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "",
+"lekua": "Aldatseta kalea",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
@@ -1427,10 +1427,10 @@
 {
 "izenburua": "Zezile Deuna",
 "data_hasiera": "2027-11-22",
-"data_amaiera": "2027-11-22",
+"data_amaiera": null,
 "ordua": "",
 "herria": "Bermeo",
-"lekua": "",
+"lekua": "Aurrekoetxea kalea",
 "mota": "jaiak",
 "url": "",
 "hizkuntza": ""
@@ -4770,22 +4770,11 @@
 }
 ]
 },
-"f82a67de2dc7c1ad2484a18ff6b8b00462e61658c8b0de2ebabf9ddfa2e34b97": {
+"f5ea6d9c28b99e837bfec624f0782d9cc726aaf2c1e9b0daac589abed8633a46": {
 "url": "https://www.deba.eus/eu/aktualitatea/agenda",
 "orri_url": "https://www.deba.eus/eu/aktualitatea/agenda",
 "data": "2026-12-31",
 "ekitaldiak": [
-{
-"izenburua": "Debako Musika Banda: Gabonetako kontzertua",
-"data_hasiera": "2026-12-31",
-"data_amaiera": null,
-"ordua": "12:30",
-"herria": "Deba",
-"lekua": "Foruen plaza",
-"mota": "kontzertua",
-"url": "https://www.deba.eus/eu/aktualitatea/agenda/gabonetako-kontzertua-1",
-"hizkuntza": ""
-},
 {
 "izenburua": "Urte berriko feria",
 "data_hasiera": "2027-01-01",
@@ -4813,7 +4802,7 @@
 "data_hasiera": "2027-01-10",
 "data_amaiera": null,
 "ordua": "10:30",
-"herria": "Deba",
+"herria": "",
 "lekua": "Aldats pilotalekua",
 "mota": "kirola",
 "url": "https://www.deba.eus/eu/aktualitatea/agenda/juan-jose-alcelay-omenaldi-krosa",
@@ -4824,7 +4813,7 @@
 "data_hasiera": "2027-01-10",
 "data_amaiera": null,
 "ordua": "16:30",
-"herria": "Deba",
+"herria": "",
 "lekua": "Agirre jauregiko ispiluen gela",
 "mota": "haurrak",
 "url": "https://www.deba.eus/eu/aktualitatea/agenda/ispilu-h-ari-txepeldunak",
@@ -4835,9 +4824,9 @@
 "data_hasiera": "2027-01-14",
 "data_amaiera": null,
 "ordua": "15:00",
-"herria": "Deba",
+"herria": "",
 "lekua": "Agirre jauregiko erakusketa gela",
-"mota": "tailerra",
+"mota": "hitzaldia",
 "url": "https://www.deba.eus/eu/aktualitatea/agenda/irakurketa-partekatua-historia-para-el-manana-roman-krznaric",
 "hizkuntza": ""
 }
@@ -5671,7 +5660,7 @@
 "data": "2026-12-31",
 "ekitaldiak": []
 },
-"ddb7a342b8cad5712dcd7b684aa53b4a2ee1a3b7352f151dd22c57fbeb90bdfe": {
+"0a63ba6bbea0d439ee8ad3f1f9c19f3e8f243ecea7828cf31251dca32cf32b54": {
 "url": "https://lazkao.eus/eu/lazkao-eu/agenda.html?featured=0&timeline=upcoming&direction=asc",
 "orri_url": "https://lazkao.eus/eu/lazkao-eu/agenda.html?featured=0&timeline=upcoming&direction=asc",
 "data": "2026-12-31",
@@ -5696,17 +5685,6 @@
 "lekua": "Herriko plaza",
 "mota": "jaiak",
 "url": "https://lazkao.eus/eu/lazkao-eu/agenda/2159-lang-eu-kale-animazioa-lang-lang-es-animacion-callejera-lang.html",
-"hizkuntza": ""
-},
-{
-"izenburua": "XIV SAN SILBESTREA 2026",
-"data_hasiera": "2026-12-31",
-"data_amaiera": null,
-"ordua": "11:30",
-"herria": "Lazkao",
-"lekua": "Herriko plaza",
-"mota": "kirola",
-"url": "https://lazkao.eus/eu/lazkao-eu/agenda/2158-lang-eu-xiv-san-silbestrea-2026-lang-lang-es-xiv-san-silvestre-2026-lang.html",
 "hizkuntza": ""
 },
 {
@@ -5738,7 +5716,7 @@
 "ordua": "09:30",
 "herria": "Lazkao",
 "lekua": "Herriko plaza",
-"mota": "jaiak",
+"mota": "azoka",
 "url": "https://lazkao.eus/eu/lazkao-eu/agenda/2155-lang-eu-enkarterrietako-astoaren-gipuzkoako-xxvi-lehiaketa-lang-lang-es-xxvi-concurso-de-gipuzkoa-de-burros-de-enkarterri-lang.html",
 "hizkuntza": ""
 },
@@ -6925,7 +6903,7 @@
 }
 ]
 },
-"2a288b149675907eb930aa97465a769b76275208dd4d66240fdd0224e9aceb6f": {
+"12f1fe05aa61b19477c9fbe9df6361b966dc3ffcc951d202227ce6b9c64b8f61": {
 "url": "https://www.soraluze.eus/eu/agenda",
 "orri_url": "https://www.soraluze.eus/eu/agenda",
 "data": "2026-12-31",
@@ -6948,19 +6926,8 @@
 "ordua": "",
 "herria": "Soraluze",
 "lekua": "Plaza Zaharra",
-"mota": "jaiak",
+"mota": "tailerra",
 "url": "https://www.soraluze.eus/eu/agenda/bizikaleko-parkea-puzgarriak",
-"hizkuntza": ""
-},
-{
-"izenburua": "Gabon kopako finalak",
-"data_hasiera": "2026-12-31",
-"data_amaiera": "2026-12-31",
-"ordua": "10:00",
-"herria": "Soraluze",
-"lekua": "Kiroldegiko pilotalekuan",
-"mota": "kirola",
-"url": "https://www.soraluze.eus/eu/agenda/gabon-kopako-finalak",
 "hizkuntza": ""
 },
 {
@@ -7049,7 +7016,7 @@
 "lekua": "Liburutegia",
 "mota": "hitzaldia",
 "url": "https://www.soraluze.eus/eu/agenda/euskarazko-irakurle-taldea-katona",
-"hizkuntza": "eu"
+"hizkuntza": ""
 }
 ]
 },
@@ -7624,7 +7591,7 @@
 }
 ]
 },
-"ea9d5d7c9c5c6f0529ff9af698900611e12b05258665683bbd4e149c91181e61": {
+"3aee2276e33c94b6cf665b6e7d02d8e061b68f95ae1b2cb97cabfdb537d42fd7": {
 "url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/",
 "orri_url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/",
 "data": "2026-12-31",
@@ -7647,7 +7614,7 @@
 "ordua": "",
 "herria": "Urretxu",
 "lekua": "Irimo mendia (Urretxu)",
-"mota": "kirola",
+"mota": "paseoa",
 "url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20142-irimoko-igoera/",
 "hizkuntza": ""
 },
@@ -7698,7 +7665,7 @@
 {
 "izenburua": "EGURREZKO TAILA IKASTAROA, Fran Arzuagarekin",
 "data_hasiera": "2027-01-13",
-"data_amaiera": "2027-04-01",
+"data_amaiera": "2027-04-07",
 "ordua": "",
 "herria": "Urretxu",
 "lekua": "Txiribiri elkartearen lokala (Belaustegi plaza, Euskaltegiaren ondoan. Urretxu)",
@@ -7735,7 +7702,7 @@
 "ordua": "19:00",
 "herria": "Urretxu",
 "lekua": "Aizpurunea Kultur Etxea (Urretxu)",
-"mota": "hitzaldia",
+"mota": "lehiaketa",
 "url": "https://www.urretxu.eus/eu/sustapen-soziokulturala/kultura/kultura-agenda/ekitaldia/20145-santa-lutzi-feriaren-argazki-argazki-rallyko-sari-banaketa/",
 "hizkuntza": ""
 },
@@ -8347,11 +8314,89 @@
 }
 ]
 },
+"d291a8f69a3f2f5efba6a4f8abd18d2d74618e5416375cc9946147c0875a180d": {
+"url": "https://t.me/GAZTAINO_info/2457",
+"orri_url": "https://t.me/GAZTAINO_info/2457",
+"data": "2026-12-31",
+"ekitaldiak": []
+},
+"7f7dd5d1d617b4c7e5ba80f6592853958c9554b09faf23d919368330df5cc540": {
+"url": "https://t.me/GAZTAINO_info/2460",
+"orri_url": "https://t.me/GAZTAINO_info/2460",
+"data": "2026-12-31",
+"ekitaldiak": []
+},
 "86b5d8329d140f110e91c8e0d5bcfd98977e13e88a1ea2ec5803007e5f8d546e": {
 "url": "https://t.me/GAZTAINO_info/2461",
 "orri_url": "https://t.me/GAZTAINO_info/2461",
 "data": "2026-12-31",
 "ekitaldiak": []
+},
+"0a196e8da2940aa63cfe8a69d40c7447c7aa80804608b249dd2c8e54fb961e31": {
+"url": "https://t.me/GAZTAINO_info/2465",
+"orri_url": "https://t.me/GAZTAINO_info/2465",
+"data": "2026-12-31",
+"ekitaldiak": []
+},
+"e41093a3ef28bfba3ce1162be24b9e3a966e8930a7caf30f1cdb1b7c1044390d": {
+"url": "https://t.me/GAZTAINO_info/2466",
+"orri_url": "https://t.me/GAZTAINO_info/2466",
+"data": "2026-12-31",
+"ekitaldiak": []
+},
+"c17007a01a190861d6a3b7420f66174838a5ab32011ec9a05afec70a4deff05b": {
+"url": "https://t.me/GAZTAINO_info/2467",
+"orri_url": "https://t.me/GAZTAINO_info/2467",
+"data": "2026-12-31",
+"ekitaldiak": []
+},
+"a46e36bd441ec3c4c3c92a24d86279865506e6b56b78be31b08de88acb7f877e": {
+"url": "https://t.me/GAZTAINO_info/2468",
+"orri_url": "https://t.me/GAZTAINO_info/2468",
+"data": "2026-12-31",
+"ekitaldiak": []
+},
+"8b34ca42a1b50ece6ac5fcb1935a525b5b4788f0223ee0902e854489fa94bbb0": {
+"url": "https://t.me/GAZTAINO_info/2469",
+"orri_url": "https://t.me/GAZTAINO_info/2469",
+"data": "2026-12-31",
+"ekitaldiak": []
+},
+"ec15c39568cb11d674bd40c4d934af2f674255bf7b88fc51d3b35c8d0909726b": {
+"url": "https://t.me/GAZTAINO_info/2470",
+"orri_url": "https://t.me/GAZTAINO_info/2470",
+"data": "2026-12-31",
+"ekitaldiak": []
+},
+"44089234f312d4321f61d6c1bc98cb24f91a17adffbdaceae97a234d941189d8": {
+"url": "https://t.me/GAZTAINO_info/2471",
+"orri_url": "https://t.me/GAZTAINO_info/2471",
+"data": "2026-12-31",
+"ekitaldiak": []
+},
+"3bdb730ad4a85170b09272faedf6cf563356f6efd608f98c411a4c1ad756acc9": {
+"url": "https://t.me/GAZTAINO_info/2474",
+"orri_url": "https://t.me/GAZTAINO_info/2474",
+"data": "2026-12-31",
+"ekitaldiak": []
+},
+"a78173fec12ceaf48af4aa3aee7b78ef03de086441583435ab3491827335b6cf": {
+"url": "https://t.me/GAZTAINO_info/2475",
+"orri_url": "https://t.me/GAZTAINO_info/2475",
+"data": "2026-12-31",
+"ekitaldiak": [
+{
+"izenburua": "Liburu aurkezpena eta solasaldia egilearekin: \"Venezuela, Hondamendiaren eta Mirailaren artean\"",
+"data_hasiera": "2027-01-08",
+"data_amaiera": null,
+"ordua": "19:00",
+"herria": "Orereta-Errenteria",
+"lekua": "Gaztaño auzoko lokalea",
+"mota": "liburu aurkezpena",
+"url": "",
+"hizkuntza": ""
+}
+]
 },
 "9fad3ab02d41f03811ad02cf9f07dc4361184d68704652f96311c60dde1392bd": {
 "url": "https://t.me/EHEbizi/2435",
@@ -8406,5 +8451,17 @@
 "hizkuntza": ""
 }
 ]
+},
+"5f13fbc03e4c9b7d1a10ecdb4a25adf14e680d493d6945c7febc6e2ace61055f": {
+"url": "https://t.me/EHEbizi/2456",
+"orri_url": "https://t.me/EHEbizi/2456",
+"data": "2026-12-31",
+"ekitaldiak": []
+},
+"9baf9dd918267fd336943fcbc43d2a5ee7f61968f4d382d9532e359c6767a0e4": {
+"url": "https://t.me/EHEbizi/2458",
+"orri_url": "https://t.me/EHEbizi/2458",
+"data": "2026-12-31",
+"ekitaldiak": []
 }
 }
